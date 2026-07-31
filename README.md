@@ -1,0 +1,1 @@
+A prediction model meant to analyze and predict 5 consecutive wins in horse racing, otherwise known as a Pick 5. Mostly using this as an excuse to try out Claude.
