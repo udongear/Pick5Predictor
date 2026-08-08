@@ -402,8 +402,18 @@
     gap:12px;
     padding:10px 12px;
     border-bottom:1px solid rgba(176,141,63,0.2);
+    cursor:pointer;
+    user-select:none;
+    transition:opacity .15s ease, filter .15s ease;
   }
   .combo-row:last-child{ border-bottom:none; }
+  .combo-row:hover{ background:rgba(212,175,90,0.06); }
+  .combo-row.dimmed{
+    opacity:0.28;
+    filter:grayscale(60%);
+  }
+  .combo-row.dimmed:hover{ opacity:0.4; }
+  .combo-row.dimmed .combo-prob{ background:#4a4a46; }
   .combo-rank{
     font-family:'Fraunces', serif;
     font-weight:700;

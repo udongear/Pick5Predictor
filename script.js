@@ -444,6 +444,12 @@
     resultsBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
+  // Click a sequence row to dim it (mark eliminated) while watching races live.
+  comboList.addEventListener('click', (e) => {
+    const row = e.target.closest('.combo-row');
+    if(row) row.classList.toggle('dimmed');
+  });
+
   // If this page was opened via a shareable link (#s=...), load that data now.
   // Runs last so every field/listener it touches already exists.
   loadStateFromURL();
