@@ -203,14 +203,19 @@
     transition:background .15s ease;
   }
   .add-horse-btn:hover{ background:var(--brass-bright); }
+  .add-horse-btn:disabled{
+    opacity:.4;
+    cursor:not-allowed;
+  }
+  .add-horse-btn:disabled:hover{ background:var(--brass); }
 
   .horse-list{
     padding:8px;
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
     gap:10px;
   }
-  @media (min-width:1400px){
+  @media (min-width:1600px){
     .horse-list{ grid-template-columns:repeat(6, 1fr); }
   }
 
@@ -220,6 +225,11 @@
     border-radius:var(--radius);
     padding:10px;
     position:relative;
+    transition:opacity .15s ease, filter .15s ease;
+  }
+  .horse-card.is-scratched{
+    opacity:.45;
+    filter:grayscale(70%);
   }
   .horse-card-top{
     display:flex;
@@ -238,6 +248,20 @@
     display:flex; align-items:center; justify-content:center;
     flex-shrink:0;
   }
+
+  /* Post-position colors follow the standard US saddle-cloth sequence 1-12 */
+  .post-badge[data-post="1"]{ background:#D0202A; color:#fff; }
+  .post-badge[data-post="2"]{ background:#fff; color:#1B1B18; border:2px solid #1B1B18; }
+  .post-badge[data-post="3"]{ background:#1856C4; color:#fff; }
+  .post-badge[data-post="4"]{ background:#F5C518; color:#1B1B18; }
+  .post-badge[data-post="5"]{ background:#145A32; color:#fff; }
+  .post-badge[data-post="6"]{ background:#17140F; color:#F5C518; }
+  .post-badge[data-post="7"]{ background:#F2761E; color:#1B1B18; }
+  .post-badge[data-post="8"]{ background:#FF3EA5; color:#fff; }
+  .post-badge[data-post="9"]{ background:#0E8C82; color:#fff; }
+  .post-badge[data-post="10"]{ background:#7C3AED; color:#fff; }
+  .post-badge[data-post="11"]{ background:#8A8D91; color:#D0202A; }
+  .post-badge[data-post="12"]{ background:#7ED321; color:#1B1B18; }
   .horse-name-input{
     flex:1;
     font-family:'Inter', sans-serif;
@@ -256,6 +280,10 @@
     line-height:1;
     padding:2px 4px;
   }
+  .remove-horse:disabled{
+    opacity:.25;
+    cursor:not-allowed;
+  }
   .field-group{
     margin-bottom:8px;
   }
@@ -269,28 +297,66 @@
     margin-bottom:4px;
     display:block;
   }
+  .group-header{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    margin-bottom:2px;
+    margin-top:6px;
+  }
+  .group-header .field-group-label{
+    margin-bottom:0;
+  }
+  .wr-pill{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:9.5px;
+    font-weight:700;
+    letter-spacing:.02em;
+    padding:1px 7px;
+    border-radius:10px;
+    background:#f4f1e8;
+    border:1px solid var(--line);
+    white-space:nowrap;
+    flex-shrink:0;
+  }
   .field-row{
     display:grid;
-    grid-template-columns:1fr 1fr 1fr;
-    gap:6px;
+    gap:4px;
   }
-  .field-row.single{ grid-template-columns:1fr; }
+  .age-row{
+    margin-bottom:8px;
+    align-items:end;
+  }
+  .scratch-wrap{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .scratch-wrap input[type="checkbox"]{
+    width:18px;
+    height:18px;
+    margin:0;
+    accent-color:var(--rust);
+    cursor:pointer;
+  }
   .field-row label{
     font-family:'IBM Plex Mono', monospace;
-    font-size:9px;
+    font-size:8.5px;
     color:#8a8168;
     display:block;
     margin-bottom:2px;
+    white-space:nowrap;
   }
   .field-row input{
     width:100%;
     font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    padding:5px 6px;
+    font-size:12px;
+    padding:4px 3px;
     border:1px solid var(--line);
     border-radius:var(--radius);
+    text-align:center;
   }
-  input[type="number"]{ -moz-appearance:textfield; }
+  input[type="number"]{-moz-appearance:textfield; }
 
   .empty-note{
     padding:28px 16px;

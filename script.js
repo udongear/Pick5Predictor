@@ -2,21 +2,33 @@
 
   const RACE_COUNT = 5;
   const STARTING_HORSES = 6;
+  const MIN_HORSES = 6;
+  const MAX_HORSES = 12;
   const TOP_N_PER_RACE = 4; // horses carried forward per race when building combinations
-  const RESULT_COUNT = 20;
+  const RESULT_COUNT = 10;
 
   const FIELDS = [
-    { key:'age',     label:'Age',              group:null,        placeholder:'yrs' },
+    { key:'age',     label:'Age',    group:null,        placeholder:'yrs' },
     { key:'hRaces',  label:'Races',  group:'HORSE',   placeholder:'#' },
     { key:'hWins',   label:'Wins',   group:'HORSE',   placeholder:'#' },
-    { key:'hPlace',  label:'2nd/3rd',group:'HORSE',   placeholder:'#' },
+    { key:'hPlace2', label:'2nd',    group:'HORSE',   placeholder:'#' },
+    { key:'hPlace3', label:'3rd',    group:'HORSE',   placeholder:'#' },
     { key:'jRaces',  label:'Races',  group:'JOCKEY',  placeholder:'#' },
     { key:'jWins',   label:'Wins',   group:'JOCKEY',  placeholder:'#' },
-    { key:'jPlace',  label:'2nd/3rd',group:'JOCKEY',  placeholder:'#' },
+    { key:'jPlace2', label:'2nd',    group:'JOCKEY',  placeholder:'#' },
+    { key:'jPlace3', label:'3rd',    group:'JOCKEY',  placeholder:'#' },
     { key:'tRaces',  label:'Races',  group:'TRAINER', placeholder:'#' },
     { key:'tWins',   label:'Wins',   group:'TRAINER', placeholder:'#' },
-    { key:'tPlace',  label:'2nd/3rd',group:'TRAINER', placeholder:'#' },
+    { key:'tPlace2', label:'2nd',    group:'TRAINER', placeholder:'#' },
+    { key:'tPlace3', label:'3rd',    group:'TRAINER', placeholder:'#' },
   ];
+
+  // Races/Wins field keys behind each group's live win-rate readout.
+  const GROUP_RATE_FIELDS = {
+    HORSE:   { races:'hRaces', wins:'hWins' },
+    JOCKEY:  { races:'jRaces', wins:'jWins' },
+    TRAINER: { races:'tRaces', wins:'tWins' },
+  };
 
   const container = document.getElementById('racesContainer');
   let horseIdCounter = 0;
@@ -71,8 +83,13 @@
     function flushRow(){
       if(rowBuffer.length === 0) return;
       fieldsHTML += `
-        ${currentGroup ? `<span class="field-group-label">${currentGroup}</span>` : ''}
-        <div class="field-row">
+        ${currentGroup ? `
+          <div class="group-header">
+            <span class="field-group-label">${currentGroup}</span>
+            <span class="wr-pill" data-wr-group="${currentGroup}">– WR</span>
+          </div>
+        ` : ''}
+        <div class="field-row" style="grid-template-columns:repeat(${rowBuffer.length}, 1fr)">
           ${rowBuffer.map(f => `
             <div>
               <label>${f.label}</label>
@@ -84,44 +101,136 @@
       rowBuffer = [];
     }
 
+    // Age is rendered separately, paired with the Scratched checkbox, so it's
+    // skipped here. Each remaining group (HORSE/JOCKEY/TRAINER) renders as a
+    // single row sized to its own field count.
+    const ageField = FIELDS.find(f => f.key === 'age');
     FIELDS.forEach(f => {
+      if(f.key === 'age') return;
       if(f.group !== currentGroup){
         flushRow();
         currentGroup = f.group;
       }
       rowBuffer.push(f);
-      if(rowBuffer.length === 3){ flushRow(); }
     });
     flushRow();
 
+    const ageRowHTML = `
+      <div class="field-row age-row" style="grid-template-columns:1fr auto">
+        <div>
+          <label>${ageField.label}</label>
+          <input type="number" min="0" step="1" data-field="${ageField.key}" placeholder="${ageField.placeholder}">
+        </div>
+        <div class="scratch-wrap">
+          <label>Scratched</label>
+          <input type="checkbox" data-field="scratched">
+        </div>
+      </div>
+    `;
+
     card.innerHTML = `
       <div class="horse-card-top">
-        <div class="post-badge">${postNumber}</div>
+        <div class="post-badge" data-post="${postNumber}">${postNumber}</div>
         <input type="text" class="horse-name-input" data-field="name" placeholder="Horse name" value="Horse ${postNumber}">
         <button type="button" class="remove-horse" title="Remove horse">&times;</button>
       </div>
+      ${ageRowHTML}
       ${fieldsHTML}
     `;
 
+    const scratchCheckbox = card.querySelector('[data-field="scratched"]');
+    scratchCheckbox.addEventListener('change', () => {
+      setScratched(card, scratchCheckbox.checked);
+    });
+
+    Object.keys(GROUP_RATE_FIELDS).forEach(group => {
+      const cfg = GROUP_RATE_FIELDS[group];
+      const recalc = () => updateWinRate(card, group);
+      const racesInput = card.querySelector(`[data-field="${cfg.races}"]`);
+      const winsInput = card.querySelector(`[data-field="${cfg.wins}"]`);
+      if(racesInput) racesInput.addEventListener('input', recalc);
+      if(winsInput) winsInput.addEventListener('input', recalc);
+    });
+    updateAllWinRates(card);
+
     card.querySelector('.remove-horse').addEventListener('click', () => {
       const list = card.parentElement;
+      if(list.children.length <= MIN_HORSES) return; // never drop below the minimum field size
       card.remove();
       renumberCards(list);
+      updateHorseListControls(raceIndex);
     });
 
     return card;
   }
 
+  // Sets both the checkbox state and the card's grayed-out appearance.
+  // Scratched horses keep every stat they had entered — they're just
+  // visually dimmed and excluded from the calculation (see readRace).
+  function setScratched(card, checked){
+    const cb = card.querySelector('[data-field="scratched"]');
+    if(cb) cb.checked = checked;
+    card.classList.toggle('is-scratched', checked);
+  }
+
+  // Red (0%) -> yellow (50%) -> green (100%), via a plain hue sweep.
+  function wrColor(pct){
+    const clamped = Math.max(0, Math.min(100, pct));
+    const hue = clamped * 1.2; // 0=red, 60=yellow, 120=green
+    return `hsl(${hue}, 72%, 38%)`;
+  }
+
+  function updateWinRate(card, group){
+    const cfg = GROUP_RATE_FIELDS[group];
+    if(!cfg) return;
+    const pill = card.querySelector(`.wr-pill[data-wr-group="${group}"]`);
+    if(!pill) return;
+    const racesInput = card.querySelector(`[data-field="${cfg.races}"]`);
+    const winsInput = card.querySelector(`[data-field="${cfg.wins}"]`);
+    const races = num(racesInput ? racesInput.value : 0);
+    const wins = num(winsInput ? winsInput.value : 0);
+    if(races <= 0){
+      pill.textContent = '– WR';
+      pill.style.color = '#a39b84';
+      return;
+    }
+    const pct = (wins / races) * 100;
+    pill.textContent = Math.round(Math.max(0, Math.min(100, pct))) + '% WR';
+    pill.style.color = wrColor(pct);
+  }
+
+  function updateAllWinRates(card){
+    Object.keys(GROUP_RATE_FIELDS).forEach(group => updateWinRate(card, group));
+  }
+
   function renumberCards(listEl){
     Array.from(listEl.children).forEach((card, i) => {
-      card.querySelector('.post-badge').textContent = i + 1;
+      const badge = card.querySelector('.post-badge');
+      badge.textContent = i + 1;
+      badge.dataset.post = i + 1;
+    });
+  }
+
+  // Enable/disable the Add Horse button and each card's remove button so the
+  // field can never shrink below MIN_HORSES or grow past MAX_HORSES.
+  function updateHorseListControls(raceIndex){
+    const list = document.getElementById('horseList-' + raceIndex);
+    if(!list) return;
+    const count = list.children.length;
+    const addBtn = document.querySelector(`.add-horse-btn[data-add="${raceIndex}"]`);
+    if(addBtn) addBtn.disabled = count >= MAX_HORSES;
+    Array.from(list.children).forEach(card => {
+      const removeBtn = card.querySelector('.remove-horse');
+      if(removeBtn) removeBtn.disabled = count <= MIN_HORSES;
     });
   }
 
   function addHorse(raceIndex){
     const list = document.getElementById('horseList-' + raceIndex);
+    if(list.children.length >= MAX_HORSES) return;
     const postNumber = list.children.length + 1;
     list.appendChild(buildHorseCard(raceIndex, postNumber));
+    updateHorseListControls(raceIndex);
   }
 
   // Build the 5 race panels
@@ -157,6 +266,8 @@
         const input = card.querySelector(`[data-field="${f.key}"]`);
         entry[f.key] = input ? input.value : '';
       });
+      const scratchCheckbox = card.querySelector('[data-field="scratched"]');
+      entry.scratched = scratchCheckbox ? scratchCheckbox.checked : false;
       return entry;
     });
   }
@@ -202,14 +313,18 @@
         raceHorses.forEach((h, i) => {
           const card = buildHorseCard(r, i + 1);
           Object.keys(h).forEach(key => {
+            if(key === 'scratched') return; // applied separately below
             const input = card.querySelector(`[data-field="${key}"]`);
             if(input) input.value = h[key];
           });
+          setScratched(card, !!h.scratched);
+          updateAllWinRates(card);
           list.appendChild(card);
         });
         if(raceHorses.length === 0){
           for(let i = 0; i < STARTING_HORSES; i++){ addHorse(r); }
         }
+        updateHorseListControls(r);
       });
     }
   }
@@ -330,11 +445,11 @@
 
   function scoreHorse(h, W, wSum){
     const hw = shrink(h.hWins, h.hRaces, 0.125, 6);
-    const hp = shrink(h.hPlace, h.hRaces, 0.25, 6);
+    const hp = shrink(h.hPlace2 + h.hPlace3, h.hRaces, 0.25, 6);
     const jw = shrink(h.jWins, h.jRaces, 0.125, 8);
-    const jp = shrink(h.jPlace, h.jRaces, 0.25, 8);
+    const jp = shrink(h.jPlace2 + h.jPlace3, h.jRaces, 0.25, 8);
     const tw = shrink(h.tWins, h.tRaces, 0.125, 8);
-    const tp = shrink(h.tPlace, h.tRaces, 0.25, 8);
+    const tp = shrink(h.tPlace2 + h.tPlace3, h.tRaces, 0.25, 8);
     const ag = ageFactor(h.age);
 
     const raw = (W.hw*hw + W.hp*hp + W.jw*jw + W.jp*jp + W.tw*tw + W.tp*tp + W.age*ag) / (wSum || 1);
@@ -345,6 +460,9 @@
     const list = document.getElementById('horseList-' + raceIndex);
     const horses = [];
     Array.from(list.children).forEach(card => {
+      const scratchCheckbox = card.querySelector('[data-field="scratched"]');
+      if(scratchCheckbox && scratchCheckbox.checked) return; // scratched: keep stats, exclude from calc
+
       const get = (key) => card.querySelector(`[data-field="${key}"]`);
       const name = (get('name').value || '').trim();
       const entry = {
@@ -352,13 +470,16 @@
         age: num(get('age').value),
         hRaces: num(get('hRaces').value),
         hWins: num(get('hWins').value),
-        hPlace: num(get('hPlace').value),
+        hPlace2: num(get('hPlace2').value),
+        hPlace3: num(get('hPlace3').value),
         jRaces: num(get('jRaces').value),
         jWins: num(get('jWins').value),
-        jPlace: num(get('jPlace').value),
+        jPlace2: num(get('jPlace2').value),
+        jPlace3: num(get('jPlace3').value),
         tRaces: num(get('tRaces').value),
         tWins: num(get('tWins').value),
-        tPlace: num(get('tPlace').value),
+        tPlace2: num(get('tPlace2').value),
+        tPlace3: num(get('tPlace3').value),
       };
       // Skip fully-blank cards (never touched)
       const hasAnyData = entry.hRaces || entry.jRaces || entry.tRaces || entry.age;
