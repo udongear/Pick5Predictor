@@ -1,0 +1,107 @@
+{
+  "name": "A View From Above",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "1",
+      "odds": "2/1",
+      "purse": "12000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "5",
+      "odds": "9/2",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "5",
+      "odds": "4/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "10000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "2",
+      "odds": "6/5",
+      "purse": "16000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "18000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "2",
+      "odds": "8/5",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

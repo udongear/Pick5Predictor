@@ -1,0 +1,59 @@
+{
+  "name": "Vegas Run Away",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "16000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "5",
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "post_position": "5",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "8500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

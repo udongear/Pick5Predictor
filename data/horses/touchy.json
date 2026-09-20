@@ -1,0 +1,23 @@
+{
+  "name": "Touchy",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Yedsit Hazlewood",
+      "trainer": "Wesley A. Ward",
+      "finish_position": "2",
+      "odds": "7/5",
+      "purse": "$125,000 (91st Longacres Mile)",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

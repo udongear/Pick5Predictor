@@ -1,0 +1,35 @@
+{
+  "name": "Fordy G",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Karlo Lopez",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

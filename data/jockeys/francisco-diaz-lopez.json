@@ -1,0 +1,97 @@
+{
+  "name": "Francisco Diaz-Lopez",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 11,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "horse": "Bumping River",
+      "trainer": "Jose Navarro",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "horse": "Conrad Meadows",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "horse": "Bumping River",
+      "trainer": "Jose Navarro",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "horse": "Company Girl",
+      "trainer": "Jose Navarro",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "horse": "Dewey Lake",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "horse": "Conrad Meadows",
+      "trainer": "Jose Navarro",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "horse": "Company Girl",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "horse": "Conrad Meadows",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "horse": "Company Girl",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Conrad Meadows",
+      "trainer": "Jose Navarro",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "horse": "Bumping River",
+      "trainer": "Jose Navarro",
+      "finish_position": "4",
+      "odds": "10/1"
+    }
+  ]
+}

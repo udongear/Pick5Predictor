@@ -1,0 +1,47 @@
+{
+  "name": "Con Leche",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$10,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Jairo Moreno",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Calico Tiger",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Al's Big Boy",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Michael Robert Morris",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Michael Robert Morris",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Michael Robert Morris",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$10,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Michael Robert Morris",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "post_position": "10",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Michael Robert Morris",
+      "finish_position": "4",
+      "odds": "30/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Michael Robert Morris",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "25000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "post_position": "9",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Michael Robert Morris",
+      "finish_position": null,
+      "odds": "30/1",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

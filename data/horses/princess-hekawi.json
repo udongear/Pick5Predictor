@@ -1,0 +1,95 @@
+{
+  "name": "Princess Hekawi",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tim McCanna",
+      "finish_position": "1",
+      "odds": "9/2",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tim McCanna",
+      "finish_position": "3",
+      "odds": "9/5",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "1",
+      "odds": "7/5",
+      "purse": "$14,000",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "14000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "24000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

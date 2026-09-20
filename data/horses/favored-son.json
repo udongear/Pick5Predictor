@@ -1,0 +1,59 @@
+{
+  "name": "Favored Son",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Jennifer Whitaker",
+      "trainer": "Howard Belvoir",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "post_position": "11",
+      "jockey": "Jennifer Whitaker",
+      "trainer": "Howard Belvoir",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Jennifer Whitaker",
+      "trainer": "Howard Belvoir",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Jennifer Whitaker",
+      "trainer": "Howard Belvoir",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

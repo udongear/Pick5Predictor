@@ -1,0 +1,33 @@
+{
+  "name": "Cristofer Ochoa",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Heza Runaway Wagon",
+      "trainer": "Hector Magallanes",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Winter Hawk Cartel",
+      "trainer": "Hector Magallanes",
+      "finish_position": "1",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "Valiant Lil Bit",
+      "trainer": "Hector Magallanes",
+      "finish_position": null,
+      "odds": "10/1"
+    }
+  ]
+}

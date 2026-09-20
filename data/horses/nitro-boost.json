@@ -1,0 +1,23 @@
+{
+  "name": "Nitro Boost",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "11000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

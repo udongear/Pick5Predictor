@@ -1,0 +1,71 @@
+{
+  "name": "Winds of Freedom",
+  "role": "horse",
+  "age": null,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "5",
+      "odds": "5/2",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "4",
+      "odds": "4/1",
+      "purse": "12000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "$13,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

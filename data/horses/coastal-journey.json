@@ -1,0 +1,83 @@
+{
+  "name": "Coastal Journey",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Doug McPhee",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Doug McPhee",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "25000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Doug McPhee",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$16,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "15/1",
+      "purse": "13000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Allyssa Morales",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "13000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Allyssa Morales",
+      "trainer": "Doug McPhee",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$13,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

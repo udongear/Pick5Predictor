@@ -1,0 +1,23 @@
+{
+  "name": "Valley Echo",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "8000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

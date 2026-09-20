@@ -1,0 +1,35 @@
+{
+  "name": "Colonel Brock",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-26",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Heath Lawrence",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Heath Lawrence",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

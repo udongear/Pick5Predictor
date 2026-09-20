@@ -1,0 +1,23 @@
+{
+  "name": "Chief Wild Eagle",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-06",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$13,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

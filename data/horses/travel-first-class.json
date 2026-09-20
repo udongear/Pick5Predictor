@@ -1,0 +1,23 @@
+{
+  "name": "Travel First Class",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

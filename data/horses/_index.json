@@ -1,0 +1,6140 @@
+[
+    {
+        "name":  "A Fleet Ride",
+        "file":  "a-fleet-ride.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "A Real Jewel",
+        "file":  "a-real-jewel.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "A Skip in the Park",
+        "file":  "a-skip-in-the-park.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "A View From Above",
+        "file":  "a-view-from-above.json",
+        "races":  8,
+        "wins":  2,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Above Average",
+        "file":  "above-average.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "Above the Ordinary",
+        "file":  "above-the-ordinary.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Acclaimed Preacher",
+        "file":  "acclaimed-preacher.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Marcelino Trujillo"
+    },
+    {
+        "name":  "Adios Jojo",
+        "file":  "adios-jojo.json",
+        "races":  7,
+        "wins":  3,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Adios Nicanor",
+        "file":  "adios-nicanor.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Afjan",
+        "file":  "afjan.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "All About Babes",
+        "file":  "all-about-babes.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "All Gussyed Up",
+        "file":  "all-gussyed-up.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Freddy Ibarra"
+    },
+    {
+        "name":  "Alluring Valentine",
+        "file":  "alluring-valentine.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Almanor",
+        "file":  "almanor.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Aloha Breeze",
+        "file":  "aloha-breeze.json",
+        "races":  5,
+        "wins":  4,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Aloha Chrome",
+        "file":  "aloha-chrome.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Alpine Sermon",
+        "file":  "alpine-sermon.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mary Tate"
+    },
+    {
+        "name":  "Al\u0027s Big Boy",
+        "file":  "als-big-boy.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Michael Robert Morris"
+    },
+    {
+        "name":  "Americain Poet",
+        "file":  "americain-poet.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "American Tell",
+        "file":  "american-tell.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Annabelle\u0027s Asset",
+        "file":  "annabelles-asset.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Annika\u0027s Song",
+        "file":  "annikas-song.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "Another Lifer",
+        "file":  "another-lifer.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Army Knife",
+        "file":  "army-knife.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "At the Cross",
+        "file":  "at-the-cross.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Terri Eaton"
+    },
+    {
+        "name":  "Atmospheric River",
+        "file":  "atmospheric-river.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Autism Inspiration",
+        "file":  "autism-inspiration.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Auto Focus",
+        "file":  "auto-focus.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Avellinasa",
+        "file":  "avellinasa.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Aventapp",
+        "file":  "aventapp.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Baby Waylon",
+        "file":  "baby-waylon.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Bacalar",
+        "file":  "bacalar.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Background",
+        "file":  "background.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Bad Sneakers",
+        "file":  "bad-sneakers.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Baie Longue",
+        "file":  "baie-longue.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Bak to Liberty",
+        "file":  "bak-to-liberty.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Bakburner",
+        "file":  "bakburner.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Baladi",
+        "file":  "baladi.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Bangie Go",
+        "file":  "bangie-go.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  4,
+        "place3":  2,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Barrister Proof",
+        "file":  "barrister-proof.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Bds Dally an Eagle",
+        "file":  "bds-dally-an-eagle.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Skyler Greene"
+    },
+    {
+        "name":  "Bedrock",
+        "file":  "bedrock.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Bee a Freight Train",
+        "file":  "bee-a-freight-train.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mario Portillo"
+    },
+    {
+        "name":  "Behind the Chair",
+        "file":  "behind-the-chair.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Marshall Allen"
+    },
+    {
+        "name":  "Believe in Her",
+        "file":  "believe-in-her.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Bella Ciao Ciao",
+        "file":  "bella-ciao-ciao.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Belle of Edmonds",
+        "file":  "belle-of-edmonds.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Bells and Whistles",
+        "file":  "bells-and-whistles.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Benny Buckets",
+        "file":  "benny-buckets.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Bernie\u0027s Big Baby",
+        "file":  "bernies-big-baby.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Bert\u0027s Prospect",
+        "file":  "berts-prospect.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Betterletitride",
+        "file":  "betterletitride.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Betty Lute",
+        "file":  "betty-lute.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Bewitching Joy",
+        "file":  "bewitching-joy.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Big Brother Ron",
+        "file":  "big-brother-ron.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Big Catty",
+        "file":  "big-catty.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Big Tony T",
+        "file":  "big-tony-t.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Freddy Ibarra"
+    },
+    {
+        "name":  "Big Wheelz",
+        "file":  "big-wheelz.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Debbie Van Horne"
+    },
+    {
+        "name":  "Black Shimmer",
+        "file":  "black-shimmer.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Blackberry Jam",
+        "file":  "blackberry-jam.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "Blackjack and Beer",
+        "file":  "blackjack-and-beer.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Blazing Peme",
+        "file":  "blazing-peme.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Blueberry Budget",
+        "file":  "blueberry-budget.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Candice S. Cryderman"
+    },
+    {
+        "name":  "Bluebird Cafe",
+        "file":  "bluebird-cafe.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Dale Koler"
+    },
+    {
+        "name":  "Bluegrass Go Go",
+        "file":  "bluegrass-go-go.json",
+        "races":  4,
+        "wins":  3,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Bluegrass Lent",
+        "file":  "bluegrass-lent.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Bluelocket",
+        "file":  "bluelocket.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Alan Bozell"
+    },
+    {
+        "name":  "Bobby\u0027s Genie",
+        "file":  "bobbys-genie.json",
+        "races":  8,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Bobs Honey",
+        "file":  "bobs-honey.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Bob\u0027s Vai",
+        "file":  "bobs-vai.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Bolt Action Beau",
+        "file":  "bolt-action-beau.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Boltarra",
+        "file":  "boltarra.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Bonita Muchacha",
+        "file":  "bonita-muchacha.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Booming Bernardo",
+        "file":  "booming-bernardo.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Booster Club",
+        "file":  "booster-club.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Boss Girl",
+        "file":  "boss-girl.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Bourbon Dancer",
+        "file":  "bourbon-dancer.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Valentin L. Garcia"
+    },
+    {
+        "name":  "Bourbon Tiger",
+        "file":  "bourbon-tiger.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Mary Tate"
+    },
+    {
+        "name":  "Bro Bro",
+        "file":  "bro-bro.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Bronze Girl",
+        "file":  "bronze-girl.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Brother o\u0027 Brien",
+        "file":  "brother-o-brien.json",
+        "races":  6,
+        "wins":  3,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Brother Reid",
+        "file":  "brother-reid.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Bruce\u0027s Moose",
+        "file":  "bruces-moose.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Bss Ghost Pepper",
+        "file":  "bss-ghost-pepper.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Emilio Guerrero"
+    },
+    {
+        "name":  "Bull Tiz",
+        "file":  "bull-tiz.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Bumping River",
+        "file":  "bumping-river.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jose Navarro"
+    },
+    {
+        "name":  "Burnin At Midnight",
+        "file":  "burnin-at-midnight.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mary Tate"
+    },
+    {
+        "name":  "Business as Usual",
+        "file":  "business-as-usual.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "C Her Beauty",
+        "file":  "c-her-beauty.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Calico Tiger",
+        "file":  "calico-tiger.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Calmcoolncollected",
+        "file":  "calmcoolncollected.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Steve Bullock"
+    },
+    {
+        "name":  "Candy Caballo",
+        "file":  "candy-caballo.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Candy Charmer",
+        "file":  "candy-charmer.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Cane Creek Road",
+        "file":  "cane-creek-road.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Can\u0027t Catch Kinzy",
+        "file":  "cant-catch-kinzy.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Cantcatchthiscat",
+        "file":  "cantcatchthiscat.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Can\u0027tdealwithit",
+        "file":  "cantdealwithit.json",
+        "races":  8,
+        "wins":  4,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Cantlay",
+        "file":  "cantlay.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Cantputapriceonfun",
+        "file":  "cantputapriceonfun.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Cap It Daddy",
+        "file":  "cap-it-daddy.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Elodio Madrigal"
+    },
+    {
+        "name":  "Cape Blossom",
+        "file":  "cape-blossom.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Cape Royal",
+        "file":  "cape-royal.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Caps and Carnage",
+        "file":  "caps-and-carnage.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Dru S. Hall"
+    },
+    {
+        "name":  "Carita Linda",
+        "file":  "carita-linda.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Catch a Breeze",
+        "file":  "catch-a-breeze.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Cause for Divorce",
+        "file":  "cause-for-divorce.json",
+        "races":  9,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Alan Bozell"
+    },
+    {
+        "name":  "Caviar Cowboy",
+        "file":  "caviar-cowboy.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Champagne Delight",
+        "file":  "champagne-delight.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Chances Taken",
+        "file":  "chances-taken.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Charlie Neal",
+        "file":  "charlie-neal.json",
+        "races":  3,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Charmz",
+        "file":  "charmz.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Chase",
+        "file":  "chase.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Steve Henson"
+    },
+    {
+        "name":  "Chatty Leroybrown",
+        "file":  "chatty-leroybrown.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Cheekwood",
+        "file":  "cheekwood.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Steve Koler"
+    },
+    {
+        "name":  "Chelsiesdanziglite",
+        "file":  "chelsiesdanziglite.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Chica Tigre",
+        "file":  "chica-tigre.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Chick Command",
+        "file":  "chick-command.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Ian Jewell"
+    },
+    {
+        "name":  "Chief Wild Eagle",
+        "file":  "chief-wild-eagle.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Chokechery Shari",
+        "file":  "chokechery-shari.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Chuckanut Bay",
+        "file":  "chuckanut-bay.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Circle of Fire",
+        "file":  "circle-of-fire.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Classic Cinema",
+        "file":  "classic-cinema.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Clubhouse Drama",
+        "file":  "clubhouse-drama.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Cm Mr Boombastic",
+        "file":  "cm-mr-boombastic.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Roberto Guzman"
+    },
+    {
+        "name":  "Coal Front Kid",
+        "file":  "coal-front-kid.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Coastal Girl",
+        "file":  "coastal-girl.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Coastal Jazz",
+        "file":  "coastal-jazz.json",
+        "races":  3,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Coastal Journey",
+        "file":  "coastal-journey.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Doug McPhee"
+    },
+    {
+        "name":  "Coastal Waters",
+        "file":  "coastal-waters.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Coconut Dreams",
+        "file":  "coconut-dreams.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Kimberley Johnston"
+    },
+    {
+        "name":  "Code Breaker",
+        "file":  "code-breaker.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Code of Valor",
+        "file":  "code-of-valor.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Coiffeur",
+        "file":  "coiffeur.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Terri Eaton"
+    },
+    {
+        "name":  "Colonel Brock",
+        "file":  "colonel-brock.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Heath Lawrence"
+    },
+    {
+        "name":  "Come Home",
+        "file":  "come-home.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Come On Amp",
+        "file":  "come-on-amp.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Company Girl",
+        "file":  "company-girl.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  3,
+        "place3":  2,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Con Leche",
+        "file":  "con-leche.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Conrad Meadows",
+        "file":  "conrad-meadows.json",
+        "races":  9,
+        "wins":  3,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Convey to Me",
+        "file":  "convey-to-me.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Corn Pop",
+        "file":  "corn-pop.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Michael Robert Morris"
+    },
+    {
+        "name":  "Count Dalia",
+        "file":  "count-dalia.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Counteract",
+        "file":  "counteract.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Coyote Time",
+        "file":  "coyote-time.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Cozmic Brownie",
+        "file":  "cozmic-brownie.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Cozumel",
+        "file":  "cozumel.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Creative Om",
+        "file":  "creative-om.json",
+        "races":  5,
+        "wins":  3,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Creative Union",
+        "file":  "creative-union.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Creme de Menthe",
+        "file":  "creme-de-menthe.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Cross the Country",
+        "file":  "cross-the-country.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Crossbone",
+        "file":  "crossbone.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Crown Council",
+        "file":  "crown-council.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Robert Gilker"
+    },
+    {
+        "name":  "C\u0027S Lilly Dancer",
+        "file":  "cs-lilly-dancer.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Cupid Express",
+        "file":  "cupid-express.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Cut N Curl",
+        "file":  "cut-n-curl.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Terri Eaton"
+    },
+    {
+        "name":  "D K\u0027s Crown",
+        "file":  "d-ks-crown.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Valentin L. (Picho) Garcia"
+    },
+    {
+        "name":  "Da Bel Fiore",
+        "file":  "da-bel-fiore.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Anne Wisdom"
+    },
+    {
+        "name":  "Da Bros Cartel",
+        "file":  "da-bros-cartel.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Da Smoke",
+        "file":  "da-smoke.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Anne Wisdom"
+    },
+    {
+        "name":  "Daddys Nina",
+        "file":  "daddys-nina.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Marcelino Trujillo"
+    },
+    {
+        "name":  "Dad\u0027s Jubilee",
+        "file":  "dads-jubilee.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Dandy Day",
+        "file":  "dandy-day.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Dash for Zaylee",
+        "file":  "dash-for-zaylee.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Hector Magallanes"
+    },
+    {
+        "name":  "Dash to the Flash T",
+        "file":  "dash-to-the-flash-t.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Benito Curiel"
+    },
+    {
+        "name":  "Dc Chengs Lady Rose",
+        "file":  "dc-chengs-lady-rose.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "John R. Harris"
+    },
+    {
+        "name":  "Dc Ladys Dashn Eagle",
+        "file":  "dc-ladys-dashn-eagle.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Hector Magallanes"
+    },
+    {
+        "name":  "Decorated Heroine",
+        "file":  "decorated-heroine.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gilberto Madrigal"
+    },
+    {
+        "name":  "Dekudylan",
+        "file":  "dekudylan.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Delayed Not Denied",
+        "file":  "delayed-not-denied.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Steve Bullock"
+    },
+    {
+        "name":  "Denada",
+        "file":  "denada.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Deputy\u0027s Dancer",
+        "file":  "deputys-dancer.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Derrygoolin",
+        "file":  "derrygoolin.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Robert Baze"
+    },
+    {
+        "name":  "Desert Surprise",
+        "file":  "desert-surprise.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Robert W. Leonard"
+    },
+    {
+        "name":  "Designated Runner",
+        "file":  "designated-runner.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "Dewey Lake",
+        "file":  "dewey-lake.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Navarro"
+    },
+    {
+        "name":  "Diamond Dasher",
+        "file":  "diamond-dasher.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Diamond Dee",
+        "file":  "diamond-dee.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Dirt Road Red",
+        "file":  "dirt-road-red.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Disco Danzing",
+        "file":  "disco-danzing.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Dixie\u0027s Delight",
+        "file":  "dixies-delight.json",
+        "races":  8,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Doyou Hearyourself",
+        "file":  "doyou-hearyourself.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Dragonella",
+        "file":  "dragonella.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "Draw Nigh",
+        "file":  "draw-nigh.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Terri Eaton"
+    },
+    {
+        "name":  "Draw the Foul",
+        "file":  "draw-the-foul.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Dress Rehearsal",
+        "file":  "dress-rehearsal.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Drewy",
+        "file":  "drewy.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Dale Koler"
+    },
+    {
+        "name":  "Drive Train",
+        "file":  "drive-train.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Dynamic Dee Dee",
+        "file":  "dynamic-dee-dee.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jaqueline Smith"
+    },
+    {
+        "name":  "Dynamic Secret",
+        "file":  "dynamic-secret.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Eddiecoyle",
+        "file":  "eddiecoyle.json",
+        "races":  3,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Eileen",
+        "file":  "eileen.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "El Bromista",
+        "file":  "el-bromista.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "El Cid",
+        "file":  "el-cid.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Serjio F. Garcia"
+    },
+    {
+        "name":  "El Joy",
+        "file":  "el-joy.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Elder Mack",
+        "file":  "elder-mack.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Elegant Boy",
+        "file":  "elegant-boy.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Elevado",
+        "file":  "elevado.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Michael Robert Morris"
+    },
+    {
+        "name":  "Empirical",
+        "file":  "empirical.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Steve Henson"
+    },
+    {
+        "name":  "Enos Slaughter",
+        "file":  "enos-slaughter.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Kimberley Johnston"
+    },
+    {
+        "name":  "Epic in Time",
+        "file":  "epic-in-time.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Escapefromparadise",
+        "file":  "escapefromparadise.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Liz Kowalski"
+    },
+    {
+        "name":  "Evie\u0027s Song",
+        "file":  "evies-song.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Exactamundo",
+        "file":  "exactamundo.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "Executive Chef",
+        "file":  "executive-chef.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Exington",
+        "file":  "exington.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Express Girl",
+        "file":  "express-girl.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Eyelight",
+        "file":  "eyelight.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "F B I Bob",
+        "file":  "f-b-i-bob.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Fae Allannah",
+        "file":  "fae-allannah.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Falling Leaves",
+        "file":  "falling-leaves.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Fantastic Day",
+        "file":  "fantastic-day.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Fast Fly",
+        "file":  "fast-fly.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Juan Manuel Marquez"
+    },
+    {
+        "name":  "Fasttraintojersey",
+        "file":  "fasttraintojersey.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Favored Son",
+        "file":  "favored-son.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Howard Belvoir"
+    },
+    {
+        "name":  "Final Out",
+        "file":  "final-out.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "Firewalker",
+        "file":  "firewalker.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Howard Belvoir"
+    },
+    {
+        "name":  "Five Twenty Sunset",
+        "file":  "five-twenty-sunset.json",
+        "races":  8,
+        "wins":  2,
+        "place2":  1,
+        "place3":  3,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Fix It Quick",
+        "file":  "fix-it-quick.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Flash That Smile",
+        "file":  "flash-that-smile.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Flight Ryder",
+        "file":  "flight-ryder.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Fly Farther",
+        "file":  "fly-farther.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Flyin By",
+        "file":  "flyin-by.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Kimberley Johnston"
+    },
+    {
+        "name":  "Flyin\u0027wildnfree",
+        "file":  "flyinwildnfree.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Fordy G",
+        "file":  "fordy-g.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Fortyshadesoftiger",
+        "file":  "fortyshadesoftiger.json",
+        "races":  10,
+        "wins":  3,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Fraser Landing",
+        "file":  "fraser-landing.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Fred Mo",
+        "file":  "fred-mo.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Robert Baze"
+    },
+    {
+        "name":  "Fruit Lutes",
+        "file":  "fruit-lutes.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Gamblin Teri Bee",
+        "file":  "gamblin-teri-bee.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Gary\u0027s Echo",
+        "file":  "garys-echo.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "General Jimbo",
+        "file":  "general-jimbo.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Gentlemen\u0027s Club",
+        "file":  "gentlemens-club.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Gi Gis Map",
+        "file":  "gi-gis-map.json",
+        "races":  7,
+        "wins":  3,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Gianola",
+        "file":  "gianola.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Giant Impact",
+        "file":  "giant-impact.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Kimberley Johnston"
+    },
+    {
+        "name":  "Gig Street Victory",
+        "file":  "gig-street-victory.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Ginger in Charge",
+        "file":  "ginger-in-charge.json",
+        "races":  6,
+        "wins":  3,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Girl At Home",
+        "file":  "girl-at-home.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Glorious Run",
+        "file":  "glorious-run.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Glory Sunday",
+        "file":  "glory-sunday.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Go Down Town",
+        "file":  "go-down-town.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Go Lent Go",
+        "file":  "go-lent-go.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jaymie Pearman Cruz"
+    },
+    {
+        "name":  "Go Prancealot",
+        "file":  "go-prancealot.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Goin\u0027 South",
+        "file":  "goin-south.json",
+        "races":  7,
+        "wins":  3,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Gold Coast Girl",
+        "file":  "gold-coast-girl.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Gold Lane",
+        "file":  "gold-lane.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Golden Regal",
+        "file":  "golden-regal.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Golden River",
+        "file":  "golden-river.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Good Focus",
+        "file":  "good-focus.json",
+        "races":  5,
+        "wins":  3,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Gordy\u0027s Boy",
+        "file":  "gordys-boy.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Guillermo Preciado"
+    },
+    {
+        "name":  "Got Your Six",
+        "file":  "got-your-six.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Gottherizz",
+        "file":  "gottherizz.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Gracie K",
+        "file":  "gracie-k.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Elodio Madrigal"
+    },
+    {
+        "name":  "Great Runner",
+        "file":  "great-runner.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Greatful Attitude",
+        "file":  "greatful-attitude.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Guard Your Spot",
+        "file":  "guard-your-spot.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Doug McPhee"
+    },
+    {
+        "name":  "Guide My Steps",
+        "file":  "guide-my-steps.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Gypsy Gun",
+        "file":  "gypsy-gun.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Michael Bullene"
+    },
+    {
+        "name":  "Gypsy Lynn",
+        "file":  "gypsy-lynn.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Hacksaw Mountain",
+        "file":  "hacksaw-mountain.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Navarro"
+    },
+    {
+        "name":  "Hadlees Honor",
+        "file":  "hadlees-honor.json",
+        "races":  9,
+        "wins":  2,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Haka",
+        "file":  "haka.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Howard Belvoir"
+    },
+    {
+        "name":  "Hakuhia",
+        "file":  "hakuhia.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Steve C. Fisher"
+    },
+    {
+        "name":  "Halo\u0027s Valor",
+        "file":  "halos-valor.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Handsome Ticket",
+        "file":  "handsome-ticket.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Happy Is",
+        "file":  "happy-is.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Marcelino Trujillo"
+    },
+    {
+        "name":  "Harbor Buddy",
+        "file":  "harbor-buddy.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Harbor of Hope",
+        "file":  "harbor-of-hope.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Hatagasal",
+        "file":  "hatagasal.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Ramiro Meraz Martinez"
+    },
+    {
+        "name":  "Hawker",
+        "file":  "hawker.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Helen Gone",
+        "file":  "helen-gone.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "He\u0027s a Mister",
+        "file":  "hes-a-mister.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "He\u0027s Not Talking",
+        "file":  "hes-not-talking.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Doug McPhee"
+    },
+    {
+        "name":  "Hey Sequoia",
+        "file":  "hey-sequoia.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Heza Runaway Wagon",
+        "file":  "heza-runaway-wagon.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Hector Magallanes"
+    },
+    {
+        "name":  "Higher Performance",
+        "file":  "higher-performance.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Hillybilly Hot Rod",
+        "file":  "hillybilly-hot-rod.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Honey Red",
+        "file":  "honey-red.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Honoring Autism",
+        "file":  "honoring-autism.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Hoping She Will",
+        "file":  "hoping-she-will.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Horizon Wildcat",
+        "file":  "horizon-wildcat.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Hot Betty",
+        "file":  "hot-betty.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Elodio Madrigal"
+    },
+    {
+        "name":  "Hot Goblin",
+        "file":  "hot-goblin.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Hot Rod Christine",
+        "file":  "hot-rod-christine.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "House of Lords",
+        "file":  "house-of-lords.json",
+        "races":  7,
+        "wins":  3,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "I M Coasted",
+        "file":  "i-m-coasted.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Marshall Allen"
+    },
+    {
+        "name":  "Ice Tower",
+        "file":  "ice-tower.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Il Vincenzo",
+        "file":  "il-vincenzo.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Melissa Ledford"
+    },
+    {
+        "name":  "Illusion of Choice",
+        "file":  "illusion-of-choice.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Marshall Allen"
+    },
+    {
+        "name":  "I\u0027m Noble",
+        "file":  "im-noble.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "I\u0027m Ok",
+        "file":  "im-ok.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "I\u0027m Telling Mom",
+        "file":  "im-telling-mom.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Ima Flyin Fool",
+        "file":  "ima-flyin-fool.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Freddy Ibarra"
+    },
+    {
+        "name":  "Ima Margarita Girl",
+        "file":  "ima-margarita-girl.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Melissa Ledford"
+    },
+    {
+        "name":  "Immaciata",
+        "file":  "immaciata.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Impassable",
+        "file":  "impassable.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Howard Belvoir"
+    },
+    {
+        "name":  "In Without Knockin",
+        "file":  "in-without-knockin.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Inclusion Matters",
+        "file":  "inclusion-matters.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Infernal Tori",
+        "file":  "infernal-tori.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Alan Bozell"
+    },
+    {
+        "name":  "Inorbit",
+        "file":  "inorbit.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Into My Sunset",
+        "file":  "into-my-sunset.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Inzaway",
+        "file":  "inzaway.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Fidel Alejandre"
+    },
+    {
+        "name":  "Island Paradise",
+        "file":  "island-paradise.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Its Kraken Time",
+        "file":  "its-kraken-time.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Anne Wisdom"
+    },
+    {
+        "name":  "Its Thievery",
+        "file":  "its-thievery.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "It\u0027s Time",
+        "file":  "its-time.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Diego Guerrero"
+    },
+    {
+        "name":  "Itsgrandsalamitime",
+        "file":  "itsgrandsalamitime.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Iza Diva",
+        "file":  "iza-diva.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "J. A. T. O. Indy",
+        "file":  "j-a-t-o-indy.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "J. B. Books",
+        "file":  "j-b-books.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Janey",
+        "file":  "janey.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Jbc Jet One",
+        "file":  "jbc-jet-one.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Juan Baca"
+    },
+    {
+        "name":  "Jersey Sunset",
+        "file":  "jersey-sunset.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Jess in Time",
+        "file":  "jess-in-time.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Jess Mo Money",
+        "file":  "jess-mo-money.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Steve Bullock"
+    },
+    {
+        "name":  "Jimmy B",
+        "file":  "jimmy-b.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Jimmy\u0027s Wild Boy",
+        "file":  "jimmys-wild-boy.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mary Tate"
+    },
+    {
+        "name":  "Jin Tong",
+        "file":  "jin-tong.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Joey Ten",
+        "file":  "joey-ten.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Jullian in Paris",
+        "file":  "jullian-in-paris.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  4,
+        "place3":  2,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Just Gotta Shine",
+        "file":  "just-gotta-shine.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Debbie Van Horne"
+    },
+    {
+        "name":  "K R Rules",
+        "file":  "k-r-rules.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Keep It Coming",
+        "file":  "keep-it-coming.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Ian Jewell"
+    },
+    {
+        "name":  "Kenleyssecretbeau",
+        "file":  "kenleyssecretbeau.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Khaiky\u0027s Command",
+        "file":  "khaikys-command.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jaymie Pearman Cruz"
+    },
+    {
+        "name":  "Kingstown Mayor",
+        "file":  "kingstown-mayor.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Kinky Moon",
+        "file":  "kinky-moon.json",
+        "races":  6,
+        "wins":  3,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Steve C. Fisher"
+    },
+    {
+        "name":  "Kir Royale",
+        "file":  "kir-royale.json",
+        "races":  7,
+        "wins":  3,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Kiss Don\u0027t Tell",
+        "file":  "kiss-dont-tell.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Kiss the Tiger",
+        "file":  "kiss-the-tiger.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Knaughty Knight",
+        "file":  "knaughty-knight.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Knight Beauty",
+        "file":  "knight-beauty.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Knightline",
+        "file":  "knightline.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Knock\u0027em Out Jerry",
+        "file":  "knockem-out-jerry.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Kraken Up",
+        "file":  "kraken-up.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Kris\u0027s Gold",
+        "file":  "kriss-gold.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Kristin Lee",
+        "file":  "kristin-lee.json",
+        "races":  5,
+        "wins":  4,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Kyalam",
+        "file":  "kyalam.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  2,
+        "place3":  4,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "La Bella Jg",
+        "file":  "la-bella-jg.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Guadalupe Gomez-Canchola"
+    },
+    {
+        "name":  "La Bella Mere",
+        "file":  "la-bella-mere.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Roberto Guzman Herrera"
+    },
+    {
+        "name":  "La Bestia Jg",
+        "file":  "la-bestia-jg.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Guadalupe Gomez-Canchola"
+    },
+    {
+        "name":  "La Chata Jg",
+        "file":  "la-chata-jg.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Guadalupe Gomez-Canchola"
+    },
+    {
+        "name":  "La Fenix Jg",
+        "file":  "la-fenix-jg.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Guadalupe Gomez-Canchola"
+    },
+    {
+        "name":  "La Popis",
+        "file":  "la-popis.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Lamporghini",
+        "file":  "lamporghini.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Lapush",
+        "file":  "lapush.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Lead the Charge",
+        "file":  "lead-the-charge.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  4,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Leah\u0027s Lute",
+        "file":  "leahs-lute.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Lee Five T",
+        "file":  "lee-five-t.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mario Portillo"
+    },
+    {
+        "name":  "Let\u0027s Go Champ",
+        "file":  "lets-go-champ.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Ian Jewell"
+    },
+    {
+        "name":  "Libby\u0027s Gambit",
+        "file":  "libbys-gambit.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Liberty Wolf",
+        "file":  "liberty-wolf.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Light the Beam",
+        "file":  "light-the-beam.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Lil Richards Bello",
+        "file":  "lil-richards-bello.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Lil Slappy",
+        "file":  "lil-slappy.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Limo to Vegas",
+        "file":  "limo-to-vegas.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Little Minnie Mo",
+        "file":  "little-minnie-mo.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Cliff Balcom"
+    },
+    {
+        "name":  "Little to No Money",
+        "file":  "little-to-no-money.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Livin Right",
+        "file":  "livin-right.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Lord of Light",
+        "file":  "lord-of-light.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Lotsa Kitty",
+        "file":  "lotsa-kitty.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Louie the First",
+        "file":  "louie-the-first.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Louisiana Dashinlady",
+        "file":  "louisiana-dashinlady.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Fernando Fernandez"
+    },
+    {
+        "name":  "Love Da Gig",
+        "file":  "love-da-gig.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Lucky Code",
+        "file":  "lucky-code.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Scott Freeman"
+    },
+    {
+        "name":  "Lucy L",
+        "file":  "lucy-l.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Lula Bella",
+        "file":  "lula-bella.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Luna Linda",
+        "file":  "luna-linda.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Marcelino Trujillo"
+    },
+    {
+        "name":  "Macnamara",
+        "file":  "macnamara.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Made to Impact",
+        "file":  "made-to-impact.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Magic Jewel",
+        "file":  "magic-jewel.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Majorical",
+        "file":  "majorical.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Make Mo Mine",
+        "file":  "make-mo-mine.json",
+        "races":  3,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Malibu Lady",
+        "file":  "malibu-lady.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Mamarando",
+        "file":  "mamarando.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Marks Hip",
+        "file":  "marks-hip.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Fidel Alejandre"
+    },
+    {
+        "name":  "Mattie Goincoastal",
+        "file":  "mattie-goincoastal.json",
+        "races":  5,
+        "wins":  3,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Maximum Sparkle",
+        "file":  "maximum-sparkle.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Melba\u0027s Gold",
+        "file":  "melbas-gold.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Melidous Sonnet",
+        "file":  "melidous-sonnet.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Cliff Balcom"
+    },
+    {
+        "name":  "Melvins Lute",
+        "file":  "melvins-lute.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Midnight Fury",
+        "file":  "midnight-fury.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Midnight Tiger",
+        "file":  "midnight-tiger.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Steve Henson"
+    },
+    {
+        "name":  "Milkman Express",
+        "file":  "milkman-express.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Mimi Kai",
+        "file":  "mimi-kai.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Miner League",
+        "file":  "miner-league.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Miscalculation",
+        "file":  "miscalculation.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Hector Magallanes"
+    },
+    {
+        "name":  "Mischiefs Causeway",
+        "file":  "mischiefs-causeway.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Mischievous Emma",
+        "file":  "mischievous-emma.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Fidel Alejandre"
+    },
+    {
+        "name":  "Miss Dynamic",
+        "file":  "miss-dynamic.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Miss Royal Hawk",
+        "file":  "miss-royal-hawk.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Miss Union",
+        "file":  "miss-union.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Mister O",
+        "file":  "mister-o.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Miz Imogee",
+        "file":  "miz-imogee.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Mo Grey",
+        "file":  "mo-grey.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Mo Sassy",
+        "file":  "mo-sassy.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Mobley",
+        "file":  "mobley.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Mocktails Anyone",
+        "file":  "mocktails-anyone.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Mojave",
+        "file":  "mojave.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Moneyshot",
+        "file":  "moneyshot.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Ian Jewell"
+    },
+    {
+        "name":  "Monte de Chevre",
+        "file":  "monte-de-chevre.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Anne Wisdom"
+    },
+    {
+        "name":  "Moon Light Cre",
+        "file":  "moon-light-cre.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sergio Reyes"
+    },
+    {
+        "name":  "Moonrise Serenade",
+        "file":  "moonrise-serenade.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "More Than Ordinary",
+        "file":  "more-than-ordinary.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Morro Morro",
+        "file":  "morro-morro.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Mosun",
+        "file":  "mosun.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Mount Pelliar",
+        "file":  "mount-pelliar.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Mr Flaming Dash",
+        "file":  "mr-flaming-dash.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Mr Love Muffin",
+        "file":  "mr-love-muffin.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Mr Royal Cartel",
+        "file":  "mr-royal-cartel.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Mr. Executive",
+        "file":  "mr-executive.json",
+        "races":  9,
+        "wins":  2,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Robert Baze"
+    },
+    {
+        "name":  "Mr. Fireball",
+        "file":  "mr-fireball.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Mr. Mount Dutton",
+        "file":  "mr-mount-dutton.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Ms Flashy Harbor",
+        "file":  "ms-flashy-harbor.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  3,
+        "place3":  3,
+        "trainer":  "Steve Bullock"
+    },
+    {
+        "name":  "My Best Gift",
+        "file":  "my-best-gift.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "My Eliana",
+        "file":  "my-eliana.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "My Leading Lady",
+        "file":  "my-leading-lady.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "My Sweet Forza",
+        "file":  "my-sweet-forza.json",
+        "races":  9,
+        "wins":  2,
+        "place2":  4,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "My Vino",
+        "file":  "my-vino.json",
+        "races":  9,
+        "wins":  2,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Jose Navarro"
+    },
+    {
+        "name":  "Mysterious Cartel",
+        "file":  "mysterious-cartel.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Mysterious Hero",
+        "file":  "mysterious-hero.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jose A. Rosales Gomez"
+    },
+    {
+        "name":  "Nan Elizabeth",
+        "file":  "nan-elizabeth.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Nathan Knows Best",
+        "file":  "nathan-knows-best.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Nation of Faith",
+        "file":  "nation-of-faith.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Native Empress",
+        "file":  "native-empress.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Naval Harbor",
+        "file":  "naval-harbor.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Nephele",
+        "file":  "nephele.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Scott Freeman"
+    },
+    {
+        "name":  "Nightcap Recap",
+        "file":  "nightcap-recap.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Nitro Boost",
+        "file":  "nitro-boost.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "No Ordinary Tiger",
+        "file":  "no-ordinary-tiger.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Robert Baze"
+    },
+    {
+        "name":  "Nothing Is Forever",
+        "file":  "nothing-is-forever.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Now Cato",
+        "file":  "now-cato.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Now Then",
+        "file":  "now-then.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Number Thirtyfour",
+        "file":  "number-thirtyfour.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Obsessed With You",
+        "file":  "obsessed-with-you.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Melissa Ledford"
+    },
+    {
+        "name":  "Obsidian Storm",
+        "file":  "obsidian-storm.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Francisco Rodriguez"
+    },
+    {
+        "name":  "Oh Fudge",
+        "file":  "oh-fudge.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Emilio Guerrero"
+    },
+    {
+        "name":  "Oh My Vron",
+        "file":  "oh-my-vron.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Ole\u0027s Surprise",
+        "file":  "oles-surprise.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "Olivian",
+        "file":  "olivian.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Olympic Legend",
+        "file":  "olympic-legend.json",
+        "races":  9,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Candice S. Cryderman"
+    },
+    {
+        "name":  "Om by Dark",
+        "file":  "om-by-dark.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Om Fire",
+        "file":  "om-fire.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Liz Kowalski"
+    },
+    {
+        "name":  "Omache Girl",
+        "file":  "omache-girl.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "One Fabulous Cartel",
+        "file":  "one-fabulous-cartel.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Diego Guerrero"
+    },
+    {
+        "name":  "One Phil",
+        "file":  "one-phil.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  3,
+        "place3":  2,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Oneonta",
+        "file":  "oneonta.json",
+        "races":  6,
+        "wins":  3,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Ooh Baby It\u0027s Me",
+        "file":  "ooh-baby-its-me.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kimberley Johnston"
+    },
+    {
+        "name":  "Ophir Gold",
+        "file":  "ophir-gold.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "O\u0027Ravenna",
+        "file":  "oravenna.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Oregonian",
+        "file":  "oregonian.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Orting Mist",
+        "file":  "orting-mist.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Oscar Production",
+        "file":  "oscar-production.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Scott Freeman"
+    },
+    {
+        "name":  "Our Bloke",
+        "file":  "our-bloke.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Our Hula Girl",
+        "file":  "our-hula-girl.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Our Rembrandt",
+        "file":  "our-rembrandt.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Out Til Midnight",
+        "file":  "out-til-midnight.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Owhatarush",
+        "file":  "owhatarush.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Anne Wisdom"
+    },
+    {
+        "name":  "Pakas Secret",
+        "file":  "pakas-secret.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Parade of Dreams",
+        "file":  "parade-of-dreams.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Pearl Blue",
+        "file":  "pearl-blue.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Pearl Essence",
+        "file":  "pearl-essence.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Perfect Stories",
+        "file":  "perfect-stories.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Peso",
+        "file":  "peso.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Peter Flies",
+        "file":  "peter-flies.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Petite Ange",
+        "file":  "petite-ange.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jaymie Pearman Cruz"
+    },
+    {
+        "name":  "Pick a Lane Frank",
+        "file":  "pick-a-lane-frank.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Pistol Power",
+        "file":  "pistol-power.json",
+        "races":  7,
+        "wins":  3,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Platinum Diva",
+        "file":  "platinum-diva.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Playa Luna",
+        "file":  "playa-luna.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Pocket Knife",
+        "file":  "pocket-knife.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Polacco",
+        "file":  "polacco.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Polar Patrol",
+        "file":  "polar-patrol.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Polaris Dawn",
+        "file":  "polaris-dawn.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Pontiff\u0027s Prayer",
+        "file":  "pontiffs-prayer.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Victor M. Trujillo"
+    },
+    {
+        "name":  "Pop d\u0027Oro",
+        "file":  "pop-doro.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Prancin Lady",
+        "file":  "prancin-lady.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Steve C. Fisher"
+    },
+    {
+        "name":  "Prancing Matilda",
+        "file":  "prancing-matilda.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Prancipants",
+        "file":  "prancipants.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Precise Timing",
+        "file":  "precise-timing.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Pretty Roxs",
+        "file":  "pretty-roxs.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Alan Bozell"
+    },
+    {
+        "name":  "Prime Number",
+        "file":  "prime-number.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Prince of Memphis",
+        "file":  "prince-of-memphis.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Prince of Shadows",
+        "file":  "prince-of-shadows.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Princess Amber",
+        "file":  "princess-amber.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Princess Fave",
+        "file":  "princess-fave.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Princess Hekawi",
+        "file":  "princess-hekawi.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Prowling Cat",
+        "file":  "prowling-cat.json",
+        "races":  8,
+        "wins":  3,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Pure Cane Sugar",
+        "file":  "pure-cane-sugar.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Pure Dynamite",
+        "file":  "pure-dynamite.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Steve Bullock"
+    },
+    {
+        "name":  "Quick Omen",
+        "file":  "quick-omen.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "R Barracuda",
+        "file":  "r-barracuda.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jaymie Pearman Cruz"
+    },
+    {
+        "name":  "R D Stimulus",
+        "file":  "r-d-stimulus.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Robert Baze"
+    },
+    {
+        "name":  "Rabble",
+        "file":  "rabble.json",
+        "races":  8,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Race a Roany",
+        "file":  "race-a-roany.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Raven Rendezvous",
+        "file":  "raven-rendezvous.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Ready to Gig",
+        "file":  "ready-to-gig.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Robert Baze"
+    },
+    {
+        "name":  "Real Good Magic",
+        "file":  "real-good-magic.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Red Memorys",
+        "file":  "red-memorys.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Reef City",
+        "file":  "reef-city.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Regarding Harry",
+        "file":  "regarding-harry.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Rhodium Runner",
+        "file":  "rhodium-runner.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Riding By",
+        "file":  "riding-by.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Right Hand Ryder",
+        "file":  "right-hand-ryder.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Rise Up and Go",
+        "file":  "rise-up-and-go.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "River Dance",
+        "file":  "river-dance.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Scott Freeman"
+    },
+    {
+        "name":  "Riveralation",
+        "file":  "riveralation.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Robin Racer",
+        "file":  "robin-racer.json",
+        "races":  5,
+        "wins":  4,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Rocksalot",
+        "file":  "rocksalot.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Sarah Jennings"
+    },
+    {
+        "name":  "Rockyscents",
+        "file":  "rockyscents.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Roll Dem Bones",
+        "file":  "roll-dem-bones.json",
+        "races":  9,
+        "wins":  3,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Rondelito",
+        "file":  "rondelito.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Steve Henson"
+    },
+    {
+        "name":  "Rons Golden Secret",
+        "file":  "rons-golden-secret.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Root Beer Paul",
+        "file":  "root-beer-paul.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Roses R Blue",
+        "file":  "roses-r-blue.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Roxie\u0027s Secret",
+        "file":  "roxies-secret.json",
+        "races":  10,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "David B. Martinez"
+    },
+    {
+        "name":  "Royal Halo",
+        "file":  "royal-halo.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Mary E. Pirone"
+    },
+    {
+        "name":  "Rtm Ginsburg",
+        "file":  "rtm-ginsburg.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Mark Hanson"
+    },
+    {
+        "name":  "Ruler of Angels",
+        "file":  "ruler-of-angels.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Marcelino Trujillo"
+    },
+    {
+        "name":  "Run Baba Run",
+        "file":  "run-baba-run.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Run On Om",
+        "file":  "run-on-om.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Ryker\u0027s Heat",
+        "file":  "rykers-heat.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Sailing Force",
+        "file":  "sailing-force.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Saint Indie",
+        "file":  "saint-indie.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Saint Mihiel",
+        "file":  "saint-mihiel.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Saleen G T",
+        "file":  "saleen-g-t.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Samarolu",
+        "file":  "samarolu.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Mark Cloutier"
+    },
+    {
+        "name":  "Savita",
+        "file":  "savita.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Alan Bozell"
+    },
+    {
+        "name":  "Schoolofhardknocks",
+        "file":  "schoolofhardknocks.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Scopello",
+        "file":  "scopello.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Scotlynn Rae",
+        "file":  "scotlynn-rae.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Seas of Normandy",
+        "file":  "seas-of-normandy.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Ian Jewell"
+    },
+    {
+        "name":  "Secret Hottie",
+        "file":  "secret-hottie.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Seeyounow",
+        "file":  "seeyounow.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Senor Tequilas",
+        "file":  "senor-tequilas.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Shadowed Thoughts",
+        "file":  "shadowed-thoughts.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Hon Cheung Jerry Kum"
+    },
+    {
+        "name":  "Shady Creek",
+        "file":  "shady-creek.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Shady Harbor",
+        "file":  "shady-harbor.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Shady Rambler",
+        "file":  "shady-rambler.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Shanghai Barbie",
+        "file":  "shanghai-barbie.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Sharp Attitude",
+        "file":  "sharp-attitude.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Sharp Ride",
+        "file":  "sharp-ride.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Shaughnessy",
+        "file":  "shaughnessy.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Robert Gilker"
+    },
+    {
+        "name":  "She\u0027s a Lethal One",
+        "file":  "shes-a-lethal-one.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Melissa Ledford"
+    },
+    {
+        "name":  "Shes a Rare Beauty",
+        "file":  "shes-a-rare-beauty.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "She\u0027s Just Grand",
+        "file":  "shes-just-grand.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Shes Vals Barkley",
+        "file":  "shes-vals-barkley.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Anne Wisdom"
+    },
+    {
+        "name":  "Shiny Orb",
+        "file":  "shiny-orb.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Sarah Jennings"
+    },
+    {
+        "name":  "Si That Tiger",
+        "file":  "si-that-tiger.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Sierra Silver Heel",
+        "file":  "sierra-silver-heel.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Silent Beauty",
+        "file":  "silent-beauty.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Larry Ramnarine"
+    },
+    {
+        "name":  "Silicon Native",
+        "file":  "silicon-native.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Silver Ice",
+        "file":  "silver-ice.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "Simonsito",
+        "file":  "simonsito.json",
+        "races":  9,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Simply Gracious",
+        "file":  "simply-gracious.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Simply Smiles",
+        "file":  "simply-smiles.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Sing a Happy Song",
+        "file":  "sing-a-happy-song.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Sir Argento",
+        "file":  "sir-argento.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Candice S. Cryderman"
+    },
+    {
+        "name":  "Sir Bark Knight",
+        "file":  "sir-bark-knight.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Slew Skies",
+        "file":  "slew-skies.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Ramiro Meraz Martinez"
+    },
+    {
+        "name":  "Slew\u0027s Tiz Whiz",
+        "file":  "slews-tiz-whiz.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  3,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Slippery Silk",
+        "file":  "slippery-silk.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Smiling Goodbye",
+        "file":  "smiling-goodbye.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Smoothie Ryder",
+        "file":  "smoothie-ryder.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Social Status",
+        "file":  "social-status.json",
+        "races":  7,
+        "wins":  2,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Solo Gano",
+        "file":  "solo-gano.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Solo Un Beso",
+        "file":  "solo-un-beso.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Someday Lady",
+        "file":  "someday-lady.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Somekindaoutlaw",
+        "file":  "somekindaoutlaw.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Doug McPhee"
+    },
+    {
+        "name":  "Son of Cupid",
+        "file":  "son-of-cupid.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jack McCartney"
+    },
+    {
+        "name":  "Sonoma Sam",
+        "file":  "sonoma-sam.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sarah Jennings"
+    },
+    {
+        "name":  "South Bay",
+        "file":  "south-bay.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Southern Anton",
+        "file":  "southern-anton.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Spectacular Tiger",
+        "file":  "spectacular-tiger.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Steve C. Fisher"
+    },
+    {
+        "name":  "Speed It Up",
+        "file":  "speed-it-up.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Melissa Ledford"
+    },
+    {
+        "name":  "Spicy Coronarita",
+        "file":  "spicy-coronarita.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Melissa Ledford"
+    },
+    {
+        "name":  "Spicy Rosso",
+        "file":  "spicy-rosso.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "St. Elmo",
+        "file":  "st-elmo.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Michael Puhich"
+    },
+    {
+        "name":  "Stan From Malibu",
+        "file":  "stan-from-malibu.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Stanford Bay",
+        "file":  "stanford-bay.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Robert Gilker"
+    },
+    {
+        "name":  "Star Travel",
+        "file":  "star-travel.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Vince Gibson"
+    },
+    {
+        "name":  "Start Dreamin",
+        "file":  "start-dreamin.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Stay Sassy",
+        "file":  "stay-sassy.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Stealin Stuff",
+        "file":  "stealin-stuff.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Stephen James",
+        "file":  "stephen-james.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Mary E. Pirone"
+    },
+    {
+        "name":  "Stop and a Tres",
+        "file":  "stop-and-a-tres.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Storm Harbor",
+        "file":  "storm-harbor.json",
+        "races":  6,
+        "wins":  3,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Steve Bullock"
+    },
+    {
+        "name":  "Stormy Lent",
+        "file":  "stormy-lent.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Patty Leaney"
+    },
+    {
+        "name":  "Stratojet",
+        "file":  "stratojet.json",
+        "races":  5,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Street Gun",
+        "file":  "street-gun.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Street Mogul",
+        "file":  "street-mogul.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Hilario Perez"
+    },
+    {
+        "name":  "Street Vendor",
+        "file":  "street-vendor.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Stretch Run",
+        "file":  "stretch-run.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Subtle Prince",
+        "file":  "subtle-prince.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Subtle Shimmer",
+        "file":  "subtle-shimmer.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Sunglasses (GB)",
+        "file":  "sunglasses-gb.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sergio S. Perez"
+    },
+    {
+        "name":  "Supermax",
+        "file":  "supermax.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jorge Maravilla"
+    },
+    {
+        "name":  "Survivor T",
+        "file":  "survivor-t.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Mario Portillo"
+    },
+    {
+        "name":  "Sweet Shoppe",
+        "file":  "sweet-shoppe.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Sweet Smile",
+        "file":  "sweet-smile.json",
+        "races":  6,
+        "wins":  2,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Tim McCanna"
+    },
+    {
+        "name":  "Swift Caro",
+        "file":  "swift-caro.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Swift Stephan",
+        "file":  "swift-stephan.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Swingin Inthe Rain",
+        "file":  "swingin-inthe-rain.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Taino House",
+        "file":  "taino-house.json",
+        "races":  6,
+        "wins":  4,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Charles Essex"
+    },
+    {
+        "name":  "Tangledupingrey",
+        "file":  "tangledupingrey.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Elodio Madrigal"
+    },
+    {
+        "name":  "Tavernelle",
+        "file":  "tavernelle.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Michael Robert Morris"
+    },
+    {
+        "name":  "Tax Code",
+        "file":  "tax-code.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Tex Hanley",
+        "file":  "tex-hanley.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Robert Gilker"
+    },
+    {
+        "name":  "The Black Strat",
+        "file":  "the-black-strat.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "The Bronx Bull",
+        "file":  "the-bronx-bull.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Debbie Van Horne"
+    },
+    {
+        "name":  "The Great G",
+        "file":  "the-great-g.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Thebiggerthebetter",
+        "file":  "thebiggerthebetter.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Faustino Patino"
+    },
+    {
+        "name":  "There Goes My Hero",
+        "file":  "there-goes-my-hero.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Steve Henson"
+    },
+    {
+        "name":  "They See Me Do It",
+        "file":  "they-see-me-do-it.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Thirsty Nic",
+        "file":  "thirsty-nic.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Ramiro Meraz Martinez"
+    },
+    {
+        "name":  "Thirsty Thursday",
+        "file":  "thirsty-thursday.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Three P\u0027s",
+        "file":  "three-ps.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Three Putt",
+        "file":  "three-putt.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Tiger Lady",
+        "file":  "tiger-lady.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Tiger Passion",
+        "file":  "tiger-passion.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Tigersun",
+        "file":  "tigersun.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  3,
+        "place3":  0,
+        "trainer":  "Hilario Perez"
+    },
+    {
+        "name":  "Time Ticker",
+        "file":  "time-ticker.json",
+        "races":  9,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Tiosimage",
+        "file":  "tiosimage.json",
+        "races":  3,
+        "wins":  2,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Tipitap",
+        "file":  "tipitap.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Tiz Dynamic",
+        "file":  "tiz-dynamic.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  2,
+        "place3":  2,
+        "trainer":  "Doug McPhee"
+    },
+    {
+        "name":  "Tiz Grazen",
+        "file":  "tiz-grazen.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Tiz Himself",
+        "file":  "tiz-himself.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Tomatito",
+        "file":  "tomatito.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Lorenzo Marquez Campos"
+    },
+    {
+        "name":  "Too Much Tatum",
+        "file":  "too-much-tatum.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Too Sassy",
+        "file":  "too-sassy.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Sam J. Scolamieri"
+    },
+    {
+        "name":  "Too Tall to Call",
+        "file":  "too-tall-to-call.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Top Gun Tiger",
+        "file":  "top-gun-tiger.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Toppers At Seaside",
+        "file":  "toppers-at-seaside.json",
+        "races":  9,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Scott Tubbs"
+    },
+    {
+        "name":  "Touchy",
+        "file":  "touchy.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Wesley A. Ward"
+    },
+    {
+        "name":  "Tough Virginia",
+        "file":  "tough-virginia.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Bruce Dillenbeck"
+    },
+    {
+        "name":  "Tougherthantherest",
+        "file":  "tougherthantherest.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Travel First Class",
+        "file":  "travel-first-class.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Tricky Highway",
+        "file":  "tricky-highway.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Twirling Derby",
+        "file":  "twirling-derby.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Jose Puentes"
+    },
+    {
+        "name":  "Twirling Wonder",
+        "file":  "twirling-wonder.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Twitching",
+        "file":  "twitching.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Two Crews",
+        "file":  "two-crews.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kay Penney Cooper"
+    },
+    {
+        "name":  "Unbridled Scholar",
+        "file":  "unbridled-scholar.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Blaine D. Wright"
+    },
+    {
+        "name":  "Uncle Leon",
+        "file":  "uncle-leon.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Diego Guerrero"
+    },
+    {
+        "name":  "Union Coach",
+        "file":  "union-coach.json",
+        "races":  5,
+        "wins":  3,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Upright",
+        "file":  "upright.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  3,
+        "place3":  1,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Upstart Yankee",
+        "file":  "upstart-yankee.json",
+        "races":  4,
+        "wins":  2,
+        "place2":  2,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Valiant Lil Bit",
+        "file":  "valiant-lil-bit.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Hector Magallanes"
+    },
+    {
+        "name":  "Valid Gold",
+        "file":  "valid-gold.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Valley Echo",
+        "file":  "valley-echo.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Vegas Run Away",
+        "file":  "vegas-run-away.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Doug A. Carlson"
+    },
+    {
+        "name":  "Verdi",
+        "file":  "verdi.json",
+        "races":  6,
+        "wins":  1,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Veritas Aequitas",
+        "file":  "veritas-aequitas.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Victoria\u0027s Charge",
+        "file":  "victorias-charge.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Dan L. Markle"
+    },
+    {
+        "name":  "Viewers Discretion",
+        "file":  "viewers-discretion.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Shelly Crowe"
+    },
+    {
+        "name":  "Vino Viking",
+        "file":  "vino-viking.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Tom Wenzel"
+    },
+    {
+        "name":  "Vulin",
+        "file":  "vulin.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2,
+        "trainer":  "Gary E. O. Greiner"
+    },
+    {
+        "name":  "Waitingonkaren",
+        "file":  "waitingonkaren.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Debbie Van Horne"
+    },
+    {
+        "name":  "Wave With Envy",
+        "file":  "wave-with-envy.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "West Coast Bull",
+        "file":  "west-coast-bull.json",
+        "races":  6,
+        "wins":  3,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Frank Lucarelli"
+    },
+    {
+        "name":  "Whatwerewethinkin",
+        "file":  "whatwerewethinkin.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Doug McPhee"
+    },
+    {
+        "name":  "Where You Gonna Go",
+        "file":  "where-you-gonna-go.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "Where\u0027s Jack",
+        "file":  "wheres-jack.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Cliff Balcom"
+    },
+    {
+        "name":  "Whiskey Harbor",
+        "file":  "whiskey-harbor.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "Whiskeyjack",
+        "file":  "whiskeyjack.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Ryland M. Harwood"
+    },
+    {
+        "name":  "Whiskeythenwine",
+        "file":  "whiskeythenwine.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Debbie Peery"
+    },
+    {
+        "name":  "Whiskeywithatwist",
+        "file":  "whiskeywithatwist.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "White Peony",
+        "file":  "white-peony.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "Why Not Mayzee",
+        "file":  "why-not-mayzee.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Winanywayucan",
+        "file":  "winanywayucan.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Rigoberto Velasquez"
+    },
+    {
+        "name":  "Winds of Freedom",
+        "file":  "winds-of-freedom.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1,
+        "trainer":  "Jaymie Pearman Cruz"
+    },
+    {
+        "name":  "Winter Hawk Cartel",
+        "file":  "winter-hawk-cartel.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Hector Magallanes"
+    },
+    {
+        "name":  "Won Bid",
+        "file":  "won-bid.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Kendra S. Lyons"
+    },
+    {
+        "name":  "Wood Ceiling",
+        "file":  "wood-ceiling.json",
+        "races":  8,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2,
+        "trainer":  "Jennifer Nunnally"
+    },
+    {
+        "name":  "Y Vee R",
+        "file":  "y-vee-r.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Howard F. Gibson"
+    },
+    {
+        "name":  "Yeti Lute",
+        "file":  "yeti-lute.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Rosie Simkins"
+    },
+    {
+        "name":  "Yogya",
+        "file":  "yogya.json",
+        "races":  3,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Joe Toye"
+    },
+    {
+        "name":  "You Don\u0027t Know",
+        "file":  "you-dont-know.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "James L. Gilmour"
+    },
+    {
+        "name":  "Young Life Laura",
+        "file":  "young-life-laura.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0,
+        "trainer":  "Alexis Silva-Martinez"
+    },
+    {
+        "name":  "You\u0027re the Cause",
+        "file":  "youre-the-cause.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  1,
+        "place3":  0,
+        "trainer":  "Debbie Van Horne"
+    },
+    {
+        "name":  "Zippin Sevenz",
+        "file":  "zippin-sevenz.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1,
+        "trainer":  "Jorge Rosales"
+    },
+    {
+        "name":  "Ziwhat",
+        "file":  "ziwhat.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  3,
+        "trainer":  "Tom Wenzel"
+    }
+]

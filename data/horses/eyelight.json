@@ -1,0 +1,83 @@
+{
+  "name": "Eyelight",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Dan L. Markle",
+      "finish_position": "1",
+      "odds": "3/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Dan L. Markle",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "$10,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "$20,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

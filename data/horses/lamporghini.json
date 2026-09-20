@@ -1,0 +1,23 @@
+{
+  "name": "Lamporghini",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-06",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "9/2",
+      "purse": "$16,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

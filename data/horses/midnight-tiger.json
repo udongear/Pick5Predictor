@@ -1,0 +1,71 @@
+{
+  "name": "Midnight Tiger",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "4",
+      "odds": "5/1",
+      "purse": "23000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "post_position": "9",
+      "jockey": "Kevin Krigger",
+      "trainer": "Steve Henson",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "23000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Steve Henson",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "24000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Steve Henson",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "25000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

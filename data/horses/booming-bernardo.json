@@ -1,0 +1,47 @@
+{
+  "name": "Booming Bernardo",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

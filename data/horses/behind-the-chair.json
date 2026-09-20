@@ -1,0 +1,59 @@
+{
+  "name": "Behind the Chair",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Karlo Lopez",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Marshall Allen",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "25000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "post_position": "9",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "25000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

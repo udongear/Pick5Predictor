@@ -1,0 +1,35 @@
+{
+  "name": "Americain Poet",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Karlo Lopez",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "8500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

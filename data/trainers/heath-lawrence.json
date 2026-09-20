@@ -1,0 +1,41 @@
+{
+  "name": "Heath Lawrence",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "horse": "Mo Grey",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "horse": "Mo Grey",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "1",
+      "horse": "Colonel Brock",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "4",
+      "horse": "Colonel Brock",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "5",
+      "odds": "8/1"
+    }
+  ]
+}

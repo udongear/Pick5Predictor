@@ -1,0 +1,71 @@
+{
+  "name": "Si That Tiger",
+  "role": "horse",
+  "age": 4,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "8/5",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "7/5",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$50,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "2/1",
+      "purse": "$125,000 (91st Longacres Mile)",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "6/5",
+      "purse": "30000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

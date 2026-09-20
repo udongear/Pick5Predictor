@@ -1,0 +1,35 @@
+{
+  "name": "C'S Lilly Dancer",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-08",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$14,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "14000",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

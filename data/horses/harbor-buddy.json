@@ -1,0 +1,59 @@
+{
+  "name": "Harbor Buddy",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "post_position": "8",
+      "jockey": "Karlo Lopez",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "9",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Tim McCanna",
+      "finish_position": "3",
+      "odds": "2/1",
+      "purse": "8500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

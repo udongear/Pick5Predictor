@@ -1,0 +1,35 @@
+{
+  "name": "Quick Omen",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

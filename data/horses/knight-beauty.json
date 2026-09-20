@@ -1,0 +1,23 @@
+{
+  "name": "Knight Beauty",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "5",
+      "odds": "7/2",
+      "purse": "23000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

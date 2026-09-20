@@ -1,0 +1,23 @@
+{
+  "name": "Too Tall to Call",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "8500",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

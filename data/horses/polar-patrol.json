@@ -1,0 +1,47 @@
+{
+  "name": "Polar Patrol",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "post_position": "8",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "$16,000",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "7/5",
+      "purse": "16000",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$50,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

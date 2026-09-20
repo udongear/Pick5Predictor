@@ -1,0 +1,47 @@
+{
+  "name": "Crossbone",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "4",
+      "odds": "4/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "3",
+      "odds": "9/2",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mr Love Muffin",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "post_position": "8",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jack McCartney",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

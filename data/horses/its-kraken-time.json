@@ -1,0 +1,47 @@
+{
+  "name": "Its Kraken Time",
+  "role": "horse",
+  "age": 6,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "post_position": "9",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Anne Wisdom",
+      "finish_position": "2",
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Anne Wisdom",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "20000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Anne Wisdom",
+      "finish_position": "1",
+      "odds": "15/1",
+      "purse": "23000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Bangie Go",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "5",
+      "odds": "9/5",
+      "purse": "14000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "$14,000",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "7",
+      "post_position": "8",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "14000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "14000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "9",
+      "post_position": "4",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$14,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "14000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "9/2",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

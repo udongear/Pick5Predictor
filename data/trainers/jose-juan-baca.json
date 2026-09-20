@@ -1,0 +1,25 @@
+{
+  "name": "Jose Juan Baca",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Jbc Jet One",
+      "jockey": "Ramiro Jurado Jimenez",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Jbc Jet One",
+      "jockey": "Ramiro Jurado Jimenez",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

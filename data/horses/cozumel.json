@@ -1,0 +1,59 @@
+{
+  "name": "Cozumel",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Javier Matias",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "2/1",
+      "purse": "13000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

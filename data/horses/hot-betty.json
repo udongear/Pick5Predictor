@@ -1,0 +1,59 @@
+{
+  "name": "Hot Betty",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Elodio Madrigal",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Mauricio Avila",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9000",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

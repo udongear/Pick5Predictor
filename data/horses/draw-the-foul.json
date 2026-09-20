@@ -1,0 +1,35 @@
+{
+  "name": "Draw the Foul",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "post_position": "6",
+      "jockey": "Allyssa Morales",
+      "trainer": "James L. Gilmour",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Allyssa Morales",
+      "trainer": "James L. Gilmour",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$12,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

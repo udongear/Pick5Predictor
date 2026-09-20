@@ -1,0 +1,23 @@
+{
+  "name": "Where's Jack",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Cliff Balcom",
+      "finish_position": "5",
+      "odds": "30/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

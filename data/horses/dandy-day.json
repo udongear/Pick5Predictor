@@ -1,0 +1,71 @@
+{
+  "name": "Dandy Day",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$11,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "$9,500",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "1",
+      "odds": "5/1",
+      "purse": "$12,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "24000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

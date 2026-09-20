@@ -1,0 +1,25 @@
+{
+  "name": "Valentin L. (Picho) Garcia",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "horse": "D K's Crown",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "horse": "D K's Crown",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "6/1"
+    }
+  ]
+}

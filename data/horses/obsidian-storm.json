@@ -1,0 +1,71 @@
+{
+  "name": "Obsidian Storm",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Blake Nunnally",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "11000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Allyssa Morales",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$9,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Allyssa Morales",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "3",
+      "odds": "20/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

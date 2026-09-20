@@ -1,0 +1,71 @@
+{
+  "name": "Drewy",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Dale Koler",
+      "finish_position": "5",
+      "odds": "15/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Dale Koler",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Dale Koler",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "9500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Dale Koler",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$11,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Dale Koler",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$9,500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Champagne Delight",
+  "role": "horse",
+  "age": 2,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Faustino Patino",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$50,000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$50,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Faustino Patino",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "$50,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

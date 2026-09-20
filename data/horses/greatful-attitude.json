@@ -1,0 +1,59 @@
+{
+  "name": "Greatful Attitude",
+  "role": "horse",
+  "age": 4,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-06",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "$16,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "14000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "2/1",
+      "purse": "14000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "24000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

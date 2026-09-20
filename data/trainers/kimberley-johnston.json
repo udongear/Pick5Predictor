@@ -1,0 +1,161 @@
+{
+  "name": "Kimberley Johnston",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 19,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "3",
+      "horse": "Flyin By",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "6",
+      "horse": "Giant Impact",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "horse": "Giant Impact",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "horse": "Flyin By",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "2",
+      "horse": "Flyin By",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "horse": "Ooh Baby It's Me",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "horse": "Coconut Dreams",
+      "jockey": "Blake Nunnally",
+      "finish_position": "5",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "6",
+      "horse": "Flyin By",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "horse": "Enos Slaughter",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Giant Impact",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "5",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "horse": "Coconut Dreams",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "3",
+      "horse": "Flyin By",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "8",
+      "horse": "Giant Impact",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "5",
+      "horse": "Flyin By",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "horse": "Coconut Dreams",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Giant Impact",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "2",
+      "horse": "Giant Impact",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "5",
+      "horse": "Flyin By",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "3",
+      "horse": "Ooh Baby It's Me",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

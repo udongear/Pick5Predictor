@@ -1,0 +1,35 @@
+{
+  "name": "Stealin Stuff",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-22",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

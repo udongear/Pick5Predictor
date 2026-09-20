@@ -1,0 +1,35 @@
+{
+  "name": "Twitching",
+  "role": "horse",
+  "age": 2,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$50,000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

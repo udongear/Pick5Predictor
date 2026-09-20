@@ -1,0 +1,23 @@
+{
+  "name": "Gamblin Teri Bee",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-25",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$11,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

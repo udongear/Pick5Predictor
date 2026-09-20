@@ -1,0 +1,47 @@
+{
+  "name": "Flash That Smile",
+  "role": "horse",
+  "age": 6,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Luis N. Ruiz",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "$13,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Debbie Peery",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "11000",
+      "distance": "5F",
+      "surface": "Dirt"
+    }
+  ]
+}

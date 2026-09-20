@@ -1,0 +1,71 @@
+{
+  "name": "Gracie K",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Connie P. Doll",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Elodio Madrigal",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "8500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

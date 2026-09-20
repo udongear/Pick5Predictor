@@ -1,0 +1,35 @@
+{
+  "name": "You Don't Know",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Allyssa Morales",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$10,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

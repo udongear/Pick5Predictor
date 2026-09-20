@@ -1,0 +1,47 @@
+{
+  "name": "Big Catty",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$9,500",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Blake Nunnally",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Preston Boyd",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "7",
+      "horse": "Omache Girl",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "horse": "Adios Nicanor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "horse": "Omache Girl",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "5",
+      "odds": "15/1"
+    }
+  ]
+}

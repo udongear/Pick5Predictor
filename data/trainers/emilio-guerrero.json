@@ -1,0 +1,33 @@
+{
+  "name": "Emilio Guerrero",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Oh Fudge",
+      "jockey": "David A. Martin",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Bss Ghost Pepper",
+      "jockey": "Jose C. Guerrero",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Bss Ghost Pepper",
+      "jockey": "Epifanio Garcia",
+      "finish_position": null,
+      "odds": "6/1"
+    }
+  ]
+}

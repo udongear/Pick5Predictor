@@ -1,0 +1,225 @@
+{
+  "name": "Kendra S. Lyons",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 27,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "5",
+      "horse": "Upright",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "5",
+      "horse": "Real Good Magic",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "horse": "Fordy G",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "horse": "Chelsiesdanziglite",
+      "jockey": "Kevin Krigger",
+      "finish_position": "5",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "horse": "Blackjack and Beer",
+      "jockey": "Karlo Lopez",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Won Bid",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Upright",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "2",
+      "horse": "Mister O",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "horse": "Why Not Mayzee",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "horse": "Fordy G",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "7",
+      "horse": "In Without Knockin",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "5",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "horse": "Blackjack and Beer",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "horse": "Chelsiesdanziglite",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "horse": "Blackjack and Beer",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "horse": "Code Breaker",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "1",
+      "horse": "Social Status",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "3/5"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "horse": "Upright",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "horse": "Omache Girl",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "horse": "Mister O",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "horse": "In Without Knockin",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "6",
+      "horse": "Gamblin Teri Bee",
+      "jockey": "Kiaman McGregor",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "horse": "Valid Gold",
+      "jockey": "Kiaman McGregor",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "8",
+      "horse": "Ophir Gold",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "horse": "General Jimbo",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "1",
+      "horse": "Valid Gold",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "horse": "Ophir Gold",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Mister O",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "3/1"
+    }
+  ]
+}

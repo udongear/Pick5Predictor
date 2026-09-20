@@ -1,0 +1,23 @@
+{
+  "name": "Dc Ladys Dashn Eagle",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "post_position": "3",
+      "jockey": "Jake Samuels",
+      "trainer": "Hector Magallanes",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$40,000",
+      "distance": "440Y",
+      "surface": "Dirt"
+    }
+  ]
+}

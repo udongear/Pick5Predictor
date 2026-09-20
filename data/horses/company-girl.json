@@ -1,0 +1,83 @@
+{
+  "name": "Company Girl",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "10/1",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "13000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "post_position": "9",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

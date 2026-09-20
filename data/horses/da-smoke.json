@@ -1,0 +1,71 @@
+{
+  "name": "Da Smoke",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Anne Wisdom",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "16000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Anne Wisdom",
+      "finish_position": null,
+      "odds": "2/1",
+      "purse": "$24,000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Anne Wisdom",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "24000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Anne Wisdom",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$24,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Anne Wisdom",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "24000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

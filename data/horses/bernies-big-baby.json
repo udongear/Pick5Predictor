@@ -1,0 +1,47 @@
+{
+  "name": "Bernie's Big Baby",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

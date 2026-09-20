@@ -1,0 +1,25 @@
+{
+  "name": "Steve Fisher",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "horse": "Prancin Lady",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "horse": "Hakuhia",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "7/2"
+    }
+  ]
+}

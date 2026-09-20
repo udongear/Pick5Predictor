@@ -1,0 +1,35 @@
+{
+  "name": "Ooh Baby It's Me",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Kimberley Johnston",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Kimberley Johnston",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$16,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

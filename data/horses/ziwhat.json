@@ -1,0 +1,59 @@
+{
+  "name": "Ziwhat",
+  "role": "horse",
+  "age": 2,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$50,000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "$50,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$50,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

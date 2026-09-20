@@ -1,0 +1,35 @@
+{
+  "name": "Where You Gonna Go",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "8500",
+      "distance": "5f",
+      "surface": "Dirt"
+    }
+  ]
+}

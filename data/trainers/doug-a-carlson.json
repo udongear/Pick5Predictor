@@ -1,0 +1,385 @@
+{
+  "name": "Doug A. Carlson",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 47,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "1",
+      "horse": "Gianola",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-02",
+      "race_number": "4",
+      "horse": "Bedrock",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "1",
+      "horse": "Immaciata",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "horse": "Army Knife",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "2",
+      "horse": "Vegas Run Away",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "4",
+      "horse": "Escapefromparadise",
+      "jockey": "David A. Martin",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "6",
+      "horse": "Got Your Six",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "5",
+      "horse": "Rhodium Runner",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "1",
+      "horse": "Gianola",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Bedrock",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "horse": "Pocket Knife",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "1",
+      "horse": "Immaciata",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "horse": "Army Knife",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "7",
+      "horse": "Bedrock",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "3",
+      "horse": "Rhodium Runner",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "horse": "Vegas Run Away",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "5",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "Immaciata",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "5",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "horse": "Gianola",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "horse": "Thirsty Thursday",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "horse": "Bedrock",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "horse": "Stop and a Tres",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "3",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Pocket Knife",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "7",
+      "horse": "Immaciata",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Bedrock",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Rhodium Runner",
+      "jockey": "Blake Nunnally",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "horse": "Army Knife",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "6",
+      "horse": "Olivian",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "horse": "Gianola",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "horse": "Pick a Lane Frank",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "8",
+      "horse": "Immaciata",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "8",
+      "horse": "Vegas Run Away",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "4",
+      "horse": "Pocket Knife",
+      "jockey": "Kiaman McGregor",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "horse": "Pick a Lane Frank",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "5",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "horse": "Army Knife",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "3",
+      "horse": "Olivian",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "1",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "horse": "Immaciata",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "2",
+      "horse": "Rhodium Runner",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "2",
+      "horse": "Bedrock",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "horse": "Pocket Knife",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "horse": "Army Knife",
+      "jockey": "Blake Nunnally",
+      "finish_position": "2",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "horse": "Vegas Run Away",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "horse": "Immaciata",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "30/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "5",
+      "horse": "Pocket Knife",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "30/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "5",
+      "horse": "Army Knife",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Pick a Lane Frank",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "3",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Our Bloke",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Olivian",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

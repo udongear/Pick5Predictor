@@ -1,0 +1,35 @@
+{
+  "name": "Whatwerewethinkin",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "name": "Isaias D. Enriquez",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 95,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "2",
+      "horse": "My Vino",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "horse": "Bourbon Tiger",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "5",
+      "horse": "One Phil",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "1",
+      "horse": "Jullian in Paris",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "horse": "My Vino",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "7",
+      "horse": "Into My Sunset",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "3",
+      "horse": "Wood Ceiling",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "horse": "Tiger Lady",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "horse": "Bewitching Joy",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "3",
+      "horse": "Saleen G T",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "1",
+      "horse": "Mr. Mount Dutton",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "6",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "2",
+      "horse": "Nitro Boost",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "horse": "Bourbon Tiger",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "horse": "Cantcatchthiscat",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "horse": "Doyou Hearyourself",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "4",
+      "horse": "Background",
+      "trainer": "Michael Puhich",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "Hawker",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "3",
+      "horse": "Wood Ceiling",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "6",
+      "horse": "Lamporghini",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "horse": "Boltarra",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "One Phil",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "horse": "Tiger Lady",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "horse": "Bourbon Tiger",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "horse": "Twitching",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "4",
+      "horse": "My Vino",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "horse": "Saleen G T",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "horse": "Cantcatchthiscat",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "horse": "Bewitching Joy",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "10",
+      "horse": "Doyou Hearyourself",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "2",
+      "horse": "Eyelight",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "horse": "Dynamic Secret",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "horse": "Bob's Vai",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "2",
+      "horse": "Hawker",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "3",
+      "horse": "Mocktails Anyone",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Harbor of Hope",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "horse": "Limo to Vegas",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "horse": "Bourbon Tiger",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "horse": "Cantlay",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "horse": "Mr. Mount Dutton",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "Background",
+      "trainer": "Michael Puhich",
+      "finish_position": "4",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Belle of Edmonds",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "horse": "Tiger Lady",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "4",
+      "horse": "Real Good Magic",
+      "trainer": "Dan L. Markle",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "4",
+      "horse": "Doyou Hearyourself",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "5",
+      "horse": "Flyin'wildnfree",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "horse": "Hawker",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "1",
+      "horse": "Dynamic Secret",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "horse": "Baladi",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "1",
+      "horse": "Cantcatchthiscat",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "horse": "Cantlay",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "5",
+      "horse": "Benny Buckets",
+      "trainer": "Michael Puhich",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "6",
+      "horse": "Saleen G T",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "7",
+      "horse": "Twitching",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "horse": "Harbor of Hope",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "horse": "Executive Chef",
+      "trainer": "Michael Puhich",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "horse": "Bewitching Joy",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "1",
+      "horse": "Limo to Vegas",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "3",
+      "horse": "Eyelight",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "4",
+      "horse": "Company Girl",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "6",
+      "horse": "Background",
+      "trainer": "Michael Puhich",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "horse": "Creme de Menthe",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "horse": "Baladi",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "horse": "Bolt Action Beau",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "horse": "Wave With Envy",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "1",
+      "horse": "Benny Buckets",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "horse": "Eileen",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "4",
+      "horse": "Belle of Edmonds",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "5",
+      "horse": "Eyelight",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Il Vincenzo",
+      "trainer": "Melissa Ledford",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "4",
+      "horse": "Twirling Wonder",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Our Rembrandt",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "8",
+      "horse": "Saleen G T",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "Executive Chef",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Bewitching Joy",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "Behind the Chair",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "horse": "Company Girl",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "1",
+      "horse": "Belle of Edmonds",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "3",
+      "horse": "Parade of Dreams",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "4",
+      "horse": "West Coast Bull",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "horse": "Baladi",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "horse": "Creme de Menthe",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "5",
+      "horse": "Atmospheric River",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "9",
+      "horse": "Tiger Passion",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "horse": "Eyelight",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "4",
+      "horse": "Creme de Menthe",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Behind the Chair",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "horse": "Ima Margarita Girl",
+      "trainer": "Melissa Ledford",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "10",
+      "horse": "Baladi",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "Background",
+      "trainer": "Michael Puhich",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "horse": "Twirling Wonder",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "horse": "West Coast Bull",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "horse": "Belle of Edmonds",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "8",
+      "horse": "Saleen G T",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Bolt Action Beau",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "horse": "Tiger Passion",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1"
+    }
+  ]
+}

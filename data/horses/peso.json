@@ -1,0 +1,71 @@
+{
+  "name": "Peso",
+  "role": "horse",
+  "age": 7,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Debbie Peery",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Debbie Peery",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$16,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "14000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$18,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Blake Nunnally",
+      "trainer": "Debbie Peery",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "$16,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

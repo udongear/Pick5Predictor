@@ -1,0 +1,17 @@
+{
+  "name": "Dakota Wood",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Rtm Ginsburg",
+      "trainer": "Mark Hanson",
+      "finish_position": "3",
+      "odds": "10/1"
+    }
+  ]
+}

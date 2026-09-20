@@ -1,0 +1,23 @@
+{
+  "name": "Delayed Not Denied",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Steve Bullock",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "23000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

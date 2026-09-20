@@ -1,0 +1,47 @@
+{
+  "name": "Majorical",
+  "role": "horse",
+  "age": 2,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "post_position": "8",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": "2",
+      "odds": "12/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$50,000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

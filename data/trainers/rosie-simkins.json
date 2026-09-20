@@ -1,0 +1,273 @@
+{
+  "name": "Rosie Simkins",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 33,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "2",
+      "horse": "Fruit Lutes",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "8",
+      "horse": "Shes a Rare Beauty",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "2",
+      "horse": "Shes a Rare Beauty",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "8",
+      "horse": "Leah's Lute",
+      "jockey": "Blake Nunnally",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "2",
+      "horse": "Fruit Lutes",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "horse": "Leah's Lute",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "4",
+      "horse": "Yeti Lute",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "4",
+      "horse": "Melvins Lute",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "2",
+      "horse": "Yeti Lute",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "5",
+      "horse": "Fruit Lutes",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "horse": "Shes a Rare Beauty",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "horse": "Gracie K",
+      "jockey": "Connie P. Doll",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "4",
+      "horse": "Melvins Lute",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "1",
+      "horse": "Fruit Lutes",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "horse": "Mr. Fireball",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "5",
+      "horse": "Leah's Lute",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Fruit Lutes",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "horse": "Mobley",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "7",
+      "horse": "Melvins Lute",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "7",
+      "horse": "Yeti Lute",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "5",
+      "horse": "Mr. Fireball",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "1",
+      "horse": "Betty Lute",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "7",
+      "horse": "Yeti Lute",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "3",
+      "horse": "Fruit Lutes",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "horse": "Melvins Lute",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "3",
+      "horse": "Mobley",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "horse": "Fruit Lutes",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "horse": "Shes a Rare Beauty",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "Betty Lute",
+      "jockey": "Blake Nunnally",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Mr. Fireball",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "J. A. T. O. Indy",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Tiz Himself",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "horse": "Mr. Fireball",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

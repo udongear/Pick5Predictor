@@ -1,0 +1,59 @@
+{
+  "name": "Louie the First",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "11500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$11,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "11500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "11500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

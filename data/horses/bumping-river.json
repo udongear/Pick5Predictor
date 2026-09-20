@@ -1,0 +1,95 @@
+{
+  "name": "Bumping River",
+  "role": "horse",
+  "age": 4,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "1",
+      "odds": "8/1",
+      "purse": "$9,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$11,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jose Navarro",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "14000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "$11,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "post_position": "8",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$9,500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

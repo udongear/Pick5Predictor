@@ -1,0 +1,59 @@
+{
+  "name": "Knaughty Knight",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "24000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "8/1",
+      "purse": "24000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "24000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "1/1",
+      "purse": "$24,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

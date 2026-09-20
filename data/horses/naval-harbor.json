@@ -1,0 +1,35 @@
+{
+  "name": "Naval Harbor",
+  "role": "horse",
+  "age": null,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "5",
+      "odds": "12/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

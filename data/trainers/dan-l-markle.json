@@ -1,0 +1,265 @@
+{
+  "name": "Dan L. Markle",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 32,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "3",
+      "horse": "Eyelight",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "horse": "Veritas Aequitas",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "horse": "Veritas Aequitas",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "horse": "Eyelight",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "horse": "Victoria's Charge",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "2",
+      "horse": "Simply Smiles",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "horse": "Real Good Magic",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "5",
+      "horse": "Veritas Aequitas",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "Counteract",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Charlie Neal",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Orting Mist",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "4",
+      "horse": "Real Good Magic",
+      "jockey": "Isaias D. Enriquez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "1",
+      "horse": "Simply Smiles",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "horse": "Counteract",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "2",
+      "horse": "Veritas Aequitas",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "3",
+      "horse": "Real Good Magic",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "5",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "7",
+      "horse": "Charlie Neal",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "horse": "Orting Mist",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "horse": "Counteract",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "horse": "Veritas Aequitas",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "horse": "Start Dreamin",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "horse": "Bruce's Moose",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "4",
+      "horse": "Simply Smiles",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "4",
+      "horse": "Charlie Neal",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "horse": "Orting Mist",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "Counteract",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "4",
+      "horse": "Bruce's Moose",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "3",
+      "horse": "Start Dreamin",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "4",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Bruce's Moose",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "Counteract",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "7",
+      "horse": "Start Dreamin",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "2",
+      "horse": "Orting Mist",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Gianola",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "8500",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "8500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

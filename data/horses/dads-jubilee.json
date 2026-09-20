@@ -1,0 +1,23 @@
+{
+  "name": "Dad's Jubilee",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Addison Pifer",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

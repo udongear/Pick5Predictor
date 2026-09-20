@@ -1,0 +1,59 @@
+{
+  "name": "Belle of Edmonds",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "10000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "6/5",
+      "purse": "10000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "4",
+      "odds": "7/5",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

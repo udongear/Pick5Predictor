@@ -1,0 +1,41 @@
+{
+  "name": "Ramiro Jurado Jimenez",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "La Fenix Jg",
+      "trainer": "Jose Guadalupe Gomez-Canchola",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Jbc Jet One",
+      "trainer": "Jose Juan Baca",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "La Chata Jg",
+      "trainer": "Jose Guadalupe Gomez-Canchola",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Jbc Jet One",
+      "trainer": "Jose Juan Baca",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

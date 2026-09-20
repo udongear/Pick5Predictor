@@ -1,0 +1,23 @@
+{
+  "name": "Winanywayucan",
+  "role": "horse",
+  "age": null,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

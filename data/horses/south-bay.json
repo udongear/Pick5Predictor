@@ -1,0 +1,47 @@
+{
+  "name": "South Bay",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$11,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Liz Kowalski",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 12,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "horse": "K R Rules",
+      "jockey": "Kevin Krigger",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Om Fire",
+      "jockey": "Carlos Montalvo",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "horse": "Om Fire",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "2",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "horse": "K R Rules",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "horse": "K R Rules",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "horse": "Om Fire",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "horse": "Om Fire",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "horse": "K R Rules",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "horse": "Escapefromparadise",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "horse": "Escapefromparadise",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "horse": "Om Fire",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "5",
+      "horse": "Escapefromparadise",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

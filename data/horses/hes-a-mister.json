@@ -1,0 +1,23 @@
+{
+  "name": "He's a Mister",
+  "role": "horse",
+  "age": 2,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    }
+  ]
+}

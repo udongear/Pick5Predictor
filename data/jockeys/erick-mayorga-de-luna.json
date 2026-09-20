@@ -1,0 +1,33 @@
+{
+  "name": "Erick Mayorga De Luna",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Big Tony T",
+      "trainer": "Freddy Ibarra",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Decorated Heroine",
+      "trainer": "Gilberto Madrigal",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Lee Five T",
+      "trainer": "Mario Portillo",
+      "finish_position": null,
+      "odds": "12/1"
+    }
+  ]
+}

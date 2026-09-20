@@ -1,0 +1,59 @@
+{
+  "name": "Whiskeywithatwist",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "13000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

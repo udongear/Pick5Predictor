@@ -1,0 +1,47 @@
+{
+  "name": "Southern Anton",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Tim McCanna",
+      "finish_position": "1",
+      "odds": "3/1",
+      "purse": "16000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

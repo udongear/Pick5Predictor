@@ -1,0 +1,23 @@
+{
+  "name": "El Bromista",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$23,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

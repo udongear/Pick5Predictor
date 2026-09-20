@@ -1,0 +1,35 @@
+{
+  "name": "Tiger Passion",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-23",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "9/2",
+      "purse": "8500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

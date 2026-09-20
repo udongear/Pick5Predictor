@@ -1,0 +1,233 @@
+{
+  "name": "Gary E. O. Greiner",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 28,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "horse": "Denada",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "horse": "Mount Pelliar",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "horse": "Vulin",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "horse": "Denada",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "8",
+      "horse": "Mount Pelliar",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "horse": "Vulin",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "10",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "10",
+      "horse": "Denada",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "7",
+      "horse": "Vulin",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "Mount Pelliar",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "5",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Denada",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "6",
+      "horse": "Vulin",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "1",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "2",
+      "horse": "Morro Morro",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "5",
+      "horse": "Bells and Whistles",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "9",
+      "horse": "Vulin",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "horse": "Scotlynn Rae",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "horse": "Come On Amp",
+      "jockey": "Jake Samuels",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "horse": "Dad's Jubilee",
+      "jockey": "Addison Pifer",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "horse": "Circle of Fire",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "2",
+      "horse": "Denada",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "horse": "Mount Pelliar",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "4",
+      "horse": "Bells and Whistles",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Come On Amp",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "1",
+      "odds": "20/1"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Run Baba Run",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Jairo Moreno",
+      "trainer": "Jose Puentes",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Jose Puentes",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "11000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$11,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Jose Puentes",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "11000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

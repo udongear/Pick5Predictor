@@ -1,0 +1,95 @@
+{
+  "name": "Chatty Leroybrown",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "6",
+      "odds": "8/1",
+      "purse": "$16,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "$14,000",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "14000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Allyssa Morales",
+      "trainer": "Michael Puhich",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "$9,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "3",
+      "odds": "6/5",
+      "purse": "9000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "post_position": "8",
+      "jockey": "Allyssa Morales",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

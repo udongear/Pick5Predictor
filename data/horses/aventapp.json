@@ -1,0 +1,71 @@
+{
+  "name": "Aventapp",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "15000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$10,500",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$20,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

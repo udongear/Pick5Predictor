@@ -1,0 +1,23 @@
+{
+  "name": "Fly Farther",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "9/5",
+      "purse": "16000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

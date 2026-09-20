@@ -1,0 +1,71 @@
+{
+  "name": "Bourbon Tiger",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$12,000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "2",
+      "odds": "2/1",
+      "purse": "$10,500",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Mary Tate",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

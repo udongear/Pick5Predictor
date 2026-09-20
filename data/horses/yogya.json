@@ -1,0 +1,47 @@
+{
+  "name": "Yogya",
+  "role": "horse",
+  "age": 6,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": "1",
+      "odds": "9/5",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$16,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

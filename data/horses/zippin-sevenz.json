@@ -1,0 +1,59 @@
+{
+  "name": "Zippin Sevenz",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-26",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "$12,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

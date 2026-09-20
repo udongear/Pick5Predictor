@@ -1,0 +1,25 @@
+{
+  "name": "Yedsit Hazlewood",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "horse": "Background",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "Touchy",
+      "trainer": "Wesley A. Ward",
+      "finish_position": "2",
+      "odds": "7/5"
+    }
+  ]
+}

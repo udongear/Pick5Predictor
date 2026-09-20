@@ -1,0 +1,47 @@
+{
+  "name": "Baie Longue",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-12",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Joe Toye",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "18000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "20000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Joe Toye",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

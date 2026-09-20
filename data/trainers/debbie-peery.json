@@ -1,0 +1,473 @@
+{
+  "name": "Debbie Peery",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 58,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "2",
+      "horse": "Om by Dark",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "5",
+      "horse": "Sharp Ride",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "1",
+      "horse": "Run On Om",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "horse": "Slippery Silk",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "horse": "Creme de Menthe",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "horse": "Saint Mihiel",
+      "jockey": "Allyssa Morales",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "2",
+      "horse": "Girl At Home",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "2",
+      "horse": "Silicon Native",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "horse": "Olympic Legend",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "horse": "Flash That Smile",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "2",
+      "horse": "Silicon Native",
+      "jockey": "Karlo Lopez",
+      "finish_position": "5",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "Peso",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "horse": "Saint Mihiel",
+      "jockey": "Allyssa Morales",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "horse": "Creme de Menthe",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "4",
+      "horse": "Whiskeythenwine",
+      "jockey": "Karlo Lopez",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "horse": "Om by Dark",
+      "jockey": "Karlo Lopez",
+      "finish_position": "5",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "Higher Performance",
+      "jockey": "Karlo Lopez",
+      "finish_position": "5",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "2",
+      "horse": "Girl At Home",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "horse": "Peso",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "2",
+      "horse": "Whiskeythenwine",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "horse": "Sharp Ride",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "horse": "Flash That Smile",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "7",
+      "horse": "Higher Performance",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "horse": "Creme de Menthe",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "horse": "Saint Mihiel",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "Smiling Goodbye",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "2",
+      "horse": "Whiskeythenwine",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "4",
+      "horse": "Silicon Native",
+      "jockey": "Karlo Lopez",
+      "finish_position": "5",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "horse": "Peso",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Slippery Silk",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "1",
+      "horse": "Girl At Home",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "1/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "5",
+      "horse": "Mamarando",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "3",
+      "horse": "Smiling Goodbye",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "horse": "Slippery Silk",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "5",
+      "horse": "Kiss Don't Tell",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "2",
+      "horse": "Regarding Harry",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "horse": "Whiskeythenwine",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "3",
+      "horse": "Girl At Home",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "5",
+      "horse": "Mamarando",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "horse": "Peso",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "horse": "Smiling Goodbye",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "8",
+      "horse": "Regarding Harry",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "horse": "Kiss Don't Tell",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "horse": "Miss Union",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "horse": "Sharp Ride",
+      "jockey": "Jake Samuels",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "horse": "Smiling Goodbye",
+      "jockey": "Jake Samuels",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Girl At Home",
+      "jockey": "Jake Samuels",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "6",
+      "horse": "Mamarando",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "horse": "Whiskeythenwine",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Regarding Harry",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "horse": "Can't Catch Kinzy",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "10",
+      "horse": "Smiling Goodbye",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "horse": "Peso",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "2",
+      "horse": "Mamarando",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "horse": "Kiss Don't Tell",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "5",
+      "horse": "Miss Union",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "horse": "Regarding Harry",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Whiskeythenwine",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "10/1"
+    }
+  ]
+}

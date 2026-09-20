@@ -1,0 +1,71 @@
+{
+  "name": "Tiz Dynamic",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Doug McPhee",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Doug McPhee",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Doug McPhee",
+      "finish_position": "3",
+      "odds": "12/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "$16,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

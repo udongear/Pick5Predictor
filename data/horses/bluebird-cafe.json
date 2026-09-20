@@ -1,0 +1,47 @@
+{
+  "name": "Bluebird Cafe",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Dale Koler",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "2",
+      "post_position": "7",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Dale Koler",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Dale Koler",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

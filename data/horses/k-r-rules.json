@@ -1,0 +1,71 @@
+{
+  "name": "K R Rules",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Kevin Krigger",
+      "trainer": "Liz Kowalski",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Liz Kowalski",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Liz Kowalski",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "12000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "post_position": "7",
+      "jockey": "Kevin Krigger",
+      "trainer": "Liz Kowalski",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "$9,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Jose Puentes",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "$9,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

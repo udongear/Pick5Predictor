@@ -1,0 +1,83 @@
+{
+  "name": "At the Cross",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "post_position": "7",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Terri Eaton",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "8000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Terri Eaton",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Terri Eaton",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "9000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Terri Eaton",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "11500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Terri Eaton",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Terri Eaton",
+      "finish_position": "1",
+      "odds": "10/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

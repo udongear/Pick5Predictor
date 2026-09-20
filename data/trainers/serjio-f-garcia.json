@@ -1,0 +1,25 @@
+{
+  "name": "Serjio F. Garcia",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "El Cid",
+      "jockey": "Javier Matias",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "horse": "El Cid",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

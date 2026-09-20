@@ -1,0 +1,23 @@
+{
+  "name": "Victoria's Charge",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Dan L. Markle",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

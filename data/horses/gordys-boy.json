@@ -1,0 +1,83 @@
+{
+  "name": "Gordy's Boy",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Guillermo Preciado",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "post_position": "5",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Guillermo Preciado",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Guillermo Preciado",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Guillermo Preciado",
+      "finish_position": "2",
+      "odds": "12/1",
+      "purse": "$9,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Guillermo Preciado",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Guillermo Preciado",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

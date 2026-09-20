@@ -1,0 +1,209 @@
+{
+  "name": "Bruce Dillenbeck",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 25,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "6",
+      "horse": "Liberty Wolf",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "horse": "Liberty Wolf",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "horse": "Jersey Sunset",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "Booming Bernardo",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "4",
+      "horse": "Sierra Silver Heel",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "6",
+      "horse": "Tough Virginia",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "1",
+      "horse": "Believe in Her",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "10",
+      "horse": "Big Brother Ron",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "1",
+      "horse": "Booming Bernardo",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "horse": "Bernie's Big Baby",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "6",
+      "horse": "Perfect Stories",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "Jersey Sunset",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "horse": "Bernie's Big Baby",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "horse": "Big Brother Ron",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "horse": "Sierra Silver Heel",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "4",
+      "horse": "Perfect Stories",
+      "jockey": "Kiaman McGregor",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "4",
+      "horse": "Jersey Sunset",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "horse": "Bernie's Big Baby",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "horse": "Booming Bernardo",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "horse": "Big Brother Ron",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "4",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "4",
+      "horse": "Jersey Sunset",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "horse": "The Great G",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "horse": "Big Brother Ron",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "horse": "Perfect Stories",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "horse": "Sierra Silver Heel",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

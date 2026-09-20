@@ -1,0 +1,23 @@
+{
+  "name": "Code Breaker",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

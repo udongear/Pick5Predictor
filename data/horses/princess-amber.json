@@ -1,0 +1,95 @@
+{
+  "name": "Princess Amber",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "10000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "David B. Martinez",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$10,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Mischievous Emma",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Jairo Moreno",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "50/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Addison Pifer",
+      "trainer": "Fidel Alejandre",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Connie P. Doll",
+      "trainer": "Fidel Alejandre",
+      "finish_position": "3",
+      "odds": "20/1",
+      "purse": "$10,500",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Connie P. Doll",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Jairo Moreno",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

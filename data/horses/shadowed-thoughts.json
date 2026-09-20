@@ -1,0 +1,47 @@
+{
+  "name": "Shadowed Thoughts",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

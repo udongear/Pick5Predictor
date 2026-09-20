@@ -1,0 +1,47 @@
+{
+  "name": "Perfect Stories",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-10",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "18000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$20,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

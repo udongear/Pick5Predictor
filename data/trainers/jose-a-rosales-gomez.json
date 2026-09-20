@@ -1,0 +1,89 @@
+{
+  "name": "Jose A. Rosales Gomez",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 10,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Miss Royal Hawk",
+      "jockey": "Mark A. Jasso",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Mr Flaming Dash",
+      "jockey": "Cesar T. Moreno",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Iza Diva",
+      "jockey": "Mark A. Jasso",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "Mysterious Hero",
+      "jockey": "Cesar T. Moreno",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "American Tell",
+      "jockey": "Jose C. Guerrero",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Mr Royal Cartel",
+      "jockey": "Jose Garcia-Segura",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Mysterious Cartel",
+      "jockey": "Cesar T. Moreno",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Da Bros Cartel",
+      "jockey": "Mark A. Jasso",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Mysterious Hero",
+      "jockey": "Cesar T. Moreno",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Iza Diva",
+      "jockey": "Mark A. Jasso",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Unbridled Scholar",
+  "role": "horse",
+  "age": 7,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-08",
+      "race_number": "9",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$14,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "post_position": "9",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Tex Hanley",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "post_position": "9",
+      "jockey": "Kevin Krigger",
+      "trainer": "Robert Gilker",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Robert Gilker",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "9500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Robert Gilker",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Robert Gilker",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "$9,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Allyssa Morales",
+      "trainer": "Robert Gilker",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$9,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "post_position": "9",
+      "jockey": "Allyssa Morales",
+      "trainer": "Robert Gilker",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "9500",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Sir Bark Knight",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "2",
+      "post_position": "7",
+      "jockey": "Karlo Lopez",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Scott Tubbs",
+      "finish_position": "5",
+      "odds": "15/1",
+      "purse": "10000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

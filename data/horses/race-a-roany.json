@@ -1,0 +1,23 @@
+{
+  "name": "Race a Roany",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "post_position": "8",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "24000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

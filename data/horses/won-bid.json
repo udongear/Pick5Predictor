@@ -1,0 +1,23 @@
+{
+  "name": "Won Bid",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$15,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Luis N. Ruiz",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "2",
+      "horse": "Run On Om",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-05-02",
+      "race_number": "4",
+      "horse": "Olympic Legend",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "5",
+      "horse": "Whiskeythenwine",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "horse": "Flash That Smile",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "8",
+      "horse": "Girl At Home",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "2",
+      "horse": "Whiskeythenwine",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "horse": "Higher Performance",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "7/2"
+    }
+  ]
+}

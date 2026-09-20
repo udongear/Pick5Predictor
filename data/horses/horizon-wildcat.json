@@ -1,0 +1,23 @@
+{
+  "name": "Horizon Wildcat",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "16500",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

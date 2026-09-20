@@ -1,0 +1,95 @@
+{
+  "name": "Stephen James",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$15,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "post_position": "2",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$9,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "9",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

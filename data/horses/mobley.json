@@ -1,0 +1,35 @@
+{
+  "name": "Mobley",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Rosie Simkins",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$9,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

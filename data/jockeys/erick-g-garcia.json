@@ -1,0 +1,25 @@
+{
+  "name": "Erick G. Garcia",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "La Bella Mere",
+      "trainer": "Roberto Guzman Herrera",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Cm Mr Boombastic",
+      "trainer": "Roberto Guzman",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

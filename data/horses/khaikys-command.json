@@ -1,0 +1,23 @@
+{
+  "name": "Khaiky's Command",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "8500",
+      "distance": "5f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "House of Lords",
+  "role": "horse",
+  "age": 8,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "8/1",
+      "purse": "13000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Blake Nunnally",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "9/2",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "24000",
+      "distance": "1M70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "3",
+      "odds": "9/5",
+      "purse": "$18,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "18000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

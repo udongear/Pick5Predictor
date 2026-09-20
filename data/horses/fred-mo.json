@@ -1,0 +1,71 @@
+{
+  "name": "Fred Mo",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$24,000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "25000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "9",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Robert Baze",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "13000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$13,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

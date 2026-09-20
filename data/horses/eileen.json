@@ -1,0 +1,47 @@
+{
+  "name": "Eileen",
+  "role": "horse",
+  "age": 2,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

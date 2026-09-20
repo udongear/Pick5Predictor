@@ -1,0 +1,47 @@
+{
+  "name": "Gypsy Lynn",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Joe Toye",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "$18,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

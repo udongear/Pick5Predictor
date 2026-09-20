@@ -1,0 +1,47 @@
+{
+  "name": "Om by Dark",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Debbie Peery",
+      "finish_position": "2",
+      "odds": "9/5",
+      "purse": "16000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Debbie Peery",
+      "finish_position": "5",
+      "odds": "3/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "10",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

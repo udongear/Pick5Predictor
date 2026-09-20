@@ -1,0 +1,826 @@
+[
+    {
+        "name":  "Alan Bozell",
+        "file":  "alan-bozell.json",
+        "races":  32,
+        "wins":  4,
+        "place2":  3,
+        "place3":  3
+    },
+    {
+        "name":  "Alexis Silva-Martinez",
+        "file":  "alexis-silva-martinez.json",
+        "races":  75,
+        "wins":  10,
+        "place2":  10,
+        "place3":  8
+    },
+    {
+        "name":  "Anne Wisdom",
+        "file":  "anne-wisdom.json",
+        "races":  19,
+        "wins":  3,
+        "place2":  4,
+        "place3":  1
+    },
+    {
+        "name":  "Benito Curiel",
+        "file":  "benito-curiel.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Blaine D. Wright",
+        "file":  "blaine-d-wright.json",
+        "races":  100,
+        "wins":  25,
+        "place2":  18,
+        "place3":  16
+    },
+    {
+        "name":  "Bruce Dillenbeck",
+        "file":  "bruce-dillenbeck.json",
+        "races":  25,
+        "wins":  0,
+        "place2":  1,
+        "place3":  3
+    },
+    {
+        "name":  "Candice S. Cryderman",
+        "file":  "candice-s-cryderman.json",
+        "races":  17,
+        "wins":  0,
+        "place2":  5,
+        "place3":  2
+    },
+    {
+        "name":  "Charles Essex",
+        "file":  "charles-essex.json",
+        "races":  73,
+        "wins":  15,
+        "place2":  17,
+        "place3":  10
+    },
+    {
+        "name":  "Cliff Balcom",
+        "file":  "cliff-balcom.json",
+        "races":  14,
+        "wins":  1,
+        "place2":  1,
+        "place3":  2
+    },
+    {
+        "name":  "Dale Koler",
+        "file":  "dale-koler.json",
+        "races":  8,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0
+    },
+    {
+        "name":  "Dan L. Markle",
+        "file":  "dan-l-markle.json",
+        "races":  32,
+        "wins":  9,
+        "place2":  5,
+        "place3":  6
+    },
+    {
+        "name":  "David B. Martinez",
+        "file":  "david-b-martinez.json",
+        "races":  58,
+        "wins":  4,
+        "place2":  7,
+        "place3":  8
+    },
+    {
+        "name":  "Debbie Peery",
+        "file":  "debbie-peery.json",
+        "races":  58,
+        "wins":  7,
+        "place2":  8,
+        "place3":  8
+    },
+    {
+        "name":  "Debbie Van Horne",
+        "file":  "debbie-van-horne.json",
+        "races":  30,
+        "wins":  2,
+        "place2":  4,
+        "place3":  6
+    },
+    {
+        "name":  "Diego Guerrero",
+        "file":  "diego-guerrero.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Doug A. Carlson",
+        "file":  "doug-a-carlson.json",
+        "races":  47,
+        "wins":  4,
+        "place2":  4,
+        "place3":  7
+    },
+    {
+        "name":  "Doug McPhee",
+        "file":  "doug-mcphee.json",
+        "races":  30,
+        "wins":  3,
+        "place2":  7,
+        "place3":  6
+    },
+    {
+        "name":  "Dru S. Hall",
+        "file":  "dru-s-hall.json",
+        "races":  1,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Elodio Madrigal",
+        "file":  "elodio-madrigal.json",
+        "races":  13,
+        "wins":  1,
+        "place2":  3,
+        "place3":  0
+    },
+    {
+        "name":  "Emilio Guerrero",
+        "file":  "emilio-guerrero.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Faustino Patino",
+        "file":  "faustino-patino.json",
+        "races":  44,
+        "wins":  6,
+        "place2":  6,
+        "place3":  8
+    },
+    {
+        "name":  "Fernando Fernandez",
+        "file":  "fernando-fernandez.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Fidel Alejandre",
+        "file":  "fidel-alejandre.json",
+        "races":  14,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Francisco Rodriguez",
+        "file":  "francisco-rodriguez.json",
+        "races":  48,
+        "wins":  8,
+        "place2":  4,
+        "place3":  8
+    },
+    {
+        "name":  "Frank Lucarelli",
+        "file":  "frank-lucarelli.json",
+        "races":  118,
+        "wins":  16,
+        "place2":  18,
+        "place3":  23
+    },
+    {
+        "name":  "Freddy Ibarra",
+        "file":  "freddy-ibarra.json",
+        "races":  5,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Gary E. O. Greiner",
+        "file":  "gary-e-o-greiner.json",
+        "races":  28,
+        "wins":  2,
+        "place2":  3,
+        "place3":  3
+    },
+    {
+        "name":  "Gilberto Madrigal",
+        "file":  "gilberto-madrigal.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Guillermo Preciado",
+        "file":  "guillermo-preciado.json",
+        "races":  7,
+        "wins":  0,
+        "place2":  1,
+        "place3":  1
+    },
+    {
+        "name":  "Heath Lawrence",
+        "file":  "heath-lawrence.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  2,
+        "place3":  0
+    },
+    {
+        "name":  "Hector Magallanes",
+        "file":  "hector-magallanes.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Hilario Perez",
+        "file":  "hilario-perez.json",
+        "races":  9,
+        "wins":  2,
+        "place2":  3,
+        "place3":  0
+    },
+    {
+        "name":  "Hon Cheung Jerry Kum",
+        "file":  "hon-cheung-jerry-kum.json",
+        "races":  16,
+        "wins":  1,
+        "place2":  4,
+        "place3":  2
+    },
+    {
+        "name":  "Howard Belvoir",
+        "file":  "howard-belvoir.json",
+        "races":  18,
+        "wins":  0,
+        "place2":  3,
+        "place3":  5
+    },
+    {
+        "name":  "Howard F. Gibson",
+        "file":  "howard-f-gibson.json",
+        "races":  113,
+        "wins":  33,
+        "place2":  15,
+        "place3":  11
+    },
+    {
+        "name":  "Ian Jewell",
+        "file":  "ian-jewell.json",
+        "races":  23,
+        "wins":  0,
+        "place2":  3,
+        "place3":  1
+    },
+    {
+        "name":  "Jack McCartney",
+        "file":  "jack-mccartney.json",
+        "races":  14,
+        "wins":  3,
+        "place2":  1,
+        "place3":  3
+    },
+    {
+        "name":  "James L. Gilmour",
+        "file":  "james-l-gilmour.json",
+        "races":  40,
+        "wins":  6,
+        "place2":  8,
+        "place3":  7
+    },
+    {
+        "name":  "Jaqueline Smith",
+        "file":  "jaqueline-smith.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Jaymie Pearman Cruz",
+        "file":  "jaymie-pearman-cruz.json",
+        "races":  20,
+        "wins":  2,
+        "place2":  2,
+        "place3":  3
+    },
+    {
+        "name":  "Jennifer Nunnally",
+        "file":  "jennifer-nunnally.json",
+        "races":  27,
+        "wins":  2,
+        "place2":  2,
+        "place3":  1
+    },
+    {
+        "name":  "Joe Toye",
+        "file":  "joe-toye.json",
+        "races":  89,
+        "wins":  12,
+        "place2":  12,
+        "place3":  18
+    },
+    {
+        "name":  "John R. Harris",
+        "file":  "john-r-harris.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Jorge Maravilla",
+        "file":  "jorge-maravilla.json",
+        "races":  49,
+        "wins":  9,
+        "place2":  7,
+        "place3":  10
+    },
+    {
+        "name":  "Jorge Rosales",
+        "file":  "jorge-rosales.json",
+        "races":  179,
+        "wins":  30,
+        "place2":  28,
+        "place3":  19
+    },
+    {
+        "name":  "Jose A. Rosales Gomez",
+        "file":  "jose-a-rosales-gomez.json",
+        "races":  10,
+        "wins":  1,
+        "place2":  3,
+        "place3":  0
+    },
+    {
+        "name":  "Jose Guadalupe Gomez-Canchola",
+        "file":  "jose-guadalupe-gomez-canchola.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Jose Juan Baca",
+        "file":  "jose-juan-baca.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Jose Navarro",
+        "file":  "jose-navarro.json",
+        "races":  31,
+        "wins":  2,
+        "place2":  4,
+        "place3":  3
+    },
+    {
+        "name":  "Jose Puentes",
+        "file":  "jose-puentes.json",
+        "races":  48,
+        "wins":  5,
+        "place2":  4,
+        "place3":  7
+    },
+    {
+        "name":  "Juan Manuel Marquez",
+        "file":  "juan-manuel-marquez.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Kay Penney Cooper",
+        "file":  "kay-penney-cooper.json",
+        "races":  49,
+        "wins":  13,
+        "place2":  7,
+        "place3":  6
+    },
+    {
+        "name":  "Kendra S. Lyons",
+        "file":  "kendra-s-lyons.json",
+        "races":  27,
+        "wins":  2,
+        "place2":  6,
+        "place3":  4
+    },
+    {
+        "name":  "Kimberley Johnston",
+        "file":  "kimberley-johnston.json",
+        "races":  19,
+        "wins":  1,
+        "place2":  2,
+        "place3":  2
+    },
+    {
+        "name":  "Larry Ramnarine",
+        "file":  "larry-ramnarine.json",
+        "races":  4,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Liz Kowalski",
+        "file":  "liz-kowalski.json",
+        "races":  12,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2
+    },
+    {
+        "name":  "Lorenzo Marquez Campos",
+        "file":  "lorenzo-marquez-campos.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Luis N. Ruiz",
+        "file":  "luis-n-ruiz.json",
+        "races":  7,
+        "wins":  1,
+        "place2":  4,
+        "place3":  0
+    },
+    {
+        "name":  "Marcelino Trujillo",
+        "file":  "marcelino-trujillo.json",
+        "races":  19,
+        "wins":  2,
+        "place2":  3,
+        "place3":  2
+    },
+    {
+        "name":  "Mario Portillo",
+        "file":  "mario-portillo.json",
+        "races":  4,
+        "wins":  1,
+        "place2":  0,
+        "place3":  2
+    },
+    {
+        "name":  "Mark Cloutier",
+        "file":  "mark-cloutier.json",
+        "races":  41,
+        "wins":  4,
+        "place2":  8,
+        "place3":  5
+    },
+    {
+        "name":  "Mark Hanson",
+        "file":  "mark-hanson.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Marshall Allen",
+        "file":  "marshall-allen.json",
+        "races":  12,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Mary E. Pirone",
+        "file":  "mary-e-pirone.json",
+        "races":  14,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Mary Tate",
+        "file":  "mary-tate.json",
+        "races":  10,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Melissa Ledford",
+        "file":  "melissa-ledford.json",
+        "races":  13,
+        "wins":  3,
+        "place2":  1,
+        "place3":  1
+    },
+    {
+        "name":  "Michael Bullene",
+        "file":  "michael-bullene.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Michael Puhich",
+        "file":  "michael-puhich.json",
+        "races":  35,
+        "wins":  4,
+        "place2":  3,
+        "place3":  3
+    },
+    {
+        "name":  "Michael Robert Morris",
+        "file":  "michael-robert-morris.json",
+        "races":  17,
+        "wins":  2,
+        "place2":  2,
+        "place3":  3
+    },
+    {
+        "name":  "Patty Leaney",
+        "file":  "patty-leaney.json",
+        "races":  46,
+        "wins":  7,
+        "place2":  6,
+        "place3":  5
+    },
+    {
+        "name":  "Preston Boyd",
+        "file":  "preston-boyd.json",
+        "races":  3,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Ramiro Meraz Martinez",
+        "file":  "ramiro-meraz-martinez.json",
+        "races":  18,
+        "wins":  2,
+        "place2":  5,
+        "place3":  2
+    },
+    {
+        "name":  "Rigoberto Velasquez",
+        "file":  "rigoberto-velasquez.json",
+        "races":  63,
+        "wins":  15,
+        "place2":  4,
+        "place3":  11
+    },
+    {
+        "name":  "Robert Baze",
+        "file":  "robert-baze.json",
+        "races":  24,
+        "wins":  1,
+        "place2":  1,
+        "place3":  3
+    },
+    {
+        "name":  "Robert Gilker",
+        "file":  "robert-gilker.json",
+        "races":  16,
+        "wins":  0,
+        "place2":  2,
+        "place3":  0
+    },
+    {
+        "name":  "Robert W. Leonard",
+        "file":  "robert-w-leonard.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Roberto Guzman",
+        "file":  "roberto-guzman.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Roberto Guzman Herrera",
+        "file":  "roberto-guzman-herrera.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Rosie Simkins",
+        "file":  "rosie-simkins.json",
+        "races":  33,
+        "wins":  5,
+        "place2":  9,
+        "place3":  3
+    },
+    {
+        "name":  "Ryland M. Harwood",
+        "file":  "ryland-m-harwood.json",
+        "races":  27,
+        "wins":  1,
+        "place2":  1,
+        "place3":  6
+    },
+    {
+        "name":  "Sam J. Scolamieri",
+        "file":  "sam-j-scolamieri.json",
+        "races":  2,
+        "wins":  1,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Sarah Jennings",
+        "file":  "sarah-jennings.json",
+        "races":  13,
+        "wins":  0,
+        "place2":  1,
+        "place3":  2
+    },
+    {
+        "name":  "Scott Freeman",
+        "file":  "scott-freeman.json",
+        "races":  11,
+        "wins":  2,
+        "place2":  0,
+        "place3":  3
+    },
+    {
+        "name":  "Scott Tubbs",
+        "file":  "scott-tubbs.json",
+        "races":  49,
+        "wins":  6,
+        "place2":  5,
+        "place3":  8
+    },
+    {
+        "name":  "Sergio Reyes",
+        "file":  "sergio-reyes.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Sergio S. Perez",
+        "file":  "sergio-s-perez.json",
+        "races":  49,
+        "wins":  5,
+        "place2":  3,
+        "place3":  9
+    },
+    {
+        "name":  "Serjio F. Garcia",
+        "file":  "serjio-f-garcia.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Shelly Crowe",
+        "file":  "shelly-crowe.json",
+        "races":  56,
+        "wins":  5,
+        "place2":  7,
+        "place3":  7
+    },
+    {
+        "name":  "Skyler Greene",
+        "file":  "skyler-greene.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Steve Bullock",
+        "file":  "steve-bullock.json",
+        "races":  31,
+        "wins":  8,
+        "place2":  11,
+        "place3":  5
+    },
+    {
+        "name":  "Steve C. Fisher",
+        "file":  "steve-c-fisher.json",
+        "races":  18,
+        "wins":  4,
+        "place2":  3,
+        "place3":  3
+    },
+    {
+        "name":  "Steve Fisher",
+        "file":  "steve-fisher.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  0
+    },
+    {
+        "name":  "Steve Henson",
+        "file":  "steve-henson.json",
+        "races":  31,
+        "wins":  5,
+        "place2":  5,
+        "place3":  6
+    },
+    {
+        "name":  "Steve Koler",
+        "file":  "steve-koler.json",
+        "races":  6,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    },
+    {
+        "name":  "Terri Eaton",
+        "file":  "terri-eaton.json",
+        "races":  23,
+        "wins":  3,
+        "place2":  4,
+        "place3":  6
+    },
+    {
+        "name":  "Tim McCanna",
+        "file":  "tim-mccanna.json",
+        "races":  74,
+        "wins":  21,
+        "place2":  18,
+        "place3":  6
+    },
+    {
+        "name":  "Tom Wenzel",
+        "file":  "tom-wenzel.json",
+        "races":  94,
+        "wins":  29,
+        "place2":  14,
+        "place3":  17
+    },
+    {
+        "name":  "Valentin L. (Picho) Garcia",
+        "file":  "valentin-l-picho-garcia.json",
+        "races":  2,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Valentin L. [Picho] Garcia",
+        "file":  "valentin-l-picho-garcia-2.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  0,
+        "place3":  1
+    },
+    {
+        "name":  "Valentin L. Garcia",
+        "file":  "valentin-l-garcia.json",
+        "races":  5,
+        "wins":  1,
+        "place2":  2,
+        "place3":  1
+    },
+    {
+        "name":  "Victor M. Trujillo",
+        "file":  "victor-m-trujillo.json",
+        "races":  26,
+        "wins":  2,
+        "place2":  4,
+        "place3":  5
+    },
+    {
+        "name":  "Vince Gibson",
+        "file":  "vince-gibson.json",
+        "races":  55,
+        "wins":  6,
+        "place2":  7,
+        "place3":  3
+    },
+    {
+        "name":  "Wesley A. Ward",
+        "file":  "wesley-a-ward.json",
+        "races":  1,
+        "wins":  0,
+        "place2":  1,
+        "place3":  0
+    }
+]

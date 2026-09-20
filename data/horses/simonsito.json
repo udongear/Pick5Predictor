@@ -1,0 +1,119 @@
+{
+  "name": "Simonsito",
+  "role": "horse",
+  "age": 8,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 9,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Jairo Moreno",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Jairo Moreno",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Shelly Crowe",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "11500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Shelly Crowe",
+      "finish_position": "1",
+      "odds": "8/1",
+      "purse": "8500",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "2/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "8",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Shelly Crowe",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Shelly Crowe",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

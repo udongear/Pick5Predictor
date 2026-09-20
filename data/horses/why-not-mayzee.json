@@ -1,0 +1,23 @@
+{
+  "name": "Why Not Mayzee",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

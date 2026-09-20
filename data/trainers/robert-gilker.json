@@ -1,0 +1,137 @@
+{
+  "name": "Robert Gilker",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 16,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "horse": "Tex Hanley",
+      "jockey": "Kevin Krigger",
+      "finish_position": "5",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "3",
+      "horse": "Y Vee R",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "horse": "Tex Hanley",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "4",
+      "horse": "Y Vee R",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "Stanford Bay",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "horse": "Tex Hanley",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "5",
+      "horse": "Y Vee R",
+      "jockey": "Kiaman McGregor",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "2",
+      "horse": "Stanford Bay",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "4",
+      "horse": "Tex Hanley",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "5",
+      "horse": "Shaughnessy",
+      "jockey": "Allyssa Morales",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "horse": "Y Vee R",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "8",
+      "horse": "Tex Hanley",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "horse": "Shaughnessy",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Tex Hanley",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Crown Council",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "horse": "Shaughnessy",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "7/2"
+    }
+  ]
+}

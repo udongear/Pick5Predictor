@@ -1,0 +1,47 @@
+{
+  "name": "Lord of Light",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-08-01",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "8500",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "10/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

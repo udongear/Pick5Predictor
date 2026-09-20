@@ -1,0 +1,59 @@
+{
+  "name": "Shady Creek",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "10/1",
+      "purse": "10000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "post_position": "9",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$8,500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

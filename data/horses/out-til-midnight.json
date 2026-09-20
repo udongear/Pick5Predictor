@@ -1,0 +1,35 @@
+{
+  "name": "Out Til Midnight",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-01",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "16000",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "13000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

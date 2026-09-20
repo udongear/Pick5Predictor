@@ -1,0 +1,97 @@
+{
+  "name": "Scott Freeman",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 11,
+  "appearances": [
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "horse": "Lucky Code",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "horse": "River Dance",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "1",
+      "horse": "Lucky Code",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "horse": "River Dance",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "3",
+      "horse": "Lucky Code",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "horse": "River Dance",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "Lucky Code",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "River Dance",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "Lucky Code",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "horse": "Nephele",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "horse": "Oscar Production",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "30/1"
+    }
+  ]
+}

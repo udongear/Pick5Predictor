@@ -1,0 +1,23 @@
+{
+  "name": "Lee Five T",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "post_position": "8",
+      "jockey": "Erick Mayorga De Luna",
+      "trainer": "Mario Portillo",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$40,000",
+      "distance": "440Y",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Hot Goblin",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "4",
+      "odds": "5/1",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

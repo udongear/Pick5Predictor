@@ -1,0 +1,59 @@
+{
+  "name": "Chick Command",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "11000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

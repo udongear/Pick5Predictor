@@ -1,0 +1,107 @@
+{
+  "name": "Gentlemen's Club",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "13000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "6/5",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "7/5",
+      "purse": "9000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "post_position": "8",
+      "jockey": "Blake Nunnally",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "1",
+      "odds": "6/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$9,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "8500",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

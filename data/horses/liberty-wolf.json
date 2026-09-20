@@ -1,0 +1,35 @@
+{
+  "name": "Liberty Wolf",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "9000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

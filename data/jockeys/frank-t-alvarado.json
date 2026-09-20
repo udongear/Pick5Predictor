@@ -1,0 +1,1473 @@
+{
+  "name": "Frank T. Alvarado",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 183,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "horse": "Princess Hekawi",
+      "trainer": "Tim McCanna",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "5",
+      "horse": "Whiskeythenwine",
+      "trainer": "Luis N. Ruiz",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "horse": "Chica Tigre",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "horse": "Flash That Smile",
+      "trainer": "Luis N. Ruiz",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "horse": "Jimmy B",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "horse": "Veritas Aequitas",
+      "trainer": "Dan L. Markle",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "horse": "Samarolu",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "3",
+      "horse": "Bourbon Dancer",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "horse": "Golden River",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "4",
+      "horse": "Now Cato",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "2",
+      "horse": "Sweet Smile",
+      "trainer": "Tim McCanna",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "horse": "Slew's Tiz Whiz",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "horse": "Swift Caro",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "horse": "Mount Pelliar",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Won Bid",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "horse": "Hakuhia",
+      "trainer": "Steve Fisher",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "horse": "Kinky Moon",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "5",
+      "horse": "Vino Viking",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "horse": "Flash That Smile",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "horse": "Princess Hekawi",
+      "trainer": "Tim McCanna",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "2",
+      "horse": "Big Catty",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "horse": "Bourbon Dancer",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "8",
+      "horse": "Mount Pelliar",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "4",
+      "horse": "Elegant Boy",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "A Skip in the Park",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "horse": "More Than Ordinary",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "3",
+      "horse": "Chief Wild Eagle",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "horse": "Samarolu",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "horse": "Pure Cane Sugar",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "horse": "Veritas Aequitas",
+      "trainer": "Dan L. Markle",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "horse": "Haka",
+      "trainer": "Howard Belvoir",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "horse": "Victoria's Charge",
+      "trainer": "Dan L. Markle",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "horse": "Chatty Leroybrown",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "5",
+      "horse": "Swift Caro",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "horse": "Bourbon Dancer",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "2",
+      "horse": "Sweet Smile",
+      "trainer": "Tim McCanna",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "6",
+      "horse": "Kinky Moon",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "horse": "Lapush",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "4",
+      "horse": "Impassable",
+      "trainer": "Howard Belvoir",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "horse": "Vino Viking",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "7",
+      "horse": "Golden River",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "horse": "Raven Rendezvous",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "2",
+      "horse": "More Than Ordinary",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "3",
+      "horse": "Prancin Lady",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "horse": "Honey Red",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "horse": "A Skip in the Park",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "horse": "Playa Luna",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "horse": "Haka",
+      "trainer": "Howard Belvoir",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "5",
+      "horse": "Jimmy B",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "horse": "Slew's Tiz Whiz",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "horse": "Southern Anton",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "horse": "Flash That Smile",
+      "trainer": "Debbie Peery",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "horse": "Hakuhia",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "3",
+      "horse": "Evie's Song",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Diamond Dasher",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Tougherthantherest",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "horse": "Behind the Chair",
+      "trainer": "Marshall Allen",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "7",
+      "horse": "Sunglasses (GB)",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "horse": "Caviar Cowboy",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "2",
+      "horse": "Sweet Shoppe",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "3",
+      "horse": "Sweet Smile",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "4",
+      "horse": "Fraser Landing",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "Golden River",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "horse": "Hey Sequoia",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "2",
+      "horse": "Swift Stephan",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "horse": "Mosun",
+      "trainer": "Tom Wenzel",
+      "finish_position": "5",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "4",
+      "horse": "Three P's",
+      "trainer": "Scott Tubbs",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "horse": "More Than Ordinary",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "5",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "horse": "Vino Viking",
+      "trainer": "Tom Wenzel",
+      "finish_position": "5",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "horse": "Kinky Moon",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "Mount Pelliar",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": "5",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "9",
+      "horse": "Impassable",
+      "trainer": "Howard Belvoir",
+      "finish_position": "5",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "horse": "Bourbon Dancer",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "5",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "4",
+      "horse": "Prancin Lady",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "1",
+      "horse": "Drive Train",
+      "trainer": "Scott Tubbs",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "horse": "Mr. Fireball",
+      "trainer": "Rosie Simkins",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Haka",
+      "trainer": "Howard Belvoir",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "horse": "Peso",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "7",
+      "horse": "Solo Un Beso",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Roxie's Secret",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "2",
+      "horse": "Prince of Memphis",
+      "trainer": "James L. Gilmour",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "4",
+      "horse": "Golden River",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "5",
+      "horse": "Baie Longue",
+      "trainer": "Joe Toye",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "6",
+      "horse": "Chatty Leroybrown",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "Swift Caro",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "2",
+      "horse": "Spectacular Tiger",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "horse": "A Skip in the Park",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "horse": "Bonita Muchacha",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "4",
+      "horse": "Hakuhia",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "5",
+      "horse": "Chick Command",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "6",
+      "horse": "Thebiggerthebetter",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "horse": "Whiskeyjack",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "2",
+      "horse": "Veritas Aequitas",
+      "trainer": "Dan L. Markle",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "horse": "Ryker's Heat",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "4",
+      "horse": "Solo Un Beso",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "6",
+      "horse": "Lapush",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "horse": "Diamond Dasher",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "horse": "Slew's Tiz Whiz",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "horse": "Robin Racer",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "horse": "Falling Leaves",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "horse": "Kinky Moon",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "horse": "Pistol Power",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "7",
+      "horse": "Three P's",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "7",
+      "horse": "Impassable",
+      "trainer": "Howard Belvoir",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "horse": "Drive Train",
+      "trainer": "Scott Tubbs",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "4",
+      "horse": "Sweet Smile",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Raven Rendezvous",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "6",
+      "horse": "I'm Noble",
+      "trainer": "Joe Toye",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "3",
+      "horse": "Three P's",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "4",
+      "horse": "Coastal Girl",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "5",
+      "horse": "Mr. Fireball",
+      "trainer": "Rosie Simkins",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "horse": "Baie Longue",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "7",
+      "horse": "Kinky Moon",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "3",
+      "horse": "Let's Go Champ",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "horse": "Ryker's Heat",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "horse": "Coastal Journey",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "horse": "Slew's Tiz Whiz",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "horse": "Playa Luna",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "horse": "Hakuhia",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "horse": "Haka",
+      "trainer": "Howard Belvoir",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "7",
+      "horse": "Swift Stephan",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "horse": "Peso",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "horse": "Spectacular Tiger",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "5",
+      "horse": "Bells and Whistles",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Vino Viking",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "horse": "Swift Caro",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "2",
+      "horse": "Sweet Smile",
+      "trainer": "Tim McCanna",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "horse": "Nathan Knows Best",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "4",
+      "horse": "Impassable",
+      "trainer": "Howard Belvoir",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "5",
+      "horse": "Prancin Lady",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "6",
+      "horse": "Olympic Legend",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "8",
+      "horse": "Prince of Memphis",
+      "trainer": "James L. Gilmour",
+      "finish_position": "3",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "9",
+      "horse": "Sir Argento",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "horse": "Rise Up and Go",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "2",
+      "horse": "Betterletitride",
+      "trainer": "Jack McCartney",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "horse": "Caviar Cowboy",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "horse": "Shaughnessy",
+      "trainer": "Robert Gilker",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "Counteract",
+      "trainer": "Dan L. Markle",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "horse": "Hakuhia",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "horse": "Drive Train",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "2",
+      "horse": "Elevado",
+      "trainer": "Michael Robert Morris",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "horse": "Hey Sequoia",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "6",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "6",
+      "horse": "Playa Luna",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Diamond Dasher",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "8",
+      "horse": "Someday Lady",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "Slew's Tiz Whiz",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Falling Leaves",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "Robin Racer",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "horse": "Empirical",
+      "trainer": "Steve Henson",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "horse": "Haka",
+      "trainer": "Howard Belvoir",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "3",
+      "horse": "Make Mo Mine",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "4",
+      "horse": "Jimmy B",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "horse": "Let's Go Champ",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "horse": "Charmz",
+      "trainer": "Jack McCartney",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Stephen James",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "horse": "Prancin Lady",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Chick Command",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "horse": "Baie Longue",
+      "trainer": "Joe Toye",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "1",
+      "horse": "Betterletitride",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Swift Stephan",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "4",
+      "horse": "Sir Argento",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "5",
+      "horse": "Sweet Smile",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "horse": "Shaughnessy",
+      "trainer": "Robert Gilker",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "Swift Caro",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "8",
+      "horse": "Olympic Legend",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Mr. Fireball",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "horse": "Out Til Midnight",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Schoolofhardknocks",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Jin Tong",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Vino Viking",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "horse": "Illusion of Choice",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "6",
+      "horse": "Impassable",
+      "trainer": "Howard Belvoir",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "Counteract",
+      "trainer": "Dan L. Markle",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "horse": "Haka",
+      "trainer": "Howard Belvoir",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "4",
+      "horse": "Hakuhia",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "7",
+      "horse": "Make Mo Mine",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "Slew's Tiz Whiz",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Gottherizz",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "horse": "Mr. Fireball",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Sir Argento",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "horse": "Kinky Moon",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "horse": "Al's Big Boy",
+      "trainer": "Michael Robert Morris",
+      "finish_position": null,
+      "odds": "30/1"
+    }
+  ]
+}

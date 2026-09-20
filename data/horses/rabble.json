@@ -1,0 +1,107 @@
+{
+  "name": "Rabble",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$11,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "15000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$20,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "12000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

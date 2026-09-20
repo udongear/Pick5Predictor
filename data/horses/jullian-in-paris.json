@@ -1,0 +1,107 @@
+{
+  "name": "Jullian in Paris",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "12000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "12000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "$13,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "4",
+      "post_position": "9",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "13000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Charles Essex",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "24000",
+      "distance": "1M70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "$14,000",
+      "distance": "1 1/8 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "post_position": "10",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

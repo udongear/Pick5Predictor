@@ -1,0 +1,169 @@
+{
+  "name": "Jaymie Pearman Cruz",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 20,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "horse": "R Barracuda",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Mojave",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "horse": "R Barracuda",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "horse": "Mojave",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "horse": "Petite Ange",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "5",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "horse": "Petite Ange",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "horse": "Khaiky's Command",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "8",
+      "horse": "R Barracuda",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "1",
+      "horse": "Go Lent Go",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "1",
+      "horse": "R Barracuda",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "1",
+      "horse": "Go Lent Go",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "4",
+      "horse": "Petite Ange",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Go Lent Go",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "horse": "Petite Ange",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "horse": "Winds of Freedom",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "horse": "Go Lent Go",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "horse": "Petite Ange",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "horse": "Winds of Freedom",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "horse": "Petite Ange",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "horse": "Go Lent Go",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "9/2"
+    }
+  ]
+}

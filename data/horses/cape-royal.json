@@ -1,0 +1,71 @@
+{
+  "name": "Cape Royal",
+  "role": "horse",
+  "age": 2,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$50,000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "23000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$50,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "$50,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

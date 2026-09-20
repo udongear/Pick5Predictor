@@ -1,0 +1,59 @@
+{
+  "name": "Dewey Lake",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$10,000",
+      "distance": "5 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$10,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Allyssa Morales",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$16,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

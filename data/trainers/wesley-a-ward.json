@@ -1,0 +1,17 @@
+{
+  "name": "Wesley A. Ward",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "Touchy",
+      "jockey": "Yedsit Hazlewood",
+      "finish_position": "2",
+      "odds": "7/5"
+    }
+  ]
+}

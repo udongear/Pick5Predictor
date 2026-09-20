@@ -1,0 +1,35 @@
+{
+  "name": "Spectacular Tiger",
+  "role": "horse",
+  "age": 5,
+  "sex": "horse",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-17",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "$18,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

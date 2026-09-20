@@ -1,0 +1,107 @@
+{
+  "name": "My Eliana",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "post_position": "9",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

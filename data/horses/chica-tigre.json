@@ -1,0 +1,35 @@
+{
+  "name": "Chica Tigre",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$9,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Javier Matias",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "11000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

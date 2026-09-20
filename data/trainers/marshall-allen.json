@@ -1,0 +1,105 @@
+{
+  "name": "Marshall Allen",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 12,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "horse": "Behind the Chair",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "horse": "I M Coasted",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "horse": "Behind the Chair",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "horse": "Illusion of Choice",
+      "jockey": "Kevin Krigger",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "horse": "I M Coasted",
+      "jockey": "Blake Nunnally",
+      "finish_position": "5",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "I M Coasted",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Illusion of Choice",
+      "jockey": "Javier Matias",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Illusion of Choice",
+      "jockey": "Javier Matias",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "I M Coasted",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "Behind the Chair",
+      "jockey": "Isaias D. Enriquez",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Behind the Chair",
+      "jockey": "Isaias D. Enriquez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "horse": "Illusion of Choice",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "10/1"
+    }
+  ]
+}

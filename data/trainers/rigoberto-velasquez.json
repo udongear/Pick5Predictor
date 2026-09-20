@@ -1,0 +1,513 @@
+{
+  "name": "Rigoberto Velasquez",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 63,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "1",
+      "horse": "Too Tall to Call",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-02",
+      "race_number": "1",
+      "horse": "Lucy L",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-02",
+      "race_number": "6",
+      "horse": "House of Lords",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "2",
+      "horse": "Red Memorys",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "2",
+      "horse": "Fortyshadesoftiger",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "4",
+      "horse": "Lucy L",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "5",
+      "horse": "Miss Dynamic",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "3",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "2",
+      "horse": "Shady Harbor",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "horse": "Solo Un Beso",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": "5",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "horse": "House of Lords",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "4",
+      "horse": "Union Coach",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "2",
+      "horse": "Fortyshadesoftiger",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "horse": "Shady Harbor",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "2",
+      "horse": "Lucy L",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "4",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "horse": "Red Memorys",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "3",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "horse": "Winanywayucan",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "7",
+      "horse": "Union Coach",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "7",
+      "horse": "Solo Un Beso",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "1",
+      "horse": "Shady Harbor",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "1",
+      "horse": "Red Memorys",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "1",
+      "horse": "Fortyshadesoftiger",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "horse": "Miss Dynamic",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "horse": "Pistol Power",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "horse": "House of Lords",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Union Coach",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "8",
+      "horse": "Fortyshadesoftiger",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "horse": "Caviar Cowboy",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "4",
+      "horse": "Upright",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "horse": "Hey Sequoia",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "House of Lords",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "horse": "Lucy L",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "7",
+      "horse": "Solo Un Beso",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "Miss Dynamic",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "horse": "Bonita Muchacha",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "horse": "Nathan Knows Best",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "4",
+      "horse": "Solo Un Beso",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "4",
+      "horse": "Lucy L",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Rise Up and Go",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "horse": "House of Lords",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "horse": "Pistol Power",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "7",
+      "horse": "Nan Elizabeth",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "horse": "Hey Sequoia",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "horse": "Solo Un Beso",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "horse": "Lucy L",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "horse": "Nathan Knows Best",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "horse": "Rise Up and Go",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "horse": "Caviar Cowboy",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "House of Lords",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "horse": "Nan Elizabeth",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "horse": "Miss Dynamic",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "horse": "Hey Sequoia",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "6",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "horse": "Pistol Power",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "horse": "Prince of Memphis",
+      "jockey": "Allyssa Morales",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "horse": "Solo Un Beso",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "horse": "Union Coach",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "horse": "Prince of Memphis",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "House of Lords",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "4",
+      "horse": "Nan Elizabeth",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "horse": "Rise Up and Go",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "9/2"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Above Average",
+  "role": "horse",
+  "age": 4,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Mark Cloutier",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Mark Cloutier",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Mark Cloutier",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "16000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "14000",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Dress Rehearsal",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Allyssa Morales",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$15,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

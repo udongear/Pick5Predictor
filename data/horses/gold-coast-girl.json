@@ -1,0 +1,35 @@
+{
+  "name": "Gold Coast Girl",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": "6",
+      "odds": "2/1",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$12,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

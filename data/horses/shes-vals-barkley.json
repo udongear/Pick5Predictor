@@ -1,0 +1,35 @@
+{
+  "name": "Shes Vals Barkley",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-02",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Anne Wisdom",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "$24,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Anne Wisdom",
+      "finish_position": "2",
+      "odds": "12/1",
+      "purse": "24000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

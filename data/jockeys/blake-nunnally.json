@@ -1,0 +1,2057 @@
+{
+  "name": "Blake Nunnally",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 256,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "1",
+      "horse": "My Sweet Forza",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "3",
+      "horse": "Blazing Peme",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "horse": "Army Knife",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "8",
+      "horse": "Too Much Tatum",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "1",
+      "horse": "Toppers At Seaside",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "3",
+      "horse": "Lula Bella",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "6",
+      "horse": "Pakas Secret",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "horse": "Itsgrandsalamitime",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "horse": "Horizon Wildcat",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "5",
+      "horse": "Rhodium Runner",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "horse": "Whiskey Harbor",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "horse": "Melidous Sonnet",
+      "trainer": "Cliff Balcom",
+      "finish_position": "4",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "2",
+      "horse": "Burnin At Midnight",
+      "trainer": "Mary Tate",
+      "finish_position": "5",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "3",
+      "horse": "Supermax",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "4",
+      "horse": "Big Wheelz",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "5",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "5",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "horse": "Blazing Peme",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "7",
+      "horse": "Knaughty Knight",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "5",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "horse": "Bronze Girl",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "1",
+      "horse": "Gianola",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "horse": "Time Ticker",
+      "trainer": "Steve Henson",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "8",
+      "horse": "Leah's Lute",
+      "trainer": "Rosie Simkins",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "1",
+      "horse": "Go Prancealot",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "2",
+      "horse": "Livin Right",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "4",
+      "horse": "Bronze Girl",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "horse": "Keep It Coming",
+      "trainer": "Ian Jewell",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Stan From Malibu",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "1",
+      "horse": "My Sweet Forza",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "horse": "A Real Jewel",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "horse": "Army Knife",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "horse": "Whiskeywithatwist",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "horse": "Blackberry Jam",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "horse": "F B I Bob",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "horse": "Clubhouse Drama",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "2",
+      "horse": "Lula Bella",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "horse": "Infernal Tori",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "4",
+      "horse": "Bluebird Cafe",
+      "trainer": "Dale Koler",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "horse": "Supermax",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "7",
+      "horse": "Macnamara",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "horse": "Pakas Secret",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "horse": "Rabble",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "2",
+      "horse": "Big Wheelz",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "5",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "3",
+      "horse": "Rhodium Runner",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "Whiskey Harbor",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "5",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "horse": "Blazing Peme",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "7",
+      "horse": "Roses R Blue",
+      "trainer": "Jose Puentes",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "2",
+      "horse": "Gold Lane",
+      "trainer": "Charles Essex",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "3",
+      "horse": "Street Vendor",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "horse": "Melidous Sonnet",
+      "trainer": "Cliff Balcom",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "horse": "Gentlemen's Club",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "horse": "Time Ticker",
+      "trainer": "Steve Henson",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "1",
+      "horse": "Cause for Divorce",
+      "trainer": "Alan Bozell",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "horse": "Leah's Lute",
+      "trainer": "Rosie Simkins",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "horse": "Root Beer Paul",
+      "trainer": "Vince Gibson",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "horse": "Knaughty Knight",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "Where's Jack",
+      "trainer": "Cliff Balcom",
+      "finish_position": "5",
+      "odds": "30/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "horse": "Keep It Coming",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "horse": "Rabble",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "horse": "Whiskeywithatwist",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "horse": "Clubhouse Drama",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "horse": "Pistol Power",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "horse": "My Sweet Forza",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "2",
+      "horse": "Cheekwood",
+      "trainer": "Steve Koler",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "horse": "I M Coasted",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "horse": "House of Lords",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "horse": "Glory Sunday",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "1",
+      "horse": "Big Catty",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "3",
+      "horse": "Chatty Leroybrown",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "horse": "Gianola",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "horse": "Stretch Run",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "horse": "Mojave",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "horse": "Time Ticker",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "3",
+      "horse": "Roses R Blue",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "horse": "Sharp Attitude",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "horse": "Elegant Boy",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "horse": "Saint Indie",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "horse": "Desert Surprise",
+      "trainer": "Robert W. Leonard",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "4",
+      "horse": "Street Vendor",
+      "trainer": "Jose Puentes",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "5",
+      "horse": "Seas of Normandy",
+      "trainer": "Ian Jewell",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "horse": "Blackberry Jam",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "10",
+      "horse": "Gold Lane",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "1",
+      "horse": "Root Beer Paul",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "horse": "Obsidian Storm",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "horse": "Lucky Code",
+      "trainer": "Scott Freeman",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Rabble",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "7",
+      "horse": "Joey Ten",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "horse": "Reef City",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "horse": "Go Prancealot",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "7",
+      "horse": "Coastal Jazz",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "8",
+      "horse": "Cause for Divorce",
+      "trainer": "Alan Bozell",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "1",
+      "horse": "My Sweet Forza",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "2",
+      "horse": "Louie the First",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Black Shimmer",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "horse": "Ooh Baby It's Me",
+      "trainer": "Kimberley Johnston",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Rhodium Runner",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "horse": "Now Cato",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "7",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "4",
+      "horse": "Disco Danzing",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "horse": "Army Knife",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "Elegant Boy",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "horse": "Spicy Rosso",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "horse": "Ryker's Heat",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "5",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "horse": "I M Coasted",
+      "trainer": "Marshall Allen",
+      "finish_position": "5",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "horse": "Coconut Dreams",
+      "trainer": "Kimberley Johnston",
+      "finish_position": "5",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "House of Lords",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "9",
+      "horse": "Blackberry Jam",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "horse": "Root Beer Paul",
+      "trainer": "Vince Gibson",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "3",
+      "horse": "Reef City",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "4",
+      "horse": "Social Status",
+      "trainer": "Jose Puentes",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "5",
+      "horse": "Aventapp",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "horse": "Mojave",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Om by Dark",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "5",
+      "horse": "Roll Dem Bones",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "horse": "My Vino",
+      "trainer": "Jose Navarro",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "7",
+      "horse": "Roses R Blue",
+      "trainer": "Jose Puentes",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Lotsa Kitty",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "2",
+      "horse": "Louie the First",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "horse": "Whiskeywithatwist",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "4",
+      "horse": "Blazing Peme",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "5",
+      "horse": "Wood Ceiling",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "6",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "Miss Dynamic",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "8",
+      "horse": "Glory Sunday",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "1",
+      "horse": "Pretty Roxs",
+      "trainer": "Alan Bozell",
+      "finish_position": "2",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "2",
+      "horse": "Tougherthantherest",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "horse": "Keep It Coming",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "4",
+      "horse": "Go Prancealot",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "5",
+      "horse": "Leah's Lute",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "horse": "Gold Lane",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "1",
+      "horse": "Lucky Code",
+      "trainer": "Scott Freeman",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "horse": "Saint Indie",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "3",
+      "horse": "Fantastic Day",
+      "trainer": "Jorge Rosales",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "6",
+      "horse": "Knaughty Knight",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "horse": "Coastal Jazz",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "2",
+      "horse": "Seas of Normandy",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "horse": "Nathan Knows Best",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "4",
+      "horse": "Roses R Blue",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "5",
+      "horse": "Blazing Peme",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "horse": "Tipitap",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Hacksaw Mountain",
+      "trainer": "Jose Navarro",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "horse": "Whiskeywithatwist",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "3",
+      "horse": "Hadlees Honor",
+      "trainer": "Jorge Rosales",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "horse": "Hot Goblin",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "horse": "Army Knife",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "horse": "House of Lords",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "7",
+      "horse": "Flight Ryder",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "1",
+      "horse": "Gold Lane",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "2",
+      "horse": "Reef City",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "3",
+      "horse": "Clubhouse Drama",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "4",
+      "horse": "Disco Danzing",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "6",
+      "horse": "Go Prancealot",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "7",
+      "horse": "Knightline",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "horse": "Swingin Inthe Rain",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "2",
+      "horse": "Cause for Divorce",
+      "trainer": "Alan Bozell",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "horse": "Bob's Vai",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "I M Coasted",
+      "trainer": "Marshall Allen",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "horse": "Dynamic Dee Dee",
+      "trainer": "Jaqueline Smith",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "horse": "Glory Sunday",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Miscalculation",
+      "trainer": "Hector Magallanes",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "All Gussyed Up",
+      "trainer": "Freddy Ibarra",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "Ima Flyin Fool",
+      "trainer": "Freddy Ibarra",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "2",
+      "horse": "Rhodium Runner",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "3",
+      "horse": "Another Lifer",
+      "trainer": "James L. Gilmour",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "horse": "Seas of Normandy",
+      "trainer": "Ian Jewell",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "7",
+      "horse": "Nan Elizabeth",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "1",
+      "horse": "Betty Lute",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "2",
+      "horse": "Lord of Light",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "3",
+      "horse": "Lucky Code",
+      "trainer": "Scott Freeman",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "4",
+      "horse": "Saint Indie",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "horse": "Whiskeythenwine",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "horse": "Rondelito",
+      "trainer": "Steve Henson",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "8",
+      "horse": "Ophir Gold",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "3",
+      "horse": "Knaughty Knight",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "1/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "horse": "Tougherthantherest",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "horse": "Stretch Run",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "horse": "Boss Girl",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "5",
+      "horse": "Clubhouse Drama",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "horse": "Solo Un Beso",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "8",
+      "horse": "Upstart Yankee",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "9",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "horse": "Army Knife",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "2",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "horse": "Kenleyssecretbeau",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "7",
+      "horse": "Go Prancealot",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "horse": "Glory Sunday",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "2",
+      "horse": "Another Lifer",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "3",
+      "horse": "Mobley",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "horse": "Swingin Inthe Rain",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "horse": "Waitingonkaren",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "Wood Ceiling",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "horse": "Nan Elizabeth",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "horse": "Cause for Divorce",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "All Gussyed Up",
+      "trainer": "Freddy Ibarra",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "horse": "Miss Dynamic",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "horse": "Pistol Power",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "horse": "Jullian in Paris",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "6",
+      "horse": "Saint Indie",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Coal Front Kid",
+      "trainer": "Jack McCartney",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Tipitap",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "I M Coasted",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "horse": "Designated Runner",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "3",
+      "horse": "Saint Indie",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "horse": "Fix It Quick",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "6",
+      "horse": "Run On Om",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "horse": "Now Cato",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "horse": "Stretch Run",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Upstart Yankee",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "1",
+      "horse": "Glory Sunday",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "horse": "Sunglasses (GB)",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "horse": "Bronze Girl",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "5",
+      "horse": "Knightline",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "horse": "Draw Nigh",
+      "trainer": "Terri Eaton",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Rocksalot",
+      "trainer": "Sarah Jennings",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "horse": "Seas of Normandy",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "9",
+      "horse": "Milkman Express",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "1",
+      "horse": "Another Lifer",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Riding By",
+      "trainer": "Jack McCartney",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "horse": "Boss Girl",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "4",
+      "horse": "Blackberry Jam",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "5",
+      "horse": "Army Knife",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "horse": "Melidous Sonnet",
+      "trainer": "Cliff Balcom",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "Betty Lute",
+      "trainer": "Rosie Simkins",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "horse": "Social Status",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Gentlemen's Club",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "1",
+      "horse": "Aloha Chrome",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "2",
+      "horse": "Glory Sunday",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "horse": "Saint Indie",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Ryker's Heat",
+      "trainer": "Sergio S. Perez",
+      "finish_position": "3",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "6",
+      "horse": "Cause for Divorce",
+      "trainer": "Alan Bozell",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Coastal Jazz",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Al's Big Boy",
+      "trainer": "Michael Robert Morris",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "10",
+      "horse": "Tougherthantherest",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "horse": "Pistol Power",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "2",
+      "horse": "Draw Nigh",
+      "trainer": "Terri Eaton",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "horse": "My Vino",
+      "trainer": "Jose Navarro",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "House of Lords",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "horse": "Waitingonkaren",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "horse": "Peso",
+      "trainer": "Debbie Peery",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "2",
+      "horse": "Run On Om",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "horse": "Waitingonkaren",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "5",
+      "horse": "Cut N Curl",
+      "trainer": "Terri Eaton",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "6",
+      "horse": "Pop d'Oro",
+      "trainer": "Jack McCartney",
+      "finish_position": "1",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "7",
+      "horse": "Kingstown Mayor",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "8",
+      "horse": "Tipitap",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "Rondelito",
+      "trainer": "Steve Henson",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Our Rembrandt",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "horse": "At the Cross",
+      "trainer": "Terri Eaton",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "2",
+      "horse": "Inorbit",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "horse": "Reef City",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Solo Gano",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "horse": "Bangie Go",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "horse": "Mr Love Muffin",
+      "trainer": "Jack McCartney",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "horse": "Milkman Express",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "10/1"
+    }
+  ]
+}

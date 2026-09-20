@@ -1,0 +1,83 @@
+{
+  "name": "Aloha Chrome",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "18000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "11000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "1",
+      "odds": "7/5",
+      "purse": "$11,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "2/1",
+      "purse": "11500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "11500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

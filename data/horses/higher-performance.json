@@ -1,0 +1,47 @@
+{
+  "name": "Higher Performance",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Karlo Lopez",
+      "trainer": "Luis N. Ruiz",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Debbie Peery",
+      "finish_position": "5",
+      "odds": "7/2",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Debbie Peery",
+      "finish_position": "2",
+      "odds": "8/5",
+      "purse": "8500",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

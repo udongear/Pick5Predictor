@@ -1,0 +1,1441 @@
+{
+  "name": "Jorge Rosales",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 179,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "6",
+      "horse": "Great Runner",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "1",
+      "horse": "Lil Slappy",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "3",
+      "horse": "Classic Cinema",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "horse": "Business as Usual",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "horse": "Bobby's Genie",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "1",
+      "horse": "Great Runner",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "1",
+      "horse": "Olympic Legend",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "2",
+      "horse": "Flight Ryder",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "6",
+      "horse": "Knock'em Out Jerry",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "horse": "My Eliana",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "8",
+      "horse": "Con Leche",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "1",
+      "horse": "Smoothie Ryder",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "5",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "2",
+      "horse": "Brother Reid",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "3",
+      "horse": "General Jimbo",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "horse": "Bobby's Genie",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "horse": "Classic Cinema",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "5",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "horse": "Dress Rehearsal",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "5",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "5",
+      "horse": "Got Your Six",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "horse": "Lil Slappy",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "horse": "Flight Ryder",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "horse": "Diamond Dee",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "horse": "South Bay",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "5",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "8",
+      "horse": "My Eliana",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "8",
+      "horse": "Oh My Vron",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "1",
+      "horse": "Con Leche",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "1",
+      "horse": "Smoothie Ryder",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "2",
+      "horse": "Livin Right",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "4",
+      "horse": "Dress Rehearsal",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "horse": "Great Runner",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "7",
+      "horse": "Fantastic Day",
+      "jockey": "Carlos Montalvo",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "horse": "Can'tdealwithit",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "horse": "General Jimbo",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "horse": "Bobby's Genie",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "horse": "Honoring Autism",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "horse": "Brother Reid",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "7",
+      "horse": "Tiz Grazen",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "8",
+      "horse": "Great Runner",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "8",
+      "horse": "Light the Beam",
+      "jockey": "Allyssa Morales",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "horse": "Knock'em Out Jerry",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "6",
+      "horse": "Can'tdealwithit",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "horse": "Senor Tequilas",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "horse": "Oh My Vron",
+      "jockey": "Allyssa Morales",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "horse": "My Eliana",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "horse": "Tiz Grazen",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "3",
+      "horse": "Con Leche",
+      "jockey": "Jairo Moreno",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "horse": "Ginger in Charge",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "horse": "Flight Ryder",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "horse": "Can'tdealwithit",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "horse": "Light the Beam",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "horse": "J. B. Books",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "horse": "Honoring Autism",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "horse": "General Jimbo",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "horse": "Great Runner",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "horse": "El Joy",
+      "jockey": "Karlo Lopez",
+      "finish_position": "4",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "horse": "Hadlees Honor",
+      "jockey": "Jairo Moreno",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "1",
+      "horse": "Oh My Vron",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "1",
+      "horse": "My Eliana",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "horse": "Bobby's Genie",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "7",
+      "horse": "Got Your Six",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "7",
+      "horse": "Pakas Secret",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "horse": "Made to Impact",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "1",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "horse": "Senor Tequilas",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "horse": "South Bay",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Ginger in Charge",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "7",
+      "horse": "Honoring Autism",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "7",
+      "horse": "Flight Ryder",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "horse": "Tiz Grazen",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "horse": "Hadlees Honor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "horse": "Light the Beam",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "horse": "J. B. Books",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "horse": "Got Your Six",
+      "jockey": "Karlo Lopez",
+      "finish_position": "4",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "2",
+      "horse": "Smoothie Ryder",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "2",
+      "horse": "They See Me Do It",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "horse": "South Bay",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "horse": "My Eliana",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "horse": "Giant Impact",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "horse": "Oneonta",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "J. B. Books",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "5",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "9",
+      "horse": "Senor Tequilas",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "horse": "El Joy",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "horse": "Honoring Autism",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "3",
+      "horse": "Tiz Grazen",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "7",
+      "horse": "Flight Ryder",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "7",
+      "horse": "My Sweet Forza",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "2",
+      "horse": "Oh My Vron",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "5",
+      "horse": "Great Runner",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "5",
+      "horse": "Hadlees Honor",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "horse": "Fantastic Day",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "horse": "Mr. Executive",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "7",
+      "horse": "Platinum Diva",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "horse": "Bert's Prospect",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "horse": "Quick Omen",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "horse": "Tiz Grazen",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "4",
+      "horse": "They See Me Do It",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "horse": "My Eliana",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "3",
+      "horse": "Mr. Executive",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "3",
+      "horse": "Fantastic Day",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "horse": "La Popis",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "4",
+      "horse": "Platinum Diva",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "5",
+      "horse": "J. B. Books",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "5",
+      "horse": "El Joy",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "horse": "Livin Right",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "horse": "Senor Tequilas",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "horse": "Bull Tiz",
+      "jockey": "Luis A. Valenzuela",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "2",
+      "horse": "Quick Omen",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "3",
+      "horse": "Roll Dem Bones",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "3",
+      "horse": "Hadlees Honor",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "horse": "Hot Goblin",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "7",
+      "horse": "Flight Ryder",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "7",
+      "horse": "My Sweet Forza",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "1",
+      "horse": "My Eliana",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "1",
+      "horse": "Smoothie Ryder",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "2",
+      "horse": "Time Ticker",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "horse": "El Joy",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "horse": "Bert's Prospect",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "horse": "Bob's Vai",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "horse": "La Popis",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Livin Right",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "30/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "horse": "Honoring Autism",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "1",
+      "horse": "Princess Amber",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "2",
+      "horse": "Fantastic Day",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "3",
+      "horse": "Flight Ryder",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "5",
+      "horse": "Handsome Ticket",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "5",
+      "horse": "Mr. Executive",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "horse": "Senor Tequilas",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "1",
+      "horse": "J. B. Books",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "5",
+      "horse": "Leah's Lute",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "5",
+      "horse": "Oh My Vron",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "horse": "My Eliana",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "horse": "Smoothie Ryder",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Livin Right",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "8",
+      "horse": "Prowling Cat",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "1",
+      "horse": "La Popis",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "1",
+      "horse": "Rabble",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "2",
+      "horse": "They See Me Do It",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "6",
+      "horse": "Hadlees Honor",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "6",
+      "horse": "Great Runner",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "9",
+      "horse": "Bull Tiz",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "horse": "My Sweet Forza",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "1",
+      "horse": "Janey",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "3",
+      "horse": "Handsome Ticket",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "5",
+      "horse": "Lord of Light",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "horse": "Platinum Diva",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "horse": "Saint Mihiel",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "horse": "El Joy",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "horse": "Bert's Prospect",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "J. B. Books",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "Senor Tequilas",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "horse": "Livin Right",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "horse": "Hadlees Honor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Time Ticker",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Prowling Cat",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "horse": "Chatty Leroybrown",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "horse": "Rabble",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Flight Ryder",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "9",
+      "horse": "My Sweet Forza",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "1",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "horse": "Smoothie Ryder",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "4",
+      "horse": "Bull Tiz",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "5",
+      "horse": "Janey",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "Oh My Vron",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "horse": "Bob's Vai",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Lord of Light",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "2",
+      "horse": "Miz Imogee",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "6",
+      "horse": "Hadlees Honor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "6",
+      "horse": "Stop and a Tres",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Now Then",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Senor Tequilas",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "10",
+      "horse": "Fantastic Day",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "horse": "El Joy",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "2",
+      "horse": "Honoring Autism",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "2",
+      "horse": "My Sweet Forza",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "horse": "Platinum Diva",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "horse": "Zippin Sevenz",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "6",
+      "horse": "Livin Right",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "4",
+      "horse": "La Popis",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "horse": "Time Ticker",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "horse": "Handsome Ticket",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "horse": "Miz Imogee",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

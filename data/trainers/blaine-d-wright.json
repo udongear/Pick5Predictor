@@ -1,0 +1,809 @@
+{
+  "name": "Blaine D. Wright",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 100,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "3",
+      "horse": "Fly Farther",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-02",
+      "race_number": "3",
+      "horse": "Dixie's Delight",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "1",
+      "horse": "All About Babes",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "2",
+      "horse": "Mr. Executive",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "5",
+      "horse": "Lead the Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "horse": "Hoping She Will",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-09",
+      "race_number": "8",
+      "horse": "Simply Smiles",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "4",
+      "horse": "Libby's Gambit",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "5",
+      "horse": "Simply Gracious",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "horse": "Goin' South",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "horse": "Elder Mack",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "horse": "Tax Code",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "horse": "Louie the First",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "3",
+      "horse": "Winds of Freedom",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "horse": "Si That Tiger",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "horse": "Executive Chef",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "2",
+      "horse": "Mr. Executive",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "horse": "Chica Tigre",
+      "jockey": "Javier Matias",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "5",
+      "horse": "Lead the Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "5",
+      "horse": "Midnight Tiger",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "3",
+      "horse": "Dixie's Delight",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "4",
+      "horse": "Hoping She Will",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "2",
+      "horse": "Three Putt",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "3",
+      "horse": "Elder Mack",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "Winds of Freedom",
+      "jockey": "Kevin Krigger",
+      "finish_position": "5",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "horse": "Louie the First",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "1",
+      "horse": "Goin' South",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "2",
+      "horse": "Mr. Executive",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "horse": "Libby's Gambit",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "horse": "Dixie's Delight",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "horse": "Simply Gracious",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "horse": "Lead the Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "7",
+      "horse": "Elder Mack",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "horse": "All About Babes",
+      "jockey": "Javier Matias",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "horse": "Bluegrass Go Go",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "horse": "Three Putt",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "horse": "Executive Chef",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "horse": "Tax Code",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "horse": "Si That Tiger",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "horse": "Tipitap",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "2",
+      "horse": "Goin' South",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "7",
+      "horse": "Executive Chef",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "1",
+      "horse": "All About Babes",
+      "jockey": "Javier Matias",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "2",
+      "horse": "Mr. Executive",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "1/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "2",
+      "horse": "Louie the First",
+      "jockey": "Blake Nunnally",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Kraken Up",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Top Gun Tiger",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Tougherthantherest",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "3",
+      "horse": "Tiosimage",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "horse": "Dixie's Delight",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "El Bromista",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "horse": "Elder Mack",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "2",
+      "horse": "Swift Stephan",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "horse": "Lead the Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "horse": "All About Babes",
+      "jockey": "Javier Matias",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "6",
+      "horse": "Simply Gracious",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Midnight Tiger",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Cozumel",
+      "jockey": "Javier Matias",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "5",
+      "horse": "Winds of Freedom",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "2",
+      "horse": "Louie the First",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "2",
+      "horse": "Tougherthantherest",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "horse": "Bluegrass Go Go",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "1",
+      "horse": "Three Putt",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "horse": "Si That Tiger",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "horse": "Tax Code",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "horse": "Tipitap",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "horse": "Libby's Gambit",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "4",
+      "horse": "Tiosimage",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Fasttraintojersey",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "horse": "Simply Gracious",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "horse": "All About Babes",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "horse": "Elder Mack",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "horse": "Kraken Up",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "horse": "Kiss the Tiger",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "7",
+      "horse": "Swift Stephan",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "horse": "Tougherthantherest",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Cozumel",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "9",
+      "horse": "Unbridled Scholar",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "1",
+      "horse": "Libby's Gambit",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "4",
+      "horse": "Lead the Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "10",
+      "horse": "All About Babes",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "Si That Tiger",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Tipitap",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "horse": "Cozumel",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "horse": "Bluegrass Go Go",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "4",
+      "horse": "Simply Gracious",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "5",
+      "horse": "Tax Code",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "horse": "All About Babes",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "horse": "Elder Mack",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Swift Stephan",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "4",
+      "horse": "Libby's Gambit",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Kraken Up",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Si That Tiger",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Lead the Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "10",
+      "horse": "Tougherthantherest",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "horse": "Cozumel",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "8",
+      "horse": "Tipitap",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "Elder Mack",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "3",
+      "horse": "Tiosimage",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "horse": "Unbridled Scholar",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "3/1"
+    }
+  ]
+}

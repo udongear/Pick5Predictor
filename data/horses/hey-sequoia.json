@@ -1,0 +1,47 @@
+{
+  "name": "Hey Sequoia",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "13000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "6",
+      "odds": "12/1",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Spicy Rosso",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Jairo Moreno",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "10",
+      "post_position": "6",
+      "jockey": "Jairo Moreno",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

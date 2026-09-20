@@ -1,0 +1,71 @@
+{
+  "name": "Mamarando",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Guillermo Preciado",
+      "finish_position": null,
+      "odds": "8/5",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "5",
+      "post_position": "8",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Debbie Peery",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "$9,000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Debbie Peery",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "$9,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Debbie Peery",
+      "finish_position": "4",
+      "odds": "5/1",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "2",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Debbie Peery",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Stormy Lent",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": "1",
+      "odds": "6/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

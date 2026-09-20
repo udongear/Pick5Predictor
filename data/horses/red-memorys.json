@@ -1,0 +1,47 @@
+{
+  "name": "Red Memorys",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$11,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "3",
+      "odds": "20/1",
+      "purse": "8000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

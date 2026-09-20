@@ -1,0 +1,23 @@
+{
+  "name": "Right Hand Ryder",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-19",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$10,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

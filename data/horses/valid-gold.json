@@ -1,0 +1,35 @@
+{
+  "name": "Valid Gold",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

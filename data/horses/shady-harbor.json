@@ -1,0 +1,47 @@
+{
+  "name": "Shady Harbor",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "9000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "11000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "$9,500",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    }
+  ]
+}

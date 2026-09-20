@@ -1,0 +1,201 @@
+{
+  "name": "Javier Matias",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 24,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "7",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "3",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "4",
+      "horse": "Chica Tigre",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "horse": "Big Wheelz",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "horse": "All About Babes",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "4",
+      "horse": "Whiskey Harbor",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "1",
+      "horse": "All About Babes",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "El Cid",
+      "trainer": "Serjio F. Garcia",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "2",
+      "horse": "Moonrise Serenade",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "horse": "Just Gotta Shine",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "5",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "horse": "All About Babes",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "7",
+      "horse": "Big Wheelz",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Cozumel",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "5",
+      "horse": "Just Gotta Shine",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "horse": "Cupid Express",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Illusion of Choice",
+      "trainer": "Marshall Allen",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "3",
+      "horse": "Big Wheelz",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Illusion of Choice",
+      "trainer": "Marshall Allen",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "horse": "Cupid Express",
+      "trainer": "Faustino Patino",
+      "finish_position": "4",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "2",
+      "horse": "Big Wheelz",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "horse": "You're the Cause",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "9/2"
+    }
+  ]
+}

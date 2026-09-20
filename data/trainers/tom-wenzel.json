@@ -1,0 +1,761 @@
+{
+  "name": "Tom Wenzel",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 94,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "horse": "Maximum Sparkle",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "horse": "Candy Caballo",
+      "jockey": "Carlos Montalvo",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "4",
+      "horse": "Glorious Run",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "5",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "horse": "Slew's Tiz Whiz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "horse": "Swift Caro",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "horse": "Falling Leaves",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "3",
+      "horse": "Aloha Breeze",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "1",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "1",
+      "horse": "Shiny Orb",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "5",
+      "horse": "Vino Viking",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "horse": "Robin Racer",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "2",
+      "horse": "Glorious Run",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "A Skip in the Park",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "horse": "Our Hula Girl",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "horse": "Candy Caballo",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "Seeyounow",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "5",
+      "horse": "Swift Caro",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "5",
+      "horse": "Maximum Sparkle",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "7",
+      "horse": "Lapush",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "horse": "Vino Viking",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "7",
+      "horse": "Miner League",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "horse": "A Skip in the Park",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "horse": "Make Mo Mine",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "1",
+      "horse": "Playa Luna",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "horse": "Slew's Tiz Whiz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "horse": "Aloha Breeze",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "1",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "horse": "Robin Racer",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "horse": "Falling Leaves",
+      "jockey": "Carlos Montalvo",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "horse": "Adios Nicanor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "horse": "Thebiggerthebetter",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "7",
+      "horse": "Candy Caballo",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Ziwhat",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "horse": "Diamond Dasher",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "horse": "Our Hula Girl",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "horse": "Glorious Run",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "horse": "Shiny Orb",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "horse": "Mosun",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "5",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "horse": "Vino Viking",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "5",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "horse": "Shady Creek",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "2",
+      "horse": "Adios Nicanor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "Swift Caro",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "Maximum Sparkle",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "1",
+      "horse": "Our Hula Girl",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "horse": "A Skip in the Park",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "horse": "My Leading Lady",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "2",
+      "horse": "Candy Caballo",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "6",
+      "horse": "Lapush",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "6",
+      "horse": "Aloha Breeze",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "1/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "horse": "Ziwhat",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "horse": "Diamond Dasher",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "horse": "Slew's Tiz Whiz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "horse": "Robin Racer",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "horse": "Glorious Run",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "horse": "Falling Leaves",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "horse": "Swift Caro",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "horse": "Shady Creek",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Subtle Prince",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "1",
+      "horse": "Our Hula Girl",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "5",
+      "horse": "Adios Nicanor",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "horse": "Gottherizz",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "horse": "Slew's Tiz Whiz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "horse": "Playa Luna",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Vino Viking",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Subtle Prince",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "horse": "Swift Caro",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "9",
+      "horse": "Glorious Run",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "horse": "Shady Rambler",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "horse": "Shady Creek",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "horse": "Maximum Sparkle",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "6",
+      "horse": "Playa Luna",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Diamond Dasher",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Ziwhat",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "8",
+      "horse": "Aloha Breeze",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "1/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "Slew's Tiz Whiz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Falling Leaves",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "horse": "Robin Racer",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "3",
+      "horse": "Make Mo Mine",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "6",
+      "horse": "Our Hula Girl",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "horse": "Glorious Run",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "1",
+      "horse": "Shady Rambler",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "4/5"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "5",
+      "horse": "Candy Caballo",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "1",
+      "horse": "Subtle Prince",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "horse": "Shady Creek",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "Swift Caro",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Gottherizz",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "horse": "Vino Viking",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "7",
+      "horse": "Make Mo Mine",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "7",
+      "horse": "Playa Luna",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "8",
+      "horse": "Aloha Breeze",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "2",
+      "odds": "3/5"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "Robin Racer",
+      "jockey": "Allyssa Morales",
+      "finish_position": "1",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "Slew's Tiz Whiz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "Candy Caballo",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Gottherizz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Ziwhat",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Diamond Dasher",
+      "jockey": "Allyssa Morales",
+      "finish_position": "1",
+      "odds": "5/2"
+    }
+  ]
+}

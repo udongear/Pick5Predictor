@@ -1,0 +1,83 @@
+{
+  "name": "Ice Tower",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "12000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$12,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$9,000",
+      "distance": "6.5 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Vince Gibson",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "9500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Vince Gibson",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$9,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$9,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

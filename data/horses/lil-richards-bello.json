@@ -1,0 +1,47 @@
+{
+  "name": "Lil Richards Bello",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "18000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "post_position": "8",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "$13,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

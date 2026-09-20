@@ -1,0 +1,95 @@
+{
+  "name": "Royal Halo",
+  "role": "horse",
+  "age": null,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Mary E. Pirone",
+      "finish_position": "5",
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$16,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "13000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "24000",
+      "distance": "1M70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary E. Pirone",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$12,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

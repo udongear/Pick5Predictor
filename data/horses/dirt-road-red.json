@@ -1,0 +1,71 @@
+{
+  "name": "Dirt Road Red",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Shelly Crowe",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Shelly Crowe",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$23,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$23,000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "18000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Shelly Crowe",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "18000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

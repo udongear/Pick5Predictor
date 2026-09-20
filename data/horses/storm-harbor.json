@@ -1,0 +1,83 @@
+{
+  "name": "Storm Harbor",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "Steve Bullock",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "$16,000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Steve Bullock",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Steve Bullock",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "24000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Steve Bullock",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Kevin Krigger",
+      "trainer": "Steve Bullock",
+      "finish_position": "1",
+      "odds": "8/5",
+      "purse": "24000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Steve Bullock",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

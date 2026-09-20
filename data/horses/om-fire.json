@@ -1,0 +1,71 @@
+{
+  "name": "Om Fire",
+  "role": "horse",
+  "age": 6,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Liz Kowalski",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$15,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Liz Kowalski",
+      "finish_position": "2",
+      "odds": "12/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Liz Kowalski",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "12000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Liz Kowalski",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Liz Kowalski",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$14,000",
+      "distance": "1 1/8 m",
+      "surface": "Dirt"
+    }
+  ]
+}

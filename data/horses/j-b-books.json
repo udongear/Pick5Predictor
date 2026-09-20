@@ -1,0 +1,95 @@
+{
+  "name": "J. B. Books",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "12000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$10,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "8/5",
+      "purse": "$10,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": null,
+      "trainer": null,
+      "finish_position": null,
+      "odds": null,
+      "purse": "$13,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "post_position": "8",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$125,000 (91st Longacres Mile)",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

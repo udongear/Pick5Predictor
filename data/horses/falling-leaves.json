@@ -1,0 +1,59 @@
+{
+  "name": "Falling Leaves",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$50,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

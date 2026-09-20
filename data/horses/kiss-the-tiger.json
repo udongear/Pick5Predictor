@@ -1,0 +1,23 @@
+{
+  "name": "Kiss the Tiger",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "13000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

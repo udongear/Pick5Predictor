@@ -1,0 +1,35 @@
+{
+  "name": "Stan From Malibu",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$15,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

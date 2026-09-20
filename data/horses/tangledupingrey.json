@@ -1,0 +1,23 @@
+{
+  "name": "Tangledupingrey",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "post_position": "7",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$13,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

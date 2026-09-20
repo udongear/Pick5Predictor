@@ -1,0 +1,23 @@
+{
+  "name": "Marks Hip",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Jairo Moreno",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "15000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

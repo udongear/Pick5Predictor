@@ -1,0 +1,95 @@
+{
+  "name": "Senor Tequilas",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$25,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "3/1",
+      "purse": "24000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Jorge Rosales",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$50,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "25000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "25000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

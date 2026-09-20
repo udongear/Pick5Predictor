@@ -1,0 +1,119 @@
+{
+  "name": "Conrad Meadows",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 9,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "11500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "$11,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$16,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Francisco Diaz-Lopez",
+      "trainer": "Jose Navarro",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jose Navarro",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$13,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "6/1",
+      "purse": "12000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "1",
+      "odds": "8/5",
+      "purse": "12000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Joe Toye",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "18000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$16,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

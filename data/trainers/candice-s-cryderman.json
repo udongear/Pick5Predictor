@@ -1,0 +1,145 @@
+{
+  "name": "Candice S. Cryderman",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 17,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "horse": "Rise Up and Go",
+      "jockey": "David A. Martin",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "6",
+      "horse": "Olympic Legend",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "horse": "Rise Up and Go",
+      "jockey": "David A. Martin",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "horse": "Rise Up and Go",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "2",
+      "horse": "Sir Argento",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "1",
+      "horse": "Rise Up and Go",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Olympic Legend",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "horse": "Rise Up and Go",
+      "jockey": "Kiaman McGregor",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "4",
+      "horse": "Olympic Legend",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "horse": "Blueberry Budget",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "1",
+      "horse": "Sir Argento",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "3",
+      "horse": "Olympic Legend",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "6",
+      "horse": "Olympic Legend",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "9",
+      "horse": "Sir Argento",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "4",
+      "horse": "Sir Argento",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "8",
+      "horse": "Olympic Legend",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Sir Argento",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "9/5"
+    }
+  ]
+}

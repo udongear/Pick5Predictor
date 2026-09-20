@@ -1,0 +1,35 @@
+{
+  "name": "Black Shimmer",
+  "role": "horse",
+  "age": 2,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$16,000",
+      "distance": "5f",
+      "surface": "Dirt"
+    }
+  ]
+}

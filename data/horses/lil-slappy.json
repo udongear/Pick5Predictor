@@ -1,0 +1,35 @@
+{
+  "name": "Lil Slappy",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$8,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

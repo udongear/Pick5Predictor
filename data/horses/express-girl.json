@@ -1,0 +1,47 @@
+{
+  "name": "Express Girl",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "16000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "16000",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

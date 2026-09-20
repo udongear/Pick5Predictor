@@ -1,0 +1,83 @@
+{
+  "name": "Ole's Surprise",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mark Cloutier",
+      "finish_position": "1",
+      "odds": "3/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mark Cloutier",
+      "finish_position": "2",
+      "odds": "2/1",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "post_position": "8",
+      "jockey": "Allyssa Morales",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$50,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mark Cloutier",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Mark Cloutier",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "24000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

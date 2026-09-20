@@ -1,0 +1,25 @@
+{
+  "name": "Juan Y. Lopez",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Son of Cupid",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "horse": "Convey to Me",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "8/1"
+    }
+  ]
+}

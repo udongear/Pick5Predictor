@@ -1,0 +1,35 @@
+{
+  "name": "Daddys Nina",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

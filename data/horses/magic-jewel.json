@@ -1,0 +1,83 @@
+{
+  "name": "Magic Jewel",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "post_position": "8",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "23000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Allyssa Morales",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "$23,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "24000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

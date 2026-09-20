@@ -1,0 +1,23 @@
+{
+  "name": "Tiz Himself",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Annabelle's Asset",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$23,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Faustino Patino",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "post_position": "8",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Faustino Patino",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

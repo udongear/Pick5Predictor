@@ -1,0 +1,35 @@
+{
+  "name": "Little to No Money",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "24000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

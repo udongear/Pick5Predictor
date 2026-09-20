@@ -1,0 +1,35 @@
+{
+  "name": "My Best Gift",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$10,500",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

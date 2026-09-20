@@ -1,0 +1,17 @@
+{
+  "name": "Roberto Guzman Herrera",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "La Bella Mere",
+      "jockey": "Erick G. Garcia",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

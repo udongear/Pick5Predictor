@@ -1,0 +1,137 @@
+{
+  "name": "Hon Cheung Jerry Kum",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 16,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "2",
+      "horse": "Bert's Prospect",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "horse": "Shadowed Thoughts",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "8",
+      "horse": "La Popis",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "horse": "Thirsty Nic",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "4",
+      "horse": "La Popis",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "horse": "Nan Elizabeth",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "horse": "Bert's Prospect",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "1",
+      "horse": "Shadowed Thoughts",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "horse": "La Popis",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "horse": "Shadowed Thoughts",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "2",
+      "horse": "La Popis",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "horse": "Nan Elizabeth",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "horse": "Bert's Prospect",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Thirsty Nic",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Nan Elizabeth",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "horse": "Bert's Prospect",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "7/2"
+    }
+  ]
+}

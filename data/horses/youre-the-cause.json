@@ -1,0 +1,95 @@
+{
+  "name": "You're the Cause",
+  "role": "horse",
+  "age": 7,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Javier Matias",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "14000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Javier Matias",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "$18,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Javier Matias",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "post_position": "10",
+      "jockey": "Javier Matias",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "5",
+      "odds": "15/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Javier Matias",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "1",
+      "odds": "10/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "9",
+      "post_position": "2",
+      "jockey": "Javier Matias",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$13,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "13000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

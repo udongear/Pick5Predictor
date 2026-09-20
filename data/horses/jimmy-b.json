@@ -1,0 +1,71 @@
+{
+  "name": "Jimmy B",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "1",
+      "odds": "5/1",
+      "purse": "16500",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "25000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$16,500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "18000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Victor M. Trujillo",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "18000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Believe in Her",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-20",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "2/1",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

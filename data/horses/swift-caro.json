@@ -1,0 +1,83 @@
+{
+  "name": "Swift Caro",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "$16,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$16,500",
+      "distance": "6 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "14000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$11,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "post_position": "9",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$9,500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

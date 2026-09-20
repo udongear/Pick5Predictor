@@ -1,0 +1,47 @@
+{
+  "name": "Swift Stephan",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$16,500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "$11,500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

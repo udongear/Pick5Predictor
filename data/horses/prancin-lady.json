@@ -1,0 +1,71 @@
+{
+  "name": "Prancin Lady",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Steve Fisher",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "$16,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$18,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "16000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "12000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Uncle Leon",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "post_position": "8",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Diego Guerrero",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "30000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

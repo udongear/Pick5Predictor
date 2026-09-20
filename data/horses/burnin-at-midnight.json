@@ -1,0 +1,23 @@
+{
+  "name": "Burnin At Midnight",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Mary Tate",
+      "finish_position": "5",
+      "odds": "12/1",
+      "purse": "9000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

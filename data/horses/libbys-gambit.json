@@ -1,0 +1,71 @@
+{
+  "name": "Libby's Gambit",
+  "role": "horse",
+  "age": 6,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "9000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "9000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Bluelocket",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Alan Bozell",
+      "finish_position": "1",
+      "odds": "10/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "11000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$11,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$11,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "11000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Alan Bozell",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

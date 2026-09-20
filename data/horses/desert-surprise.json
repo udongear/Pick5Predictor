@@ -1,0 +1,23 @@
+{
+  "name": "Desert Surprise",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "post_position": "9",
+      "jockey": "Blake Nunnally",
+      "trainer": "Robert W. Leonard",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

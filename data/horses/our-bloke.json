@@ -1,0 +1,83 @@
+{
+  "name": "Our Bloke",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ian Jewell",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Addison Pifer",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "15000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Addison Pifer",
+      "trainer": "Ian Jewell",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "$20,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "5",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

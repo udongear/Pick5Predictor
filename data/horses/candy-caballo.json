@@ -1,0 +1,83 @@
+{
+  "name": "Candy Caballo",
+  "role": "horse",
+  "age": 4,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "2/1",
+      "purse": "$25,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "25000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$25,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "25000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

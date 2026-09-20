@@ -1,0 +1,23 @@
+{
+  "name": "Code of Valor",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

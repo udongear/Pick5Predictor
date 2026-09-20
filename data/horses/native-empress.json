@@ -1,0 +1,47 @@
+{
+  "name": "Native Empress",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "23000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "post_position": "8",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Tim McCanna",
+      "finish_position": "2",
+      "odds": "6/5",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

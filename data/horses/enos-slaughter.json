@@ -1,0 +1,47 @@
+{
+  "name": "Enos Slaughter",
+  "role": "horse",
+  "age": 9,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "post_position": "9",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Vince Gibson",
+      "finish_position": "1",
+      "odds": "2/1",
+      "purse": "9500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Kimberley Johnston",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

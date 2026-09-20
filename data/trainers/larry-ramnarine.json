@@ -1,0 +1,41 @@
+{
+  "name": "Larry Ramnarine",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "horse": "Silent Beauty",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "6",
+      "horse": "Silent Beauty",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "7",
+      "horse": "Silent Beauty",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "2",
+      "horse": "Silent Beauty",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "8/1"
+    }
+  ]
+}

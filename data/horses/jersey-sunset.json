@@ -1,0 +1,59 @@
+{
+  "name": "Jersey Sunset",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "18000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

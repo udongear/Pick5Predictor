@@ -1,0 +1,89 @@
+{
+  "name": "Mary Tate",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 10,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "3",
+      "horse": "Alpine Sermon",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "2",
+      "horse": "Burnin At Midnight",
+      "jockey": "Blake Nunnally",
+      "finish_position": "5",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "horse": "Jimmy's Wild Boy",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "horse": "Disco Danzing",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "1",
+      "horse": "Jimmy's Wild Boy",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "horse": "Disco Danzing",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "horse": "Stop and a Tres",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "5",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "horse": "Bourbon Tiger",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Stop and a Tres",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "1",
+      "horse": "Jimmy's Wild Boy",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

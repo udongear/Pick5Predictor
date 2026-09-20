@@ -1,0 +1,71 @@
+{
+  "name": "Go Prancealot",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "5/1",
+      "purse": "$10,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "4",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "3",
+      "odds": "12/1",
+      "purse": "$11,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$11,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "11000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

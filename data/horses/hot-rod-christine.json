@@ -1,0 +1,23 @@
+{
+  "name": "Hot Rod Christine",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-25",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$11,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

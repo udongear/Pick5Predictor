@@ -1,0 +1,41 @@
+{
+  "name": "Mark A. Jasso",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Miss Royal Hawk",
+      "trainer": "Jose A. Rosales Gomez",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "Iza Diva",
+      "trainer": "Jose A. Rosales Gomez",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Da Bros Cartel",
+      "trainer": "Jose A. Rosales Gomez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Iza Diva",
+      "trainer": "Jose A. Rosales Gomez",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

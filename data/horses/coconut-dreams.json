@@ -1,0 +1,83 @@
+{
+  "name": "Coconut Dreams",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "$9,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "9000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Kimberley Johnston",
+      "finish_position": "5",
+      "odds": "12/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Allyssa Morales",
+      "trainer": "Kimberley Johnston",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "14000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "10",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Kimberley Johnston",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$11,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

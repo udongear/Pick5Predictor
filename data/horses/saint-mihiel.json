@@ -1,0 +1,83 @@
+{
+  "name": "Saint Mihiel",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Allyssa Morales",
+      "trainer": "Debbie Peery",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "14000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Allyssa Morales",
+      "trainer": "Debbie Peery",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Debbie Peery",
+      "finish_position": "1",
+      "odds": "5/1",
+      "purse": "12000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Francisco Rodriguez",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "$12,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "3/1",
+      "purse": "$12,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

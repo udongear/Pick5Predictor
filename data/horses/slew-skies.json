@@ -1,0 +1,83 @@
+{
+  "name": "Slew Skies",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ramiro Meraz Martinez",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "12000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Ramiro Meraz Martinez",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "$9,000",
+      "distance": "6.5 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Ramiro Meraz Martinez",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "9500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Ramiro Meraz Martinez",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$9,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Ramiro Meraz Martinez",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Ramiro Meraz Martinez",
+      "finish_position": "1",
+      "odds": "10/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

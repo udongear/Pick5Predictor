@@ -1,0 +1,59 @@
+{
+  "name": "Mr. Mount Dutton",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-30",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "6",
+      "odds": "9/5",
+      "purse": "8500",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "5/1",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "5",
+      "post_position": "2",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "9000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

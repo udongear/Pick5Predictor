@@ -1,0 +1,17 @@
+{
+  "name": "Roberto Guzman",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Cm Mr Boombastic",
+      "jockey": "Erick G. Garcia",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

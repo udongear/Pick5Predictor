@@ -1,0 +1,57 @@
+{
+  "name": "Addison Pifer",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "horse": "Our Bloke",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "2",
+      "horse": "Mischievous Emma",
+      "trainer": "Fidel Alejandre",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "horse": "Prime Number",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "4",
+      "horse": "Our Bloke",
+      "trainer": "Ian Jewell",
+      "finish_position": "4",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "horse": "Inzaway",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "6",
+      "horse": "Dad's Jubilee",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

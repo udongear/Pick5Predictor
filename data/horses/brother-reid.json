@@ -1,0 +1,35 @@
+{
+  "name": "Brother Reid",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "4/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

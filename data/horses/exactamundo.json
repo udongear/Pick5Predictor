@@ -1,0 +1,83 @@
+{
+  "name": "Exactamundo",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "4",
+      "post_position": "8",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Faustino Patino",
+      "finish_position": "2",
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Faustino Patino",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "16000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "10000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$16,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "8500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

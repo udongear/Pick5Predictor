@@ -1,0 +1,59 @@
+{
+  "name": "Got Your Six",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-10",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "7/2",
+      "purse": "9000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jorge Rosales",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Karlo Lopez",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "7/5",
+      "purse": "8000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

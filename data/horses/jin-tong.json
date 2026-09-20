@@ -1,0 +1,59 @@
+{
+  "name": "Jin Tong",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$25,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "25000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "30000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

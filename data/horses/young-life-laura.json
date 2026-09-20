@@ -1,0 +1,47 @@
+{
+  "name": "Young Life Laura",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Alexis Silva-Martinez",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

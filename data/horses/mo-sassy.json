@@ -1,0 +1,35 @@
+{
+  "name": "Mo Sassy",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Allyssa Morales",
+      "trainer": "James L. Gilmour",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Allyssa Morales",
+      "trainer": "James L. Gilmour",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

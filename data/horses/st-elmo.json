@@ -1,0 +1,35 @@
+{
+  "name": "St. Elmo",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$18,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$18,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    }
+  ]
+}

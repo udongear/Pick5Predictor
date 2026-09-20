@@ -1,0 +1,23 @@
+{
+  "name": "Rtm Ginsburg",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "post_position": "10",
+      "jockey": "Dakota Wood",
+      "trainer": "Mark Hanson",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "$40,000",
+      "distance": "440Y",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Maximum Sparkle",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "$13,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "1",
+      "odds": "9/5",
+      "purse": "$16,500",
+      "distance": "6 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

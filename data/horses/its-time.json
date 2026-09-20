@@ -1,0 +1,23 @@
+{
+  "name": "It's Time",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Diego Guerrero",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "11500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

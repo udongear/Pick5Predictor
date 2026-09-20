@@ -1,0 +1,47 @@
+{
+  "name": "Halo's Valor",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Charles Essex",
+      "finish_position": "4",
+      "odds": "4/1",
+      "purse": "10000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Karlo Lopez",
+      "trainer": "Charles Essex",
+      "finish_position": "4",
+      "odds": "2/1",
+      "purse": "$10,000",
+      "distance": "5 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "6/5",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

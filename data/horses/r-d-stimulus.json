@@ -1,0 +1,95 @@
+{
+  "name": "R D Stimulus",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$8,500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Robert Baze",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "post_position": "5",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Robert Baze",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Robert Baze",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "8500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Robert Baze",
+      "finish_position": "2",
+      "odds": "10/1",
+      "purse": "8500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Robert Baze",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Scotlynn Rae",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "post_position": "8",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Epifanio Garcia",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "horse": "Sunglasses (GB)",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Bss Ghost Pepper",
+      "trainer": "Emilio Guerrero",
+      "finish_position": null,
+      "odds": "6/1"
+    }
+  ]
+}

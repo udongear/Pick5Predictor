@@ -1,0 +1,47 @@
+{
+  "name": "Stretch Run",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-19",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "9",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "post_position": "4",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "20000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

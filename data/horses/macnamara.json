@@ -1,0 +1,47 @@
+{
+  "name": "Macnamara",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "9000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "12000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "8000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

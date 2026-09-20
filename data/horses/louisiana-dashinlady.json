@@ -1,0 +1,23 @@
+{
+  "name": "Louisiana Dashinlady",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Fernando Fernandez",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "4600",
+      "distance": "350Y",
+      "surface": "Dirt"
+    }
+  ]
+}

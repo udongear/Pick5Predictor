@@ -1,0 +1,35 @@
+{
+  "name": "Cross the Country",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "post_position": "10",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

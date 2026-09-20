@@ -1,0 +1,121 @@
+{
+  "name": "Mary E. Pirone",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 14,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "3",
+      "horse": "Royal Halo",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Stephen James",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "horse": "Royal Halo",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "5",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "horse": "Stephen James",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "horse": "Stephen James",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "horse": "Royal Halo",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "1",
+      "horse": "Royal Halo",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "horse": "Stephen James",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "horse": "Stephen James",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "6",
+      "horse": "Royal Halo",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "2",
+      "horse": "Royal Halo",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "5",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "horse": "Stephen James",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "8",
+      "horse": "Royal Halo",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "horse": "Stephen James",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "12/1"
+    }
+  ]
+}

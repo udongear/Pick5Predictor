@@ -1,0 +1,23 @@
+{
+  "name": "Miner League",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Tom Wenzel",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "$23,000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Dragonella",
+  "role": "horse",
+  "age": 2,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "post_position": "8",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Faustino Patino",
+      "finish_position": "5",
+      "odds": "12/1",
+      "purse": "23000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "3",
+      "odds": "20/1",
+      "purse": "$50,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "13000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

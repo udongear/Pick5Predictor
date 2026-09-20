@@ -1,0 +1,47 @@
+{
+  "name": "Omache Girl",
+  "role": "horse",
+  "age": 5,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Preston Boyd",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "24000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Preston Boyd",
+      "finish_position": "5",
+      "odds": "15/1",
+      "purse": "24000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "11000",
+      "distance": "5F",
+      "surface": "Dirt"
+    }
+  ]
+}

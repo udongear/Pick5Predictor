@@ -1,0 +1,71 @@
+{
+  "name": "Reef City",
+  "role": "horse",
+  "age": 6,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$9,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "post_position": "8",
+      "jockey": "Kevin Krigger",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": "1",
+      "odds": "10/1",
+      "purse": "$9,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Maravilla",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

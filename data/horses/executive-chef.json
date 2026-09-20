@@ -1,0 +1,71 @@
+{
+  "name": "Executive Chef",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Kevin Krigger",
+      "trainer": "Blaine D. Wright",
+      "finish_position": "3",
+      "odds": "5/2",
+      "purse": "25000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "post_position": "5",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Michael Puhich",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$50,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "post_position": "5",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Michael Puhich",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$125,000 (91st Longacres Mile)",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

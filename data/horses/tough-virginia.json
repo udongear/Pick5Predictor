@@ -1,0 +1,23 @@
+{
+  "name": "Tough Virginia",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-06-13",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "11000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

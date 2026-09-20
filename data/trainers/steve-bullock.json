@@ -1,0 +1,257 @@
+{
+  "name": "Steve Bullock",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 31,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "8",
+      "horse": "Storm Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "horse": "West Coast Bull",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "horse": "Delayed Not Denied",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "2",
+      "horse": "Calmcoolncollected",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "7",
+      "horse": "Storm Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "1",
+      "horse": "West Coast Bull",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "4",
+      "horse": "Calmcoolncollected",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "horse": "Storm Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "2",
+      "horse": "Calmcoolncollected",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "2",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "horse": "West Coast Bull",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "3",
+      "horse": "Storm Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "3",
+      "horse": "Pure Dynamite",
+      "jockey": "Karlo Lopez",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "4",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "horse": "Jess Mo Money",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "3",
+      "horse": "West Coast Bull",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "6",
+      "horse": "Storm Harbor",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "1",
+      "horse": "Calmcoolncollected",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "7",
+      "horse": "Pure Dynamite",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "4",
+      "horse": "Jess Mo Money",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "2",
+      "horse": "Pure Dynamite",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "7",
+      "horse": "Calmcoolncollected",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "5",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "10",
+      "horse": "Storm Harbor",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "3",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Kevin Krigger",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "horse": "Calmcoolncollected",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "3",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "horse": "Jess Mo Money",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "horse": "Ms Flashy Harbor",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "4/1"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Bad Sneakers",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "$10,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Joe Toye",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$12,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Joe Toye",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "$9,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

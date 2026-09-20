@@ -1,0 +1,35 @@
+{
+  "name": "El Cid",
+  "role": "horse",
+  "age": 2,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-28",
+      "race_number": "3",
+      "post_position": "9",
+      "jockey": "Javier Matias",
+      "trainer": "Serjio F. Garcia",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "23000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Serjio F. Garcia",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "5f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Dynamic Dee Dee",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jaqueline Smith",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

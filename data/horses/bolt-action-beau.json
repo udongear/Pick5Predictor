@@ -1,0 +1,35 @@
+{
+  "name": "Bolt Action Beau",
+  "role": "horse",
+  "age": 2,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "1",
+      "odds": "6/1",
+      "purse": "23000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "post_position": "2",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$50,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

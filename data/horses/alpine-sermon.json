@@ -1,0 +1,23 @@
+{
+  "name": "Alpine Sermon",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Kevin Krigger",
+      "trainer": "Mary Tate",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "9500",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

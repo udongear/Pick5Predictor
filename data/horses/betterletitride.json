@@ -1,0 +1,35 @@
+{
+  "name": "Betterletitride",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Jack McCartney",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$10,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$10,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

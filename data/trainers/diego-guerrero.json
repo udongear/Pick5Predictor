@@ -1,0 +1,41 @@
+{
+  "name": "Diego Guerrero",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "2",
+      "horse": "It's Time",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "One Fabulous Cartel",
+      "jockey": "Jose C. Guerrero",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "One Fabulous Cartel",
+      "jockey": "Jose C. Guerrero",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Uncle Leon",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": "3",
+      "odds": "15/1"
+    }
+  ]
+}

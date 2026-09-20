@@ -1,0 +1,249 @@
+{
+  "name": "Doug McPhee",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 30,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "7",
+      "horse": "Guard Your Spot",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "4",
+      "horse": "He's Not Talking",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "3/5"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "2",
+      "horse": "Somekindaoutlaw",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "7",
+      "horse": "Dynamic Secret",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "horse": "Coastal Journey",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "1",
+      "horse": "Dynamic Secret",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "horse": "Tiz Dynamic",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "7",
+      "horse": "Guard Your Spot",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "4",
+      "horse": "He's Not Talking",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "horse": "Tiz Dynamic",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "horse": "Coastal Journey",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "6",
+      "horse": "Somekindaoutlaw",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "horse": "Tiz Dynamic",
+      "jockey": "Kiaman McGregor",
+      "finish_position": "3",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "6",
+      "horse": "Guard Your Spot",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "1",
+      "horse": "Coastal Journey",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "horse": "He's Not Talking",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "6",
+      "horse": "Coastal Journey",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "horse": "He's Not Talking",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "horse": "Tiz Dynamic",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "4",
+      "horse": "Somekindaoutlaw",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "horse": "He's Not Talking",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "horse": "Guard Your Spot",
+      "jockey": "Allyssa Morales",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "horse": "Whatwerewethinkin",
+      "jockey": "Kevin Krigger",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "horse": "Coastal Journey",
+      "jockey": "Allyssa Morales",
+      "finish_position": "2",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "4",
+      "horse": "Somekindaoutlaw",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "horse": "Guard Your Spot",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "horse": "Tiz Dynamic",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "horse": "Whatwerewethinkin",
+      "jockey": "Kevin Krigger",
+      "finish_position": "4",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "horse": "He's Not Talking",
+      "jockey": "Kevin Krigger",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Coastal Journey",
+      "jockey": "Allyssa Morales",
+      "finish_position": "3",
+      "odds": "7/2"
+    }
+  ]
+}

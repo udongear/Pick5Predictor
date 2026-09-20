@@ -1,0 +1,35 @@
+{
+  "name": "Chelsiesdanziglite",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": "5",
+      "odds": "5/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Kendra S. Lyons",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$9,000",
+      "distance": "6.5 furlongs",
+      "surface": "Dirt"
+    }
+  ]
+}

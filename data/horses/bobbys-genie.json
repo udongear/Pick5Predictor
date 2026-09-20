@@ -1,0 +1,107 @@
+{
+  "name": "Bobby's Genie",
+  "role": "horse",
+  "age": 6,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "7/2",
+      "purse": "14000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "post_position": "9",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$13,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$16,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Vince Gibson",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Vince Gibson",
+      "finish_position": "1",
+      "odds": "2/1",
+      "purse": "16000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "post_position": "8",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$20,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

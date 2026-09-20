@@ -1,0 +1,49 @@
+{
+  "name": "Freddy Ibarra",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Big Tony T",
+      "jockey": "Erick Mayorga De Luna",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "All Gussyed Up",
+      "jockey": "Blake Nunnally",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "Ima Flyin Fool",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Ima Flyin Fool",
+      "jockey": "Eric Arriaga",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "All Gussyed Up",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

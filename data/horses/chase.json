@@ -1,0 +1,71 @@
+{
+  "name": "Chase",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Steve Henson",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "16000",
+      "distance": "5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "7",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Steve Henson",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Steve Henson",
+      "finish_position": "1",
+      "odds": "6/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Steve Henson",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$50,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "post_position": "8",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Steve Henson",
+      "finish_position": "3",
+      "odds": "7/2",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

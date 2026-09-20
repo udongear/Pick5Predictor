@@ -1,0 +1,47 @@
+{
+  "name": "Sierra Silver Heel",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-12",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "$10,000",
+      "distance": "5 furlongs",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "8",
+      "post_position": "10",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "post_position": "9",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Bruce Dillenbeck",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

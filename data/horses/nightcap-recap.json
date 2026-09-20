@@ -1,0 +1,47 @@
+{
+  "name": "Nightcap Recap",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "1",
+      "odds": "9/2",
+      "purse": "$23,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "9",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "24000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "11",
+      "post_position": "7",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

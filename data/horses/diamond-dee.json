@@ -1,0 +1,23 @@
+{
+  "name": "Diamond Dee",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

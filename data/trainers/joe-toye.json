@@ -1,0 +1,721 @@
+{
+  "name": "Joe Toye",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 89,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "3",
+      "horse": "Bad Sneakers",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "1",
+      "horse": "Roll Dem Bones",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "3",
+      "horse": "Yogya",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-10",
+      "race_number": "7",
+      "horse": "I'm Noble",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "3",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "4",
+      "horse": "Cozmic Brownie",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "horse": "Gold Coast Girl",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "6",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "1",
+      "horse": "Yogya",
+      "jockey": "Karlo Lopez",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "3",
+      "horse": "The Black Strat",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "6",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-05-24",
+      "race_number": "4",
+      "horse": "Jin Tong",
+      "jockey": "Karlo Lopez",
+      "finish_position": "5",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "4",
+      "horse": "Prancing Matilda",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "horse": "Bad Sneakers",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "horse": "Roll Dem Bones",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "horse": "Sing a Happy Song",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "3",
+      "horse": "Aventapp",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "horse": "Chances Taken",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "8",
+      "horse": "Where You Gonna Go",
+      "jockey": "Pablo E. Castillo",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "9",
+      "horse": "Valley Echo",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "2",
+      "horse": "Cozmic Brownie",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "4",
+      "horse": "The Black Strat",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "5",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "horse": "Pure Cane Sugar",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "6",
+      "horse": "Yogya",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "horse": "Jin Tong",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "horse": "Roll Dem Bones",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "horse": "I'm Telling Mom",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "6",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "4",
+      "horse": "Aventapp",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "horse": "Bakburner",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "2",
+      "horse": "Kyalam",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "4",
+      "horse": "Where You Gonna Go",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "3",
+      "horse": "Gold Coast Girl",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "horse": "Honey Red",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "horse": "I'm Noble",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "4",
+      "horse": "The Black Strat",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "5",
+      "horse": "Jin Tong",
+      "jockey": "Karlo Lopez",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "6",
+      "horse": "Sing a Happy Song",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "horse": "Bakburner",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "horse": "Honey Red",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "2",
+      "horse": "Wood Ceiling",
+      "jockey": "Karlo Lopez",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "8",
+      "horse": "Chances Taken",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "1",
+      "horse": "Kyalam",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "4",
+      "horse": "Roll Dem Bones",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "horse": "Sing a Happy Song",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "10",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "5",
+      "horse": "Baie Longue",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "7",
+      "horse": "I'm Telling Mom",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "3",
+      "horse": "Bad Sneakers",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "4",
+      "horse": "Honey Red",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "horse": "Schoolofhardknocks",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "11",
+      "horse": "Tiger Lady",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Kyalam",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "2",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "horse": "Bakburner",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "6",
+      "horse": "I'm Noble",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "7",
+      "horse": "Gypsy Lynn",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "6",
+      "horse": "Baie Longue",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "2",
+      "horse": "Chances Taken",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "horse": "Inclusion Matters",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "5",
+      "horse": "Schoolofhardknocks",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "8",
+      "horse": "Kyalam",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "6/5"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "horse": "Ginger in Charge",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "8/5"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "horse": "Bakburner",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "horse": "Go Down Town",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "horse": "Cozmic Brownie",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "3",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "I'm Noble",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "1",
+      "horse": "I'm Telling Mom",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "horse": "Tiger Lady",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "4",
+      "horse": "Conrad Meadows",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "4",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "9",
+      "horse": "Roll Dem Bones",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "4",
+      "horse": "Gypsy Lynn",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Kyalam",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "8",
+      "horse": "Baie Longue",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "2",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "8",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "horse": "Tiger Lady",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "2",
+      "horse": "Go Down Town",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "4",
+      "horse": "Bakburner",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "3",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Schoolofhardknocks",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "5",
+      "horse": "Inclusion Matters",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "1",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "horse": "Jin Tong",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "2",
+      "horse": "Kyalam",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "7/5"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "horse": "Upright",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "horse": "I'm Noble",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "1",
+      "horse": "Conrad Meadows",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "horse": "Number Thirtyfour",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "1",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "4",
+      "horse": "Bakburner",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "1",
+      "odds": "2/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "5",
+      "horse": "Gypsy Lynn",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "horse": "Five Twenty Sunset",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "horse": "Dekudylan",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

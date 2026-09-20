@@ -1,0 +1,95 @@
+{
+  "name": "Cape Blossom",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "David B. Martinez",
+      "finish_position": "5",
+      "odds": "12/1",
+      "purse": "$16,500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "9/2",
+      "purse": "13000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "13000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "David B. Martinez",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$11,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

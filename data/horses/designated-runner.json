@@ -1,0 +1,83 @@
+{
+  "name": "Designated Runner",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "4",
+      "post_position": "9",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$23,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "10000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-25",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "1",
+      "odds": "20/1",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "12",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$13,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

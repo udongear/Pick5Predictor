@@ -1,0 +1,23 @@
+{
+  "name": "Now Then",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-30",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "30000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

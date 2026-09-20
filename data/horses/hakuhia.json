@@ -1,0 +1,83 @@
+{
+  "name": "Hakuhia",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve Fisher",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$11,500",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "12000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "12000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "$12,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "8",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$12,000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Steve C. Fisher",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

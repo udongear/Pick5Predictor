@@ -1,0 +1,59 @@
+{
+  "name": "Rhodium Runner",
+  "role": "horse",
+  "age": 5,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-05",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "18000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Blake Nunnally",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "13000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "16000",
+      "distance": "5.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

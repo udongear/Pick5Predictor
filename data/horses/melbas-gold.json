@@ -1,0 +1,47 @@
+{
+  "name": "Melba's Gold",
+  "role": "horse",
+  "age": 2,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-18",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "3",
+      "odds": "3/1",
+      "purse": "16000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "$50,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Kay Penney Cooper",
+      "finish_position": "1",
+      "odds": "5/2",
+      "purse": "13000",
+      "distance": "5 f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Twirling Derby",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Karlo Lopez",
+      "trainer": "Jose Puentes",
+      "finish_position": "1",
+      "odds": "2/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "10000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jose Puentes",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "12000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jose Puentes",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

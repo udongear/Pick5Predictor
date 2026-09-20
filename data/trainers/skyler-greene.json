@@ -1,0 +1,17 @@
+{
+  "name": "Skyler Greene",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Bds Dally an Eagle",
+      "jockey": "Victor Felipe Dominguez",
+      "finish_position": null,
+      "odds": "20/1"
+    }
+  ]
+}

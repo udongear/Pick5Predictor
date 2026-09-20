@@ -1,0 +1,95 @@
+{
+  "name": "Go Lent Go",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": "4",
+      "odds": "6/1",
+      "purse": "9000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Scott Tubbs",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$11,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "11000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "11500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "1",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

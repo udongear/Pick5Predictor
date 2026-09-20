@@ -1,0 +1,35 @@
+{
+  "name": "Cupid Express",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-19",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Javier Matias",
+      "trainer": "Faustino Patino",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$16,000",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "post_position": "7",
+      "jockey": "Javier Matias",
+      "trainer": "Faustino Patino",
+      "finish_position": "4",
+      "odds": "20/1",
+      "purse": "16000",
+      "distance": "5f",
+      "surface": "Dirt"
+    }
+  ]
+}

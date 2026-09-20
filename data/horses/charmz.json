@@ -1,0 +1,35 @@
+{
+  "name": "Charmz",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Jack McCartney",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "14000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "post_position": "8",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "$30,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

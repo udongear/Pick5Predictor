@@ -1,0 +1,59 @@
+{
+  "name": "Autism Inspiration",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "6",
+      "post_position": "7",
+      "jockey": "Karlo Lopez",
+      "trainer": "Vince Gibson",
+      "finish_position": "5",
+      "odds": "8/1",
+      "purse": "18000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$13,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "12000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Vince Gibson",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

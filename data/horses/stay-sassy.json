@@ -1,0 +1,71 @@
+{
+  "name": "Stay Sassy",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": "3",
+      "odds": "5/1",
+      "purse": "$26,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "10/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$50,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

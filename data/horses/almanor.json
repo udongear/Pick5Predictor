@@ -1,0 +1,23 @@
+{
+  "name": "Almanor",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Charles Essex",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$23,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

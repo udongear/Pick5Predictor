@@ -1,0 +1,59 @@
+{
+  "name": "Let's Go Champ",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-12",
+      "race_number": "5",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "18000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "14000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Ian Jewell",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "11500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Ian Jewell",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "9500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Waitingonkaren",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$23,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "post_position": "3",
+      "jockey": "Blake Nunnally",
+      "trainer": "Debbie Van Horne",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "3",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Debbie Van Horne",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "$10,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

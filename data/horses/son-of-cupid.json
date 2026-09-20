@@ -1,0 +1,23 @@
+{
+  "name": "Son of Cupid",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "post_position": "8",
+      "jockey": "Juan Y. Lopez",
+      "trainer": "Jack McCartney",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "11000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

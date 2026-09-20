@@ -1,0 +1,71 @@
+{
+  "name": "Bob's Vai",
+  "role": "horse",
+  "age": 6,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "$12,000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "12000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "post_position": "8",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "8500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "8/1",
+      "purse": "9000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "9",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$20,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

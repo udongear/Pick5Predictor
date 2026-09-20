@@ -1,0 +1,83 @@
+{
+  "name": "Haka",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Howard Belvoir",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-21",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Howard Belvoir",
+      "finish_position": "3",
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Howard Belvoir",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Howard Belvoir",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$16,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Howard Belvoir",
+      "finish_position": "4",
+      "odds": "5/2",
+      "purse": "13000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Howard Belvoir",
+      "finish_position": "2",
+      "odds": "8/1",
+      "purse": "13000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

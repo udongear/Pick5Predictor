@@ -1,0 +1,35 @@
+{
+  "name": "Its Thievery",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Sergio S. Perez",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Hoping She Will",
+  "role": "horse",
+  "age": 4,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "7",
+      "post_position": "1",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "$13,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "Blaine D. Wright",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "9000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

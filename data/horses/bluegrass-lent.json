@@ -1,0 +1,95 @@
+{
+  "name": "Bluegrass Lent",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-16",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": "4",
+      "odds": "9/2",
+      "purse": "16500",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "4",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "14000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "14000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "3",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "14000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "7",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Patty Leaney",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "18000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

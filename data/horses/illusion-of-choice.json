@@ -1,0 +1,59 @@
+{
+  "name": "Illusion of Choice",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-05",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Marshall Allen",
+      "finish_position": "5",
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "post_position": "10",
+      "jockey": "Javier Matias",
+      "trainer": "Marshall Allen",
+      "finish_position": "2",
+      "odds": "15/1",
+      "purse": "23000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "post_position": "2",
+      "jockey": "Javier Matias",
+      "trainer": "Marshall Allen",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Marshall Allen",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Boss Girl",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-31",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "8500",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "1",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "$8,500",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

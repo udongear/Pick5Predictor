@@ -1,0 +1,25 @@
+{
+  "name": "Michael Bullene",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "3",
+      "horse": "Gypsy Gun",
+      "jockey": "Carlos Montalvo",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "horse": "Gypsy Gun",
+      "jockey": "Carlos Montalvo",
+      "finish_position": null,
+      "odds": "10/1"
+    }
+  ]
+}

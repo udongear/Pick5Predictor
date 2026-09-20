@@ -1,0 +1,23 @@
+{
+  "name": "Tricky Highway",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Pablo E. Castillo",
+      "trainer": "Frank Lucarelli",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "$10,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

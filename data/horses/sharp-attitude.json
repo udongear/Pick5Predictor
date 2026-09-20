@@ -1,0 +1,47 @@
+{
+  "name": "Sharp Attitude",
+  "role": "horse",
+  "age": 5,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-05-17",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "2/1",
+      "purse": "14000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Charles Essex",
+      "finish_position": "2",
+      "odds": "7/5",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Blake Nunnally",
+      "trainer": "Howard F. Gibson",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "$13,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

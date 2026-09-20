@@ -1,0 +1,35 @@
+{
+  "name": "Come On Amp",
+  "role": "horse",
+  "age": 6,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-08-22",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Jake Samuels",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "13000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": "1",
+      "odds": "20/1",
+      "purse": "$13,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Stop and a Tres",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-06-19",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "20/1",
+      "purse": "9500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "post_position": "7",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Mary Tate",
+      "finish_position": "5",
+      "odds": "20/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "10",
+      "post_position": "1",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Mary Tate",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "9500",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Gypsy Gun",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Michael Bullene",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$10,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Carlos Montalvo",
+      "trainer": "Michael Bullene",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "$12,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

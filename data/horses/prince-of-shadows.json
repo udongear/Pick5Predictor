@@ -1,0 +1,23 @@
+{
+  "name": "Prince of Shadows",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-09",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "16000",
+      "distance": "5f",
+      "surface": "Dirt"
+    }
+  ]
+}

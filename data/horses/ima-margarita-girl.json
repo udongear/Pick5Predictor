@@ -1,0 +1,35 @@
+{
+  "name": "Ima Margarita Girl",
+  "role": "horse",
+  "age": 3,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Melissa Ledford",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "50000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "post_position": "2",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Melissa Ledford",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "24000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

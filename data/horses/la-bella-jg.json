@@ -1,0 +1,23 @@
+{
+  "name": "La Bella Jg",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "post_position": "7",
+      "jockey": "Kevin E. Orozco",
+      "trainer": "Jose Guadalupe Gomez-Canchola",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "4600",
+      "distance": "350Y",
+      "surface": "Dirt"
+    }
+  ]
+}

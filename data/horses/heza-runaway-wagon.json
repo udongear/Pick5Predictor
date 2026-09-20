@@ -1,0 +1,23 @@
+{
+  "name": "Heza Runaway Wagon",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "post_position": "8",
+      "jockey": "Cristofer Ochoa",
+      "trainer": "Hector Magallanes",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "4600",
+      "distance": "350Y",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Rise Up and Go",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 8,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "David A. Martin",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "4",
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "David A. Martin",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "4",
+      "odds": "10/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "1",
+      "post_position": "7",
+      "jockey": "Karlo Lopez",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "2",
+      "odds": "5/1",
+      "purse": "$10,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "2",
+      "post_position": "6",
+      "jockey": "Kiaman McGregor",
+      "trainer": "Candice S. Cryderman",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "$8,500",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "post_position": "2",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "11000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-09",
+      "race_number": "11",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": null,
+      "odds": "9/5",
+      "purse": "8500",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "8",
+      "post_position": "10",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Rigoberto Velasquez",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "$8,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

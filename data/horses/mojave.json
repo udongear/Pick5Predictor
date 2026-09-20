@@ -1,0 +1,59 @@
+{
+  "name": "Mojave",
+  "role": "horse",
+  "age": 3,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-25",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$15,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "8",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$9,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "15000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Blake Nunnally",
+      "trainer": "Jennifer Nunnally",
+      "finish_position": "4",
+      "odds": "7/2",
+      "purse": "8500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

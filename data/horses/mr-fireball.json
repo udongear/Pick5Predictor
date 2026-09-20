@@ -1,0 +1,59 @@
+{
+  "name": "Mr. Fireball",
+  "role": "horse",
+  "age": 10,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rosie Simkins",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "8500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-31",
+      "race_number": "5",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rosie Simkins",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "9000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "3",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$9,500",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

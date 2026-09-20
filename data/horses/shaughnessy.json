@@ -1,0 +1,47 @@
+{
+  "name": "Shaughnessy",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-25",
+      "race_number": "5",
+      "post_position": "4",
+      "jockey": "Allyssa Morales",
+      "trainer": "Robert Gilker",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Robert Gilker",
+      "finish_position": null,
+      "odds": "5/2",
+      "purse": "$23,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Robert Gilker",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$23,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    }
+  ]
+}

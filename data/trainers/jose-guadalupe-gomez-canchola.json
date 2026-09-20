@@ -1,0 +1,41 @@
+{
+  "name": "Jose Guadalupe Gomez-Canchola",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "La Fenix Jg",
+      "jockey": "Ramiro Jurado Jimenez",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "10",
+      "horse": "La Bella Jg",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "La Chata Jg",
+      "jockey": "Ramiro Jurado Jimenez",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "La Bestia Jg",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

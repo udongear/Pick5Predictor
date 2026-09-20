@@ -1,0 +1,83 @@
+{
+  "name": "He's Not Talking",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-05-23",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": "2",
+      "odds": "3/5",
+      "purse": "24000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "4",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Doug McPhee",
+      "finish_position": "1",
+      "odds": "8/5",
+      "purse": "$24,000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-19",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Doug McPhee",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$50,000",
+      "distance": "6.5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": null,
+      "odds": "5/1",
+      "purse": "25000",
+      "distance": "1m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "9",
+      "post_position": "7",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": "4",
+      "odds": "12/1",
+      "purse": "$125,000 (91st Longacres Mile)",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "9",
+      "post_position": "3",
+      "jockey": "Kevin Krigger",
+      "trainer": "Doug McPhee",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "$50,000",
+      "distance": "1 1/16M",
+      "surface": "Dirt"
+    }
+  ]
+}

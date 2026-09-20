@@ -1,0 +1,47 @@
+{
+  "name": "A Skip in the Park",
+  "role": "horse",
+  "age": 3,
+  "sex": "horse",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-06-05",
+      "race_number": "5",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "9/2",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": "3",
+      "odds": "4/1",
+      "purse": "$18,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Tom Wenzel",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "$13,000",
+      "distance": "6f",
+      "surface": "Dirt"
+    }
+  ]
+}

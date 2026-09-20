@@ -1,0 +1,17 @@
+{
+  "name": "John R. Harris",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "9",
+      "horse": "Dc Chengs Lady Rose",
+      "jockey": "Jose Elias Rodriguez",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

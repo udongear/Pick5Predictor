@@ -1,0 +1,35 @@
+{
+  "name": "Il Vincenzo",
+  "role": "horse",
+  "age": 3,
+  "sex": "colt",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "post_position": "12",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Melissa Ledford",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "23000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "post_position": "4",
+      "jockey": "Isaias D. Enriquez",
+      "trainer": "Melissa Ledford",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$23,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

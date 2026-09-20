@@ -1,0 +1,17 @@
+{
+  "name": "Mauricio Avila",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-09",
+      "race_number": "2",
+      "horse": "Hot Betty",
+      "trainer": "Elodio Madrigal",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

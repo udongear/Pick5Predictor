@@ -1,0 +1,95 @@
+{
+  "name": "Bert's Prospect",
+  "role": "horse",
+  "age": 6,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 7,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "6",
+      "post_position": "1",
+      "jockey": "Kevin Krigger",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": "1",
+      "odds": "4/1",
+      "purse": "9500",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$18,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Karlo Lopez",
+      "trainer": "Hon Cheung Jerry Kum",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "9500",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-12",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "1",
+      "odds": "3/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "1",
+      "post_position": "5",
+      "jockey": "Kevin Krigger",
+      "trainer": "Jorge Rosales",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Jorge Rosales",
+      "finish_position": "2",
+      "odds": "6/1",
+      "purse": "$12,000",
+      "distance": "1M 70Y",
+      "surface": "Dirt"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Gig Street Victory",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 2,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "2",
+      "post_position": "1",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Tim McCanna",
+      "finish_position": "3",
+      "odds": "10/1",
+      "purse": "$16,000",
+      "distance": "5f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "3",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Tim McCanna",
+      "finish_position": null,
+      "odds": "3/1",
+      "purse": "10000",
+      "distance": "6F",
+      "surface": "Dirt"
+    }
+  ]
+}

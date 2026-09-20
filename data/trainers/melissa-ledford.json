@@ -1,0 +1,113 @@
+{
+  "name": "Melissa Ledford",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 13,
+  "appearances": [
+    {
+      "date": "2026-06-21",
+      "race_number": "7",
+      "horse": "Ima Margarita Girl",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "3",
+      "horse": "Obsessed With You",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "1",
+      "horse": "Obsessed With You",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "4",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "5",
+      "horse": "Il Vincenzo",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-26",
+      "race_number": "6",
+      "horse": "Speed It Up",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "4",
+      "horse": "She's a Lethal One",
+      "jockey": "Kevin Krigger",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-01",
+      "race_number": "4",
+      "horse": "Spicy Coronarita",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "3",
+      "horse": "Speed It Up",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "3",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "6",
+      "horse": "Il Vincenzo",
+      "jockey": "Isaias D. Enriquez",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "4",
+      "horse": "Obsessed With You",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "2",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Speed It Up",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "1",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "3",
+      "horse": "Obsessed With You",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "1",
+      "odds": "5/2"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "9",
+      "horse": "Ima Margarita Girl",
+      "jockey": "Isaias D. Enriquez",
+      "finish_position": null,
+      "odds": "5/1"
+    }
+  ]
+}

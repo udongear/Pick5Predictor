@@ -1,0 +1,83 @@
+{
+  "name": "Petite Ange",
+  "role": "horse",
+  "age": 5,
+  "sex": "mare",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 6,
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "race_number": "3",
+      "post_position": "4",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "5",
+      "odds": "6/1",
+      "purse": "16000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-14",
+      "race_number": "3",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "$12,000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "4",
+      "post_position": "5",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "9/2",
+      "purse": "12000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "4",
+      "post_position": "2",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": null,
+      "odds": "4/1",
+      "purse": "$12,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "post_position": "3",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "1",
+      "odds": "10/1",
+      "purse": "9000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "5",
+      "post_position": "1",
+      "jockey": "Alex M. Cruz",
+      "trainer": "Jaymie Pearman Cruz",
+      "finish_position": "3",
+      "odds": "6/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

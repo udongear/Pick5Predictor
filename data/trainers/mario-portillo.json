@@ -1,0 +1,41 @@
+{
+  "name": "Mario Portillo",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-07-26",
+      "race_number": "11",
+      "horse": "Survivor T",
+      "jockey": "David A. Martin",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Lee Five T",
+      "jockey": "Erick Mayorga De Luna",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "horse": "Bee a Freight Train",
+      "jockey": "Jose C. Guerrero",
+      "finish_position": "1",
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "11",
+      "horse": "Survivor T",
+      "jockey": "David A. Martin",
+      "finish_position": "3",
+      "odds": "12/1"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Acclaimed Preacher",
+  "role": "horse",
+  "age": 3,
+  "sex": "filly",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-06-12",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": null,
+      "odds": "7/2",
+      "purse": "$14,000",
+      "distance": "1 mile",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "3",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": null,
+      "odds": "8/5",
+      "purse": "$12,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": "4",
+      "odds": "3/1",
+      "purse": "12000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": "2",
+      "odds": "3/1",
+      "purse": "$9,000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Marcelino Trujillo",
+      "finish_position": "2",
+      "odds": "2/1",
+      "purse": "9000",
+      "distance": "1M",
+      "surface": "Dirt"
+    }
+  ]
+}

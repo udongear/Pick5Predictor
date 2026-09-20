@@ -1,0 +1,33 @@
+{
+  "name": "Connie P. Doll",
+  "role": "jockey",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-03",
+      "race_number": "5",
+      "horse": "Mischievous Emma",
+      "trainer": "Fidel Alejandre",
+      "finish_position": "3",
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-07-03",
+      "race_number": "8",
+      "horse": "Gracie K",
+      "trainer": "Rosie Simkins",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "8",
+      "horse": "Mischievous Emma",
+      "trainer": "Fidel Alejandre",
+      "finish_position": null,
+      "odds": "15/1"
+    }
+  ]
+}

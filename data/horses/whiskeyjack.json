@@ -1,0 +1,59 @@
+{
+  "name": "Whiskeyjack",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-16",
+      "race_number": "6",
+      "post_position": "3",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "8/1",
+      "purse": "25000",
+      "distance": "5.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "7",
+      "post_position": "5",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": "2",
+      "odds": "12/1",
+      "purse": "$25,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Karlo Lopez",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "25000",
+      "distance": "6.5F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "post_position": "7",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Ryland M. Harwood",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "23000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

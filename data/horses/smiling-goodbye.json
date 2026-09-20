@@ -1,0 +1,71 @@
+{
+  "name": "Smiling Goodbye",
+  "role": "horse",
+  "age": 7,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-07-03",
+      "race_number": "7",
+      "post_position": "6",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$23,000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Debbie Peery",
+      "finish_position": "2",
+      "odds": "4/1",
+      "purse": "16000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Adrian Castellanos",
+      "trainer": "Debbie Peery",
+      "finish_position": "2",
+      "odds": "9/2",
+      "purse": "$18,000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "5",
+      "post_position": "6",
+      "jockey": "Jake Samuels",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "$14,000",
+      "distance": "1 1/8 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-30",
+      "race_number": "10",
+      "post_position": "4",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Debbie Peery",
+      "finish_position": null,
+      "odds": "6/1",
+      "purse": "18000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    }
+  ]
+}

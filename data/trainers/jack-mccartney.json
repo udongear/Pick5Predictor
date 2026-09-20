@@ -1,0 +1,121 @@
+{
+  "name": "Jack McCartney",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 14,
+  "appearances": [
+    {
+      "date": "2026-07-19",
+      "race_number": "8",
+      "horse": "Coal Front Kid",
+      "jockey": "Kiaman McGregor",
+      "finish_position": "2",
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "2",
+      "horse": "Betterletitride",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Our Rembrandt",
+      "jockey": "Isaias D. Enriquez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-08-16",
+      "race_number": "7",
+      "horse": "Coal Front Kid",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "9/5"
+    },
+    {
+      "date": "2026-08-22",
+      "race_number": "7",
+      "horse": "Charmz",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": "4",
+      "odds": "9/2"
+    },
+    {
+      "date": "2026-08-23",
+      "race_number": "7",
+      "horse": "Son of Cupid",
+      "jockey": "Juan Y. Lopez",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "1",
+      "horse": "Betterletitride",
+      "jockey": "Frank T. Alvarado",
+      "finish_position": null,
+      "odds": "4/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "2",
+      "horse": "Riding By",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "horse": "Midnight Fury",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": "3",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "6",
+      "horse": "Pop d'Oro",
+      "jockey": "Blake Nunnally",
+      "finish_position": "1",
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-09-06",
+      "race_number": "10",
+      "horse": "Our Rembrandt",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "5",
+      "horse": "Solo Gano",
+      "jockey": "Blake Nunnally",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "6",
+      "horse": "Charmz",
+      "jockey": "Lenny A. Seecharan",
+      "finish_position": null,
+      "odds": "20/1"
+    },
+    {
+      "date": "2026-09-07",
+      "race_number": "7",
+      "horse": "Mr Love Muffin",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "5/1"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Pick a Lane Frank",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 3,
+  "appearances": [
+    {
+      "date": "2026-07-11",
+      "race_number": "3",
+      "post_position": "3",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "4",
+      "post_position": "6",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "5",
+      "odds": "15/1",
+      "purse": "8500",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "10",
+      "post_position": "2",
+      "jockey": "Talliyah Timentwa",
+      "trainer": "Doug A. Carlson",
+      "finish_position": "3",
+      "odds": "20/1",
+      "purse": "$9,000",
+      "distance": "6 f",
+      "surface": "Dirt"
+    }
+  ]
+}

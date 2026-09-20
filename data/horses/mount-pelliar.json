@@ -1,0 +1,59 @@
+{
+  "name": "Mount Pelliar",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 4,
+  "appearances": [
+    {
+      "date": "2026-05-24",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": "4",
+      "odds": "15/1",
+      "purse": "$10,000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "8",
+      "post_position": "1",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "12/1",
+      "purse": "10000",
+      "distance": "1M",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "8",
+      "post_position": "4",
+      "jockey": "Frank T. Alvarado",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": "5",
+      "odds": "20/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "post_position": "4",
+      "jockey": "Jose Elias Rodriguez",
+      "trainer": "Gary E. O. Greiner",
+      "finish_position": null,
+      "odds": "10/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

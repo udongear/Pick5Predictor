@@ -1,0 +1,23 @@
+{
+  "name": "Mysterious Cartel",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-08-15",
+      "race_number": "10",
+      "post_position": "4",
+      "jockey": "Cesar T. Moreno",
+      "trainer": "Jose A. Rosales Gomez",
+      "finish_position": "2",
+      "odds": "5/2",
+      "purse": "$40,000",
+      "distance": "440Y",
+      "surface": "Dirt"
+    }
+  ]
+}

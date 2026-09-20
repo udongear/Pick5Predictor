@@ -1,0 +1,23 @@
+{
+  "name": "Midnight Fury",
+  "role": "horse",
+  "age": null,
+  "sex": null,
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 1,
+  "appearances": [
+    {
+      "date": "2026-09-05",
+      "race_number": "1",
+      "post_position": "3",
+      "jockey": "Lenny A. Seecharan",
+      "trainer": "Jack McCartney",
+      "finish_position": "3",
+      "odds": "8/1",
+      "purse": "10000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

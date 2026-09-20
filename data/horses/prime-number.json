@@ -1,0 +1,71 @@
+{
+  "name": "Prime Number",
+  "role": "horse",
+  "age": 4,
+  "sex": "gelding",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 5,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "post_position": "5",
+      "jockey": "Karlo Lopez",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "$9,000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "2",
+      "post_position": "2",
+      "jockey": "Silvio Ruiz Amador",
+      "trainer": "Shelly Crowe",
+      "finish_position": "6",
+      "odds": "8/1",
+      "purse": "9000",
+      "distance": "5 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "6",
+      "post_position": "6",
+      "jockey": "Allyssa Morales",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "11000",
+      "distance": "6 1/2F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "8",
+      "post_position": "6",
+      "jockey": "Addison Pifer",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "15/1",
+      "purse": "8000",
+      "distance": "6F",
+      "surface": "Dirt"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "2",
+      "post_position": "4",
+      "jockey": "Alex V. Anaya",
+      "trainer": "Shelly Crowe",
+      "finish_position": null,
+      "odds": "20/1",
+      "purse": "9000",
+      "distance": "1 m",
+      "surface": "Dirt"
+    }
+  ]
+}

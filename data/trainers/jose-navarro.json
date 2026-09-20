@@ -1,0 +1,257 @@
+{
+  "name": "Jose Navarro",
+  "role": "trainer",
+  "track": "Emerald Downs (EMD)",
+  "season": 2026,
+  "total_appearances": 31,
+  "appearances": [
+    {
+      "date": "2026-05-09",
+      "race_number": "6",
+      "horse": "Bumping River",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "1",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-17",
+      "race_number": "1",
+      "horse": "Conrad Meadows",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "2",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-23",
+      "race_number": "2",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Alex M. Cruz",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-05-25",
+      "race_number": "8",
+      "horse": "Bumping River",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-05-30",
+      "race_number": "6",
+      "horse": "Company Girl",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "3",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-05-31",
+      "race_number": "5",
+      "horse": "Dewey Lake",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-06-06",
+      "race_number": "1",
+      "horse": "Conrad Meadows",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "1",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-07",
+      "race_number": "4",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-12",
+      "race_number": "4",
+      "horse": "Dewey Lake",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-06-13",
+      "race_number": "5",
+      "horse": "Company Girl",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "2",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "2",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Kevin E. Orozco",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-19",
+      "race_number": "3",
+      "horse": "Bumping River",
+      "jockey": "Adrian Castellanos",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-20",
+      "race_number": "4",
+      "horse": "Conrad Meadows",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": null,
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-06-26",
+      "race_number": "5",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-06-27",
+      "race_number": "6",
+      "horse": "Company Girl",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "2",
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-06-28",
+      "race_number": "5",
+      "horse": "Conrad Meadows",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "4",
+      "odds": "7/2"
+    },
+    {
+      "date": "2026-07-05",
+      "race_number": "7",
+      "horse": "Bumping River",
+      "jockey": "Francisco Diaz-Lopez",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-10",
+      "race_number": "7",
+      "horse": "Dewey Lake",
+      "jockey": "Alex V. Anaya",
+      "finish_position": null,
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-07-11",
+      "race_number": "6",
+      "horse": "My Vino",
+      "jockey": "Blake Nunnally",
+      "finish_position": "3",
+      "odds": "6/1"
+    },
+    {
+      "date": "2026-07-17",
+      "race_number": "6",
+      "horse": "Conrad Meadows",
+      "jockey": "Adrian Castellanos",
+      "finish_position": null,
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-07-18",
+      "race_number": "7",
+      "horse": "My Vino",
+      "jockey": "Talliyah Timentwa",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "1",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Blake Nunnally",
+      "finish_position": "5",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-07-24",
+      "race_number": "5",
+      "horse": "Bumping River",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "6",
+      "horse": "Dewey Lake",
+      "jockey": "Allyssa Morales",
+      "finish_position": null,
+      "odds": "15/1"
+    },
+    {
+      "date": "2026-08-02",
+      "race_number": "8",
+      "horse": "My Vino",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-08",
+      "race_number": "3",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "4",
+      "odds": "10/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "1",
+      "horse": "Bumping River",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": "2",
+      "odds": "5/1"
+    },
+    {
+      "date": "2026-08-15",
+      "race_number": "7",
+      "horse": "My Vino",
+      "jockey": "Alex M. Cruz",
+      "finish_position": null,
+      "odds": "12/1"
+    },
+    {
+      "date": "2026-08-29",
+      "race_number": "7",
+      "horse": "Bumping River",
+      "jockey": "Silvio Ruiz Amador",
+      "finish_position": null,
+      "odds": "3/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "2",
+      "horse": "Hacksaw Mountain",
+      "jockey": "Alex V. Anaya",
+      "finish_position": "4",
+      "odds": "8/1"
+    },
+    {
+      "date": "2026-09-05",
+      "race_number": "4",
+      "horse": "My Vino",
+      "jockey": "Blake Nunnally",
+      "finish_position": "4",
+      "odds": "12/1"
+    }
+  ]
+}
