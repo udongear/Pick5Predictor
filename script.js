@@ -8,19 +8,20 @@
   const RESULT_COUNT = 10;
 
   const FIELDS = [
-    { key:'age',     label:'Age',    group:null,        placeholder:'yrs' },
     { key:'hRaces',  label:'Races',  group:'HORSE',   placeholder:'#' },
     { key:'hWins',   label:'Wins',   group:'HORSE',   placeholder:'#' },
     { key:'hPlace2', label:'2nd',    group:'HORSE',   placeholder:'#' },
     { key:'hPlace3', label:'3rd',    group:'HORSE',   placeholder:'#' },
-    { key:'jRaces',  label:'Races',  group:'JOCKEY',  placeholder:'#' },
-    { key:'jWins',   label:'Wins',   group:'JOCKEY',  placeholder:'#' },
-    { key:'jPlace2', label:'2nd',    group:'JOCKEY',  placeholder:'#' },
-    { key:'jPlace3', label:'3rd',    group:'JOCKEY',  placeholder:'#' },
+    { key:'tName',   label:'Trainer',group:'TRAINER', placeholder:'Trainer name', type:'combobox' },
     { key:'tRaces',  label:'Races',  group:'TRAINER', placeholder:'#' },
     { key:'tWins',   label:'Wins',   group:'TRAINER', placeholder:'#' },
     { key:'tPlace2', label:'2nd',    group:'TRAINER', placeholder:'#' },
     { key:'tPlace3', label:'3rd',    group:'TRAINER', placeholder:'#' },
+    { key:'jName',   label:'Jockey', group:'JOCKEY',  placeholder:'Jockey name', type:'combobox' },
+    { key:'jRaces',  label:'Races',  group:'JOCKEY',  placeholder:'#' },
+    { key:'jWins',   label:'Wins',   group:'JOCKEY',  placeholder:'#' },
+    { key:'jPlace2', label:'2nd',    group:'JOCKEY',  placeholder:'#' },
+    { key:'jPlace3', label:'3rd',    group:'JOCKEY',  placeholder:'#' },
   ];
 
   // Races/Wins field keys behind each group's live win-rate readout.
@@ -32,6 +33,120 @@
 
   const container = document.getElementById('racesContainer');
   let horseIdCounter = 0;
+
+  // ---------- Horse / Trainer / Jockey database (searchable dropdowns) ----------
+  // Loaded from the local data/ database (see data/README.md). Each entry is
+  // {name, file, races, wins, place2, place3, age?, sex?}. Fetched once,
+  // asynchronously, over relative paths — only works when the page is served
+  // over http(s) (e.g. GitHub Pages or a local dev server), not opened via
+  // file://. If it fails to load, the name fields just behave as plain free
+  // text inputs with no dropdown/autofill, so the app still works either way.
+  let horsesData = [];
+  let trainersData = [];
+  let jockeysData = [];
+
+  async function loadEntityIndex(role, setter){
+    try{
+      const res = await fetch(`data/${role}/_index.json`);
+      if(!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      if(Array.isArray(data)) setter(data);
+    } catch(err){
+      console.warn(`Could not load ${role} database — dropdown search unavailable, manual entry still works.`, err);
+    }
+  }
+
+  loadEntityIndex('horses', d => horsesData = d);
+  loadEntityIndex('trainers', d => trainersData = d);
+  loadEntityIndex('jockeys', d => jockeysData = d);
+
+  function escapeHtml(str){
+    return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function setFieldValue(card, key, value){
+    const el = card.querySelector(`[data-field="${key}"]`);
+    if(el && value !== undefined && value !== null) el.value = value;
+  }
+
+  function findEntityByName(data, name){
+    if(!name) return null;
+    const lower = name.trim().toLowerCase();
+    return data.find(d => d.name.toLowerCase() === lower) || null;
+  }
+
+  // Generic search-as-you-type dropdown. `getData()` returns the current
+  // entity array (lazy, so it still works once the async fetch above
+  // resolves after this combobox was created). `onSelect(entity)` fires when
+  // an item is chosen by click or Enter. `showMeta` (default true) toggles
+  // the WR%/starts readout next to each result — off for the horse search,
+  // where longer names were getting truncated to make room for it.
+  function initCombobox(input, getData, onSelect, showMeta = true){
+    const wrap = input.closest('.combo-wrap');
+    if(!wrap) return;
+    const list = document.createElement('ul');
+    list.className = 'combo-list';
+    wrap.appendChild(list);
+
+    let matches = [];
+    let activeIndex = -1;
+
+    function render(){
+      if(matches.length === 0){ close(); return; }
+      list.innerHTML = matches.map((m, i) => `
+        <li data-i="${i}">
+          <span class="combo-name">${escapeHtml(m.name)}</span>
+          ${showMeta ? `<span class="combo-meta">${m.races ? Math.round((m.wins / m.races) * 100) : 0}% WR &middot; ${m.races || 0} starts</span>` : ''}
+        </li>
+      `).join('');
+      list.classList.add('open');
+    }
+
+    function highlight(){
+      Array.from(list.children).forEach((li, i) => li.classList.toggle('active', i === activeIndex));
+      const el = list.children[activeIndex];
+      if(el) el.scrollIntoView({ block:'nearest' });
+    }
+
+    function close(){
+      list.classList.remove('open');
+      list.innerHTML = '';
+      matches = [];
+      activeIndex = -1;
+    }
+
+    function select(entity){
+      input.value = entity.name;
+      close();
+      onSelect(entity);
+    }
+
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      if(!q){ close(); return; }
+      matches = getData().filter(d => d.name.toLowerCase().includes(q)).slice(0, 8);
+      activeIndex = -1;
+      render();
+    });
+
+    input.addEventListener('keydown', (e) => {
+      if(!list.classList.contains('open')) return;
+      if(e.key === 'ArrowDown'){ e.preventDefault(); activeIndex = Math.min(activeIndex + 1, matches.length - 1); highlight(); }
+      else if(e.key === 'ArrowUp'){ e.preventDefault(); activeIndex = Math.max(activeIndex - 1, 0); highlight(); }
+      else if(e.key === 'Enter'){ if(activeIndex >= 0){ e.preventDefault(); select(matches[activeIndex]); } }
+      else if(e.key === 'Escape'){ close(); }
+    });
+
+    // mousedown (not click) so it fires before the input's blur-triggered close
+    list.addEventListener('mousedown', (e) => {
+      const li = e.target.closest('li');
+      if(!li) return;
+      e.preventDefault();
+      select(matches[parseInt(li.dataset.i, 10)]);
+    });
+
+    input.addEventListener('blur', () => setTimeout(close, 120));
+  }
 
   function buildRacePanel(raceIndex){
     const panel = document.createElement('div');
@@ -82,10 +197,18 @@
 
     function flushRow(){
       if(rowBuffer.length === 0) return;
+      // JOCKEY/TRAINER groups get a searchable name dropdown in place of the
+      // plain group label; HORSE has no group-level name field since the
+      // horse name already lives in the card header above.
+      const comboField = FIELDS.find(f => f.group === currentGroup && f.type === 'combobox');
       fieldsHTML += `
         ${currentGroup ? `
           <div class="group-header">
-            <span class="field-group-label">${currentGroup}</span>
+            ${comboField ? `
+              <div class="combo-wrap group-combo-wrap">
+                <input type="text" class="entity-name-input" data-field="${comboField.key}" placeholder="${comboField.placeholder}" autocomplete="off">
+              </div>
+            ` : `<span class="field-group-label">${currentGroup}</span>`}
             <span class="wr-pill" data-wr-group="${currentGroup}">– WR</span>
           </div>
         ` : ''}
@@ -101,12 +224,12 @@
       rowBuffer = [];
     }
 
-    // Age is rendered separately, paired with the Scratched checkbox, so it's
-    // skipped here. Each remaining group (HORSE/JOCKEY/TRAINER) renders as a
-    // single row sized to its own field count.
-    const ageField = FIELDS.find(f => f.key === 'age');
+    // The JOCKEY/TRAINER combobox fields are rendered inside their group
+    // header (above), so they're skipped in this generic numeric-field loop.
+    // Each remaining group (HORSE/JOCKEY/TRAINER) renders as a single row
+    // sized to its own field count.
     FIELDS.forEach(f => {
-      if(f.key === 'age') return;
+      if(f.type === 'combobox') return;
       if(f.group !== currentGroup){
         flushRow();
         currentGroup = f.group;
@@ -115,28 +238,63 @@
     });
     flushRow();
 
-    const ageRowHTML = `
-      <div class="field-row age-row" style="grid-template-columns:1fr auto">
-        <div>
-          <label>${ageField.label}</label>
-          <input type="number" min="0" step="1" data-field="${ageField.key}" placeholder="${ageField.placeholder}">
-        </div>
-        <div class="scratch-wrap">
-          <label>Scratched</label>
-          <input type="checkbox" data-field="scratched">
-        </div>
-      </div>
-    `;
-
     card.innerHTML = `
       <div class="horse-card-top">
         <div class="post-badge" data-post="${postNumber}">${postNumber}</div>
-        <input type="text" class="horse-name-input" data-field="name" placeholder="Horse name" value="Horse ${postNumber}">
+        <div class="combo-wrap horse-combo-wrap">
+          <input type="text" class="horse-name-input" data-field="name" placeholder="Horse name" autocomplete="off">
+        </div>
+        <label class="scratch-toggle" title="Scratched">
+          <input type="checkbox" data-field="scratched">
+          <span>Scr</span>
+        </label>
         <button type="button" class="remove-horse" title="Remove horse">&times;</button>
       </div>
-      ${ageRowHTML}
       ${fieldsHTML}
     `;
+
+    // Horse/Jockey/Trainer name fields are searchable dropdowns backed by
+    // the local data/ database. Selecting a horse auto-fills its own races/
+    // wins/place stats plus its most recent trainer (name + that trainer's
+    // stats) — the WR pills read these fields live. Jockey stays a separate,
+    // independently-selected field.
+    initCombobox(card.querySelector('[data-field="name"]'), () => horsesData, (h) => {
+      setFieldValue(card, 'hRaces', h.races);
+      setFieldValue(card, 'hWins', h.wins);
+      setFieldValue(card, 'hPlace2', h.place2);
+      setFieldValue(card, 'hPlace3', h.place3);
+      if(h.trainer){
+        setFieldValue(card, 'tName', h.trainer);
+        const trainerEntry = findEntityByName(trainersData, h.trainer);
+        if(trainerEntry){
+          setFieldValue(card, 'tRaces', trainerEntry.races);
+          setFieldValue(card, 'tWins', trainerEntry.wins);
+          setFieldValue(card, 'tPlace2', trainerEntry.place2);
+          setFieldValue(card, 'tPlace3', trainerEntry.place3);
+        }
+      }
+      updateAllWinRates(card);
+    }, false);
+    const jockeyNameInput = card.querySelector('[data-field="jName"]');
+    if(jockeyNameInput){
+      initCombobox(jockeyNameInput, () => jockeysData, (j) => {
+        setFieldValue(card, 'jRaces', j.races);
+        setFieldValue(card, 'jWins', j.wins);
+        setFieldValue(card, 'jPlace2', j.place2);
+        setFieldValue(card, 'jPlace3', j.place3);
+        updateAllWinRates(card);
+      });
+    }
+    const trainerNameInput = card.querySelector('[data-field="tName"]');
+    if(trainerNameInput){
+      initCombobox(trainerNameInput, () => trainersData, (t) => {
+        setFieldValue(card, 'tRaces', t.races);
+        setFieldValue(card, 'tWins', t.wins);
+        setFieldValue(card, 'tPlace2', t.place2);
+        setFieldValue(card, 'tPlace3', t.place3);
+        updateAllWinRates(card);
+      });
+    }
 
     const scratchCheckbox = card.querySelector('[data-field="scratched"]');
     scratchCheckbox.addEventListener('change', () => {
@@ -404,12 +562,6 @@
     return (events + k * prior) / (total + k);
   }
 
-  function ageFactor(age){
-    if(!age || age <= 0) return 0.5; // unknown age: neutral
-    const dist = Math.abs(age - 5); // thoroughbred peak ~5yo
-    return Math.max(0, 1 - dist * 0.12);
-  }
-
   function getWeights(){
     return {
       hw:  num(document.getElementById('w_hw').value),
@@ -418,13 +570,12 @@
       jp:  num(document.getElementById('w_jp').value),
       tw:  num(document.getElementById('w_tw').value),
       tp:  num(document.getElementById('w_tp').value),
-      age: num(document.getElementById('w_age').value),
     };
   }
 
   // ---------- Weight sum readout (excludes sharpness exponent) ----------
 
-  const WEIGHT_FIELD_IDS = ['w_hw', 'w_hp', 'w_jw', 'w_jp', 'w_tw', 'w_tp', 'w_age'];
+  const WEIGHT_FIELD_IDS = ['w_hw', 'w_hp', 'w_jw', 'w_jp', 'w_tw', 'w_tp'];
   const weightSumValueEl = document.getElementById('weightSumValue');
 
   function updateWeightSum(){
@@ -450,9 +601,8 @@
     const jp = shrink(h.jPlace2 + h.jPlace3, h.jRaces, 0.25, 8);
     const tw = shrink(h.tWins, h.tRaces, 0.125, 8);
     const tp = shrink(h.tPlace2 + h.tPlace3, h.tRaces, 0.25, 8);
-    const ag = ageFactor(h.age);
 
-    const raw = (W.hw*hw + W.hp*hp + W.jw*jw + W.jp*jp + W.tw*tw + W.tp*tp + W.age*ag) / (wSum || 1);
+    const raw = (W.hw*hw + W.hp*hp + W.jw*jw + W.jp*jp + W.tw*tw + W.tp*tp) / (wSum || 1);
     return Math.max(raw, 0.0001);
   }
 
@@ -467,7 +617,6 @@
       const name = (get('name').value || '').trim();
       const entry = {
         name: name || 'Unnamed',
-        age: num(get('age').value),
         hRaces: num(get('hRaces').value),
         hWins: num(get('hWins').value),
         hPlace2: num(get('hPlace2').value),
@@ -482,7 +631,7 @@
         tPlace3: num(get('tPlace3').value),
       };
       // Skip fully-blank cards (never touched)
-      const hasAnyData = entry.hRaces || entry.jRaces || entry.tRaces || entry.age;
+      const hasAnyData = entry.hRaces || entry.jRaces || entry.tRaces;
       if(hasAnyData || name){
         horses.push(entry);
       }
@@ -491,7 +640,7 @@
   }
 
   function computeRaceProbabilities(horses, W, sharpness){
-    const wSum = W.hw + W.hp + W.jw + W.jp + W.tw + W.tp + W.age;
+    const wSum = W.hw + W.hp + W.jw + W.jp + W.tw + W.tp;
     const scored = horses.map(h => ({ name: h.name, score: scoreHorse(h, W, wSum) }));
     const sharpened = scored.map(s => ({ name: s.name, score: Math.pow(s.score, sharpness) }));
     const total = sharpened.reduce((sum, s) => sum + s.score, 0) || 1;

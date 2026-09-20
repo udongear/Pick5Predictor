@@ -130,7 +130,6 @@
   /* ---- Race panel ---- */
   .race{
     padding:0;
-    overflow:hidden;
   }
   .race-head{
     background:var(--green-mid);
@@ -140,6 +139,8 @@
     align-items:center;
     justify-content:space-between;
     gap:12px;
+    border-top-left-radius:var(--radius);
+    border-top-right-radius:var(--radius);
   }
   .race-head-left{ display:flex; align-items:center; gap:12px; }
   .race-num-input{
@@ -262,14 +263,93 @@
   .post-badge[data-post="10"]{ background:#7C3AED; color:#fff; }
   .post-badge[data-post="11"]{ background:#8A8D91; color:#D0202A; }
   .post-badge[data-post="12"]{ background:#7ED321; color:#1B1B18; }
+  .horse-combo-wrap{ flex:1; }
   .horse-name-input{
-    flex:1;
+    width:100%;
     font-family:'Inter', sans-serif;
     font-weight:600;
     font-size:13.5px;
     padding:6px 8px;
     border:1px solid var(--line);
     border-radius:var(--radius);
+  }
+
+  /* ---- Searchable dropdowns (horse/jockey/trainer name fields) ---- */
+  .combo-wrap{ position:relative; }
+  .group-combo-wrap{ flex:1; min-width:0; }
+  .entity-name-input{
+    width:100%;
+    font-family:'Inter', sans-serif;
+    font-weight:600;
+    font-size:11.5px;
+    padding:3px 7px;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+  }
+  .combo-list{
+    display:none;
+    position:absolute;
+    top:calc(100% + 3px);
+    left:0;
+    right:0;
+    z-index:30;
+    margin:0;
+    padding:3px;
+    list-style:none;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    max-height:220px;
+    overflow-y:auto;
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+  }
+  .combo-list.open{ display:block; }
+  .combo-list li{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    padding:6px 8px;
+    border-radius:var(--radius);
+    cursor:pointer;
+  }
+  .combo-list li:hover,
+  .combo-list li.active{ background:var(--parchment-dim); }
+  .combo-name{
+    font-family:'Inter', sans-serif;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--ink);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .combo-meta{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:9.5px;
+    color:#8a8168;
+    white-space:nowrap;
+    flex-shrink:0;
+  }
+  .scratch-toggle{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:2px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:8.5px;
+    text-transform:uppercase;
+    letter-spacing:.05em;
+    color:#8a8168;
+    cursor:pointer;
+    flex-shrink:0;
+  }
+  .scratch-toggle input[type="checkbox"]{
+    width:16px;
+    height:16px;
+    margin:0;
+    accent-color:var(--rust);
+    cursor:pointer;
   }
   .remove-horse{
     background:none;
@@ -300,6 +380,7 @@
   .group-header{
     display:flex;
     align-items:center;
+    justify-content:space-between;
     gap:6px;
     margin-bottom:2px;
     margin-top:6px;
@@ -322,22 +403,6 @@
   .field-row{
     display:grid;
     gap:4px;
-  }
-  .age-row{
-    margin-bottom:8px;
-    align-items:end;
-  }
-  .scratch-wrap{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-  }
-  .scratch-wrap input[type="checkbox"]{
-    width:18px;
-    height:18px;
-    margin:0;
-    accent-color:var(--rust);
-    cursor:pointer;
   }
   .field-row label{
     font-family:'IBM Plex Mono', monospace;
